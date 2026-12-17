@@ -1,5 +1,7 @@
 # Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding
 
+🎉 **Accepted at ICLR 2027!**
+
 **[Zijie Jin](https://jinzijie-bupt.github.io/)**<sup>1</sup>, **Shuai Zhao**<sup>1,†</sup>, **Haoran Tao**<sup>2</sup>, **Chaomin Huang**<sup>3</sup>, **Liwen Luo**<sup>4</sup>
 
 <sup>1</sup>Beijing University of Posts and Telecommunications &nbsp; <sup>2</sup>Institute of Automation, Chinese Academy of Sciences &nbsp; <sup>3</sup>Peking University &nbsp; <sup>4</sup>Independent Researcher &nbsp; <sup>†</sup>Corresponding author
