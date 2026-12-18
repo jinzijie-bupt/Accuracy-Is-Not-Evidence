@@ -6,3 +6,4 @@ __pycache__/
 *.egg-info/
 build/
 .pytest_cache/
+reproduce/figures/camera_ready/fig_app_cases.*

@@ -1,0 +1,445 @@
+{
+ "table": "Table 8",
+ "label": "tab:seeds-prompts",
+ "note": "values as printed in the camera-ready paper, parsed from its LaTeX source",
+ "cells": [
+  {
+   "panel": "a",
+   "row": "Qwen2.5-VL-7B / ours, seed 3 against seed 1",
+   "col": "n_cap",
+   "value": "297"
+  },
+  {
+   "panel": "a",
+   "row": "Qwen2.5-VL-7B / ours, seed 3 against seed 1",
+   "col": "Gm",
+   "value": "-0.02"
+  },
+  {
+   "panel": "a",
+   "row": "Qwen2.5-VL-7B / ours, seed 3 against seed 1",
+   "col": "Gm CI",
+   "value": "[-0.08, 0.03]"
+  },
+  {
+   "panel": "a",
+   "row": "Qwen2.5-VL-7B / ours, seed 3 against seed 1",
+   "col": "Gs",
+   "value": "+0.22"
+  },
+  {
+   "panel": "a",
+   "row": "Qwen2.5-VL-7B / ours, seed 3 against seed 1",
+   "col": "Gs CI",
+   "value": "[0.16, 0.28]"
+  },
+  {
+   "panel": "a",
+   "row": "TimeZero / ours, seed 2 against base",
+   "col": "n_cap",
+   "value": "372"
+  },
+  {
+   "panel": "a",
+   "row": "TimeZero / ours, seed 2 against base",
+   "col": "Gm",
+   "value": "+1.23"
+  },
+  {
+   "panel": "a",
+   "row": "TimeZero / ours, seed 2 against base",
+   "col": "Gs",
+   "value": "+1.21"
+  },
+  {
+   "panel": "a",
+   "row": "TimeZero / ours, seed 2 against seed 1",
+   "col": "n_cap",
+   "value": "391"
+  },
+  {
+   "panel": "a",
+   "row": "TimeZero / ours, seed 2 against seed 1",
+   "col": "Gm",
+   "value": "+0.04"
+  },
+  {
+   "panel": "a",
+   "row": "TimeZero / ours, seed 2 against seed 1",
+   "col": "Gm CI",
+   "value": "[0.02, 0.06]"
+  },
+  {
+   "panel": "a",
+   "row": "TimeZero / ours, seed 2 against seed 1",
+   "col": "Gs",
+   "value": "+0.05"
+  },
+  {
+   "panel": "a",
+   "row": "TimeZero / ours, seed 2 against seed 1",
+   "col": "Gs CI",
+   "value": "[0.03, 0.07]"
+  },
+  {
+   "panel": "b",
+   "row": "SFT",
+   "col": "trained instruction",
+   "value": "-0.09"
+  },
+  {
+   "panel": "b",
+   "row": "SFT",
+   "col": "rewording 1",
+   "value": "-0.04"
+  },
+  {
+   "panel": "b",
+   "row": "SFT",
+   "col": "rewording 2",
+   "value": "-0.08"
+  },
+  {
+   "panel": "b",
+   "row": "SFT",
+   "col": "VideoChat-R1 format",
+   "value": "-0.04"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO",
+   "col": "trained instruction",
+   "value": "+0.01"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO",
+   "col": "rewording 1",
+   "value": "+0.05"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO",
+   "col": "rewording 2",
+   "value": "-0.09"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO",
+   "col": "VideoChat-R1 format",
+   "value": "+0.08"
+  },
+  {
+   "panel": "b",
+   "row": "ours, seed 1",
+   "col": "trained instruction",
+   "value": "+1.62"
+  },
+  {
+   "panel": "b",
+   "row": "ours, seed 1",
+   "col": "rewording 1",
+   "value": "+1.24"
+  },
+  {
+   "panel": "b",
+   "row": "ours, seed 1",
+   "col": "rewording 2",
+   "value": "+1.15"
+  },
+  {
+   "panel": "b",
+   "row": "ours, seed 1",
+   "col": "VideoChat-R1 format",
+   "value": "+0.10"
+  },
+  {
+   "panel": "b",
+   "row": "ours, seed 3",
+   "col": "trained instruction",
+   "value": "+1.62"
+  },
+  {
+   "panel": "b",
+   "row": "ours, seed 3",
+   "col": "rewording 1",
+   "value": "+0.45"
+  },
+  {
+   "panel": "b",
+   "row": "ours, seed 3",
+   "col": "rewording 2",
+   "value": "+0.67"
+  },
+  {
+   "panel": "b",
+   "row": "ours, seed 3",
+   "col": "VideoChat-R1 format",
+   "value": "+0.20"
+  },
+  {
+   "panel": "b",
+   "row": "seed 3 against seed 1",
+   "col": "rewording 1",
+   "value": "-0.78"
+  },
+  {
+   "panel": "b",
+   "row": "seed 3 against seed 1",
+   "col": "rewording 1 CI",
+   "value": "[-0.89, -0.65]"
+  },
+  {
+   "panel": "b",
+   "row": "seed 3 against seed 1",
+   "col": "rewording 2",
+   "value": "-0.38"
+  },
+  {
+   "panel": "b",
+   "row": "seed 3 against seed 1",
+   "col": "rewording 2 CI",
+   "value": "[-0.49, -0.29]"
+  },
+  {
+   "panel": "b",
+   "row": "seed 3 against seed 1",
+   "col": "VideoChat-R1 format",
+   "value": "+0.10"
+  },
+  {
+   "panel": "b",
+   "row": "seed 3 against seed 1",
+   "col": "VideoChat-R1 format CI",
+   "value": "[0.08, 0.12]"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "trained instruction",
+   "value": "+0.85"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "rewording 1",
+   "value": "+0.82"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "rewording 2",
+   "value": "+0.81"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "VideoChat-R1 format",
+   "value": "+0.31"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "trained instruction",
+   "value": "+0.96"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "rewording 1",
+   "value": "+0.92"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "rewording 2",
+   "value": "+0.91"
+  },
+  {
+   "panel": "b",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "VideoChat-R1 format",
+   "value": "+0.31"
+  },
+  {
+   "panel": "b",
+   "row": "seed 2 against seed 1",
+   "col": "rewording 1",
+   "value": "+0.05"
+  },
+  {
+   "panel": "b",
+   "row": "seed 2 against seed 1",
+   "col": "rewording 1 CI",
+   "value": "[-0.03, 0.14]"
+  },
+  {
+   "panel": "b",
+   "row": "seed 2 against seed 1",
+   "col": "rewording 2",
+   "value": "+0.04"
+  },
+  {
+   "panel": "b",
+   "row": "seed 2 against seed 1",
+   "col": "rewording 2 CI",
+   "value": "[-0.04, 0.12]"
+  },
+  {
+   "panel": "b",
+   "row": "seed 2 against seed 1",
+   "col": "VideoChat-R1 format",
+   "value": "-0.01"
+  },
+  {
+   "panel": "b",
+   "row": "seed 2 against seed 1",
+   "col": "VideoChat-R1 format CI",
+   "value": "[-0.04, 0.01]"
+  },
+  {
+   "panel": "b",
+   "row": "ours, two formats mixed",
+   "col": "rewording 1",
+   "value": "+0.82"
+  },
+  {
+   "panel": "b",
+   "row": "ours, two formats mixed",
+   "col": "rewording 2",
+   "value": "+1.01"
+  },
+  {
+   "panel": "b",
+   "row": "ours, two formats mixed",
+   "col": "VideoChat-R1 format",
+   "value": "+1.11"
+  },
+  {
+   "panel": "b",
+   "row": "ours, five wordings mixed",
+   "col": "rewording 1",
+   "value": "+1.00"
+  },
+  {
+   "panel": "b",
+   "row": "ours, five wordings mixed",
+   "col": "rewording 2",
+   "value": "+1.15"
+  },
+  {
+   "panel": "b",
+   "row": "footnote",
+   "col": "n_cap a (ours seed 3, rewording 2)",
+   "value": "44"
+  },
+  {
+   "panel": "b",
+   "row": "footnote",
+   "col": "n_cap b (seed 3 against seed 1, rewording 2)",
+   "value": "48"
+  },
+  {
+   "panel": "b",
+   "row": "footnote",
+   "col": "n_cap min otherwise",
+   "value": "87"
+  },
+  {
+   "panel": "b",
+   "row": "footnote",
+   "col": "n_cap max otherwise",
+   "value": "140"
+  },
+  {
+   "panel": "b",
+   "row": "footnote",
+   "col": "mark a",
+   "value": "ours, seed 3 | rewording 2"
+  },
+  {
+   "panel": "b",
+   "row": "footnote",
+   "col": "mark b",
+   "value": "seed 3 against seed 1 | rewording 2"
+  },
+  {
+   "panel": "c",
+   "row": "base, level",
+   "col": "clean R@0.5 forced",
+   "value": "0.50"
+  },
+  {
+   "panel": "c",
+   "row": "SFT",
+   "col": "VideoChat-R1 format",
+   "value": "+0.6"
+  },
+  {
+   "panel": "c",
+   "row": "SFT",
+   "col": "rewording 2 forced",
+   "value": "+1.8"
+  },
+  {
+   "panel": "c",
+   "row": "SFT",
+   "col": "clean R@0.5 forced",
+   "value": "0.60"
+  },
+  {
+   "panel": "c",
+   "row": "ours, seed 1",
+   "col": "VideoChat-R1 format",
+   "value": "+15.2"
+  },
+  {
+   "panel": "c",
+   "row": "ours, seed 1",
+   "col": "rewording 2",
+   "value": "+13.4"
+  },
+  {
+   "panel": "c",
+   "row": "ours, seed 1",
+   "col": "rewording 2 forced",
+   "value": "+12.2"
+  },
+  {
+   "panel": "c",
+   "row": "ours, seed 1",
+   "col": "clean R@0.5 forced",
+   "value": "0.58"
+  },
+  {
+   "panel": "c",
+   "row": "ours, seed 3",
+   "col": "VideoChat-R1 format",
+   "value": "+16.8"
+  },
+  {
+   "panel": "c",
+   "row": "ours, seed 3",
+   "col": "rewording 2",
+   "value": "-2.0"
+  },
+  {
+   "panel": "c",
+   "row": "ours, seed 3",
+   "col": "rewording 2 forced",
+   "value": "+22.4"
+  },
+  {
+   "panel": "c",
+   "row": "ours, seed 3",
+   "col": "clean R@0.5 forced",
+   "value": "0.59"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours",
+   "col": "rewording 2",
+   "value": "+20.2"
+  }
+ ]
+}

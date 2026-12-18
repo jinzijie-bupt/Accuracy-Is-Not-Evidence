@@ -50,6 +50,9 @@ One YAML file per released model: base model, transformers version of the traini
 | `scripts/plot_figs_v6.py` (with `plot_figs_v1/v3/v5.py`, `paper_style.py`, `plot_fig8_cases_v3.py`) | Data figures. |
 | `scripts/labelswap_ranks.py` | Rank agreement of models across the two Charades-STA label sets. |
 | `readers/` | Readers of accuracy outputs and of the behavioural split; `derived/` holds analyses that combine audit outputs, with their JSON outputs. |
+| `camera_ready/make_camera_ready.py`, `camera_ready/blocks/` | Builders of the camera-ready table blocks and Figure 8 that the builders above do not cover; they read `results/camera_ready/` and write `tables/cr_*`. |
+| `camera_ready/expected/` | The value printed in the camera-ready paper for every rebuilt cell, parsed from its LaTeX source; `make_camera_ready.py` compares each rebuilt cell with it. |
+| `camera_ready/make_figures.py`, `camera_ready/figures/` | The camera-ready data figures, written to `figures/camera_ready/`; `camera_ready/fonts/` may hold the Inter font files of the paper (not shipped; the scripts fall back to the matplotlib default). |
 | `concept_figures/` | Schematic figures. |
 | `tables/`, `figures/` | The outputs as they appear in the paper, for comparison with a rebuild. |
 

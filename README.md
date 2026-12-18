@@ -100,9 +100,10 @@ One group at a time (after the download):
 | `python reproduce/make_all.py --only order` | `S13_message_order.tex` |
 | `python reproduce/make_all.py --only cd` | `S14_charades_cd.tex` |
 | `python reproduce/make_all.py --only scale` | `S15_scale.tex`, `S16_newly_psi.tex` |
-| `python reproduce/make_all.py --only figures` | data figures, in `reproduce/figures/` |
+| `python reproduce/make_all.py --only camera_ready` | `cr_<block>.tex` and `cr_<block>_cells.json` for the camera-ready blocks listed below, each cell checked against the value printed in the paper |
+| `python reproduce/make_all.py --only figures` | data figures, in `reproduce/figures/` and `reproduce/figures/camera_ready/` |
 
-The qualitative-case figure also needs the two Charades-STA videos named in `reproduce/assets/source_videos/` and is skipped without them. The schematic figures are built by `reproduce/concept_figures/*/build.py`.
+The camera-ready builders are in `reproduce/camera_ready/` and read `results/camera_ready/` of the dataset; `make_all.py` stops with an error if any rebuilt cell differs from the paper. The qualitative-case figures also need the two Charades-STA videos named in `reproduce/assets/source_videos/` and are skipped without them. The schematic figures are built by `reproduce/concept_figures/*/build.py`.
 
 **Where each output appears in the paper.** Table and figure numbers are those of the camera-ready PDF. The paper merges and trims the outputs: a table may show only some rows or columns of an output, and intervals for the appendix cells are kept in the released data. Values the paper takes from an output are the output's values.
 
@@ -127,6 +128,15 @@ The qualitative-case figure also needs the two Charades-STA videos named in `rep
 | `S14_charades_cd.tex` | Table 10 (Appendix F, Charades-CD panel) |
 | `S15_scale.tex` | Table 4(e) (Appendix B) |
 | `S17_unseen_operators.tex` | Figure 8(c), Table 2 (patch-scrambling column) |
+| `cr_t1_main` | Table 1 |
+| `cr_t2_families` | Table 2 (QVHighlights and patch-scrambling cells of Time-R1, VideoChat-R1 and TimeLens-8B, and the lower block) |
+| `cr_t4_checks` | Table 4(a-d) (Appendix B) |
+| `cr_t6_matrix` | Table 6, the block on the 600 further questions (Appendix C) |
+| `cr_t7_components` | Table 7(b) (Appendix D) |
+| `cr_t8_seeds_prompts` | Table 8 (Appendix D) |
+| `cr_t9_behaviour` | Table 9, lower block of (a), and (c), (d) (Appendix E) |
+| `cr_t10_beyond` | Table 10, last block of (a), and (c)-(e) (Appendix F) |
+| `figures/camera_ready/` | Figures 1(b,c), 3, 4, 5, 6, 7 and 8 as printed; the values shown in Figure 1(a) and Figure 2; the training-dynamics values of Appendix D |
 | `fig1_map` | Figure 1(b,c), drawn from the same readouts with a different layout |
 | `fig2_findings` | Figure 3, same readouts, different layout |
 | `fig5_mechanism` | Figure 4, same readouts, different layout |
@@ -136,7 +146,7 @@ The qualitative-case figure also needs the two Charades-STA videos named in `rep
 | `fig9_ood` | no figure in the paper; its values are in Table 10 and Table 2 |
 | `fig10_dynamics` | no figure in the paper; the trend is described in Appendix D ("Training dynamics") |
 
-Not rebuilt by `make_all.py`, because the paper takes them from readouts that have no builder here: Table 1 except the released-checkpoint ΔR@0.5, the 2 fps matched-training block of Table 6, the checks in Table 4(a-d), the seed, prompt and variant tables (Table 8, Table 7b), the lower block of Table 9, Table 10 outside the Charades-CD and QVHighlights panels, the second-seed and extra-base QVHighlights cells of Table 2, and Figure 8(a,b). Table 3 is the notation table. Figure 1(a) and Figure 2 are schematics.
+Table 3 is the notation table. The composed layouts of Figure 1 and Figure 2 (video frames, icons, schematic panels) are not rebuilt here. The fixed-window baseline quoted in Appendix B is `results/camera_ready/b1_label_prior/`.
 
 **Measurements and training** (CUDA GPU). Run each model on a stack its model card names; the base model of a comparison runs on the same stack.
 

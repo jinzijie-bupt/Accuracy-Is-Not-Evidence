@@ -1,0 +1,1039 @@
+{
+ "table": "Table 4",
+ "label": "tab:checks",
+ "note": "values as printed in the camera-ready paper, parsed from its LaTeX source",
+ "cells": [
+  {
+   "panel": "a",
+   "row": "mask / mask, base psi",
+   "col": "before",
+   "value": "+0.01"
+  },
+  {
+   "panel": "a",
+   "row": "mask / mask, base psi",
+   "col": "event",
+   "value": "+0.18"
+  },
+  {
+   "panel": "a",
+   "row": "mask / mask, base psi",
+   "col": "after",
+   "value": "-0.07"
+  },
+  {
+   "panel": "a",
+   "row": "mask / SFT",
+   "col": "before",
+   "value": "+0.00"
+  },
+  {
+   "panel": "a",
+   "row": "mask / SFT",
+   "col": "before CI",
+   "value": "[-0.01, 0.01]"
+  },
+  {
+   "panel": "a",
+   "row": "mask / SFT",
+   "col": "event",
+   "value": "-0.07"
+  },
+  {
+   "panel": "a",
+   "row": "mask / SFT",
+   "col": "event CI",
+   "value": "[-0.10, -0.04]"
+  },
+  {
+   "panel": "a",
+   "row": "mask / SFT",
+   "col": "after",
+   "value": "+0.05"
+  },
+  {
+   "panel": "a",
+   "row": "mask / SFT",
+   "col": "after CI",
+   "value": "[0.04, 0.07]"
+  },
+  {
+   "panel": "a",
+   "row": "mask / ours, alpha=0.5",
+   "col": "before",
+   "value": "+0.03"
+  },
+  {
+   "panel": "a",
+   "row": "mask / ours, alpha=0.5",
+   "col": "before CI",
+   "value": "[-0.01, 0.07]"
+  },
+  {
+   "panel": "a",
+   "row": "mask / ours, alpha=0.5",
+   "col": "event",
+   "value": "+1.50"
+  },
+  {
+   "panel": "a",
+   "row": "mask / ours, alpha=0.5",
+   "col": "after",
+   "value": "-0.01"
+  },
+  {
+   "panel": "a",
+   "row": "mask / ours, alpha=0.5",
+   "col": "after CI",
+   "value": "[-0.08, 0.06]"
+  },
+  {
+   "panel": "a",
+   "row": "mask / IoU-GRPO + ours",
+   "col": "before",
+   "value": "0.00"
+  },
+  {
+   "panel": "a",
+   "row": "mask / IoU-GRPO + ours",
+   "col": "before CI",
+   "value": "[-0.03, 0.03]"
+  },
+  {
+   "panel": "a",
+   "row": "mask / IoU-GRPO + ours",
+   "col": "event",
+   "value": "+0.88"
+  },
+  {
+   "panel": "a",
+   "row": "mask / IoU-GRPO + ours",
+   "col": "after",
+   "value": "-0.05"
+  },
+  {
+   "panel": "a",
+   "row": "mask / IoU-GRPO + ours",
+   "col": "after CI",
+   "value": "[-0.08, -0.02]"
+  },
+  {
+   "panel": "a",
+   "row": "swap / swap, base psi",
+   "col": "before",
+   "value": "0.00"
+  },
+  {
+   "panel": "a",
+   "row": "swap / swap, base psi",
+   "col": "event",
+   "value": "+0.14"
+  },
+  {
+   "panel": "a",
+   "row": "swap / swap, base psi",
+   "col": "after",
+   "value": "-0.08"
+  },
+  {
+   "panel": "a",
+   "row": "swap / SFT",
+   "col": "before",
+   "value": "-0.02"
+  },
+  {
+   "panel": "a",
+   "row": "swap / SFT",
+   "col": "before CI",
+   "value": "[-0.03, -0.00]"
+  },
+  {
+   "panel": "a",
+   "row": "swap / SFT",
+   "col": "event",
+   "value": "-0.05"
+  },
+  {
+   "panel": "a",
+   "row": "swap / SFT",
+   "col": "event CI",
+   "value": "[-0.08, -0.03]"
+  },
+  {
+   "panel": "a",
+   "row": "swap / SFT",
+   "col": "after",
+   "value": "+0.04"
+  },
+  {
+   "panel": "a",
+   "row": "swap / SFT",
+   "col": "after CI",
+   "value": "[0.02, 0.06]"
+  },
+  {
+   "panel": "a",
+   "row": "swap / ours, alpha=0.5",
+   "col": "before",
+   "value": "+0.02"
+  },
+  {
+   "panel": "a",
+   "row": "swap / ours, alpha=0.5",
+   "col": "before CI",
+   "value": "[-0.03, 0.06]"
+  },
+  {
+   "panel": "a",
+   "row": "swap / ours, alpha=0.5",
+   "col": "event",
+   "value": "+1.30"
+  },
+  {
+   "panel": "a",
+   "row": "swap / ours, alpha=0.5",
+   "col": "after",
+   "value": "-0.01"
+  },
+  {
+   "panel": "a",
+   "row": "swap / ours, alpha=0.5",
+   "col": "after CI",
+   "value": "[-0.08, 0.07]"
+  },
+  {
+   "panel": "a",
+   "row": "swap / IoU-GRPO + ours",
+   "col": "before",
+   "value": "-0.05"
+  },
+  {
+   "panel": "a",
+   "row": "swap / IoU-GRPO + ours",
+   "col": "before CI",
+   "value": "[-0.08, -0.02]"
+  },
+  {
+   "panel": "a",
+   "row": "swap / IoU-GRPO + ours",
+   "col": "event",
+   "value": "+0.72"
+  },
+  {
+   "panel": "a",
+   "row": "swap / IoU-GRPO + ours",
+   "col": "after",
+   "value": "-0.07"
+  },
+  {
+   "panel": "a",
+   "row": "swap / IoU-GRPO + ours",
+   "col": "after CI",
+   "value": "[-0.11, -0.03]"
+  },
+  {
+   "panel": "b",
+   "row": "heading",
+   "col": "n_cap Qwen2.5-VL-7B",
+   "value": "108"
+  },
+  {
+   "panel": "b",
+   "row": "heading",
+   "col": "n_cap TimeZero",
+   "value": "132"
+  },
+  {
+   "panel": "b",
+   "row": "annotated interval",
+   "col": "ours Qwen2.5-VL-7B",
+   "value": "+1.62"
+  },
+  {
+   "panel": "b",
+   "row": "annotated interval",
+   "col": "ours TimeZero",
+   "value": "+1.40"
+  },
+  {
+   "panel": "b",
+   "row": "annotated interval",
+   "col": "SFT Qwen2.5-VL-7B",
+   "value": "-0.09"
+  },
+  {
+   "panel": "b",
+   "row": "annotated interval",
+   "col": "SFT Qwen2.5-VL-7B CI",
+   "value": "[-0.16, -0.03]"
+  },
+  {
+   "panel": "b",
+   "row": "boundaries moved inward",
+   "col": "ours Qwen2.5-VL-7B",
+   "value": "+1.10"
+  },
+  {
+   "panel": "b",
+   "row": "boundaries moved inward",
+   "col": "ours TimeZero",
+   "value": "+1.06"
+  },
+  {
+   "panel": "b",
+   "row": "boundaries moved inward",
+   "col": "SFT Qwen2.5-VL-7B",
+   "value": "-0.05"
+  },
+  {
+   "panel": "b",
+   "row": "boundaries moved inward",
+   "col": "SFT Qwen2.5-VL-7B CI",
+   "value": "[-0.09, -0.01]"
+  },
+  {
+   "panel": "b",
+   "row": "boundaries moved outward",
+   "col": "ours Qwen2.5-VL-7B",
+   "value": "+1.74"
+  },
+  {
+   "panel": "b",
+   "row": "boundaries moved outward",
+   "col": "ours TimeZero",
+   "value": "+1.53"
+  },
+  {
+   "panel": "b",
+   "row": "boundaries moved outward",
+   "col": "SFT Qwen2.5-VL-7B",
+   "value": "-0.10"
+  },
+  {
+   "panel": "b",
+   "row": "boundaries moved outward",
+   "col": "SFT Qwen2.5-VL-7B CI",
+   "value": "[-0.16, -0.03]"
+  },
+  {
+   "panel": "b",
+   "row": "window shifted left",
+   "col": "ours Qwen2.5-VL-7B",
+   "value": "+1.52"
+  },
+  {
+   "panel": "b",
+   "row": "window shifted left",
+   "col": "ours TimeZero",
+   "value": "+1.27"
+  },
+  {
+   "panel": "b",
+   "row": "window shifted left",
+   "col": "SFT Qwen2.5-VL-7B",
+   "value": "-0.12"
+  },
+  {
+   "panel": "b",
+   "row": "window shifted left",
+   "col": "SFT Qwen2.5-VL-7B CI",
+   "value": "[-0.18, -0.06]"
+  },
+  {
+   "panel": "b",
+   "row": "window shifted right",
+   "col": "ours Qwen2.5-VL-7B",
+   "value": "+1.28"
+  },
+  {
+   "panel": "b",
+   "row": "window shifted right",
+   "col": "ours TimeZero",
+   "value": "+1.27"
+  },
+  {
+   "panel": "b",
+   "row": "window shifted right",
+   "col": "SFT Qwen2.5-VL-7B",
+   "value": "-0.04"
+  },
+  {
+   "panel": "b",
+   "row": "window shifted right",
+   "col": "SFT Qwen2.5-VL-7B CI",
+   "value": "[-0.09, 0.01]"
+  },
+  {
+   "panel": "b",
+   "row": "event frozen on prior frame",
+   "col": "ours Qwen2.5-VL-7B",
+   "value": "+1.19"
+  },
+  {
+   "panel": "b",
+   "row": "event frozen on prior frame",
+   "col": "ours TimeZero",
+   "value": "+1.08"
+  },
+  {
+   "panel": "b",
+   "row": "event frozen on prior frame",
+   "col": "SFT Qwen2.5-VL-7B",
+   "value": "-0.03"
+  },
+  {
+   "panel": "b",
+   "row": "event frozen on prior frame",
+   "col": "SFT Qwen2.5-VL-7B CI",
+   "value": "[-0.08, 0.01]"
+  },
+  {
+   "panel": "b",
+   "row": "grey box, central 60%",
+   "col": "ours Qwen2.5-VL-7B",
+   "value": "+0.60"
+  },
+  {
+   "panel": "b",
+   "row": "grey box, central 60%",
+   "col": "ours TimeZero",
+   "value": "+0.57"
+  },
+  {
+   "panel": "b",
+   "row": "grey box, central 60%",
+   "col": "SFT Qwen2.5-VL-7B",
+   "value": "-0.03"
+  },
+  {
+   "panel": "b",
+   "row": "grey box, central 60%",
+   "col": "SFT Qwen2.5-VL-7B CI",
+   "value": "[-0.05, 0.00]"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "base own prediction",
+   "value": "+0.09"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "base own prediction CI",
+   "value": "[-0.96, 1.04]"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "annotated interval shifted",
+   "value": "+1.87"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "annotated interval shifted CI",
+   "value": "[0.21, 3.27]"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours, 2 fps",
+   "col": "base own prediction",
+   "value": "+1.42"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours, 2 fps",
+   "col": "base own prediction CI",
+   "value": "[0.11, 2.64]"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours, 2 fps",
+   "col": "annotated interval shifted",
+   "value": "+10.70"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours, 2 fps",
+   "col": "annotated interval shifted CI",
+   "value": "[8.12, 12.92]"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "base own prediction",
+   "value": "+0.75"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "base own prediction CI",
+   "value": "[0.04, 1.37]"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "annotated interval shifted",
+   "value": "-0.47"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "annotated interval shifted CI",
+   "value": "[-1.15, 0.19]"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5",
+   "col": "base own prediction",
+   "value": "+1.25"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5",
+   "col": "base own prediction CI",
+   "value": "[0.16, 2.26]"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5",
+   "col": "annotated interval shifted",
+   "value": "+4.33"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5",
+   "col": "annotated interval shifted CI",
+   "value": "[3.50, 5.14]"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, 4,800 pairs",
+   "col": "base own prediction",
+   "value": "+2.42"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, 4,800 pairs",
+   "col": "base own prediction CI",
+   "value": "[1.17, 3.69]"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, 4,800 pairs",
+   "col": "annotated interval shifted",
+   "value": "+4.07"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, 4,800 pairs",
+   "col": "annotated interval shifted CI",
+   "value": "[3.10, 4.99]"
+  },
+  {
+   "panel": "d",
+   "row": "heading",
+   "col": "prior window",
+   "value": "[0, 0.47]"
+  },
+  {
+   "panel": "d",
+   "row": "heading",
+   "col": "n fails (600)",
+   "value": "299"
+  },
+  {
+   "panel": "d",
+   "row": "heading",
+   "col": "n answers (600)",
+   "value": "158"
+  },
+  {
+   "panel": "d",
+   "row": "heading",
+   "col": "n fails (full)",
+   "value": "1,885"
+  },
+  {
+   "panel": "d",
+   "row": "heading",
+   "col": "n answers (full)",
+   "value": "1,001"
+  },
+  {
+   "panel": "d",
+   "row": "block1",
+   "col": "base R@0.5",
+   "value": "0.507"
+  },
+  {
+   "panel": "d",
+   "row": "block2",
+   "col": "base R@0.5",
+   "value": "0.480"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "Gm window fails",
+   "value": "+0.07"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "Gm window fails CI",
+   "value": "[0.04, 0.09]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "Gm window answers",
+   "value": "-0.24"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "dR window fails",
+   "value": "+8.0"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "dR window fails CI",
+   "value": "[6.1, 9.9]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "dR window answers",
+   "value": "+9.0"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "dR window answers CI",
+   "value": "[6.7, 11.4]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "dIoU with window",
+   "value": "+1.3"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / SFT",
+   "col": "dIoU with window CI",
+   "value": "[0.8, 1.7]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "Gm window fails",
+   "value": "+0.14"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "Gm window fails CI",
+   "value": "[0.11, 0.17]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "Gm window answers",
+   "value": "-0.18"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "dR window fails",
+   "value": "+7.6"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "dR window fails CI",
+   "value": "[5.7, 9.4]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "dR window answers",
+   "value": "+7.8"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "dR window answers CI",
+   "value": "[5.6, 10.1]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "dIoU with window",
+   "value": "+0.7"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / mDPO-style",
+   "col": "dIoU with window CI",
+   "value": "[0.3, 1.1]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "Gm window fails",
+   "value": "+0.13"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "Gm window fails CI",
+   "value": "[0.10, 0.16]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "Gm window answers",
+   "value": "-0.05"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "dR window fails",
+   "value": "+17.8"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "dR window fails CI",
+   "value": "[15.7, 19.9]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "dR window answers",
+   "value": "+11.0"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "dR window answers CI",
+   "value": "[8.3, 13.7]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "dIoU with window",
+   "value": "+0.1"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO, 2 fps",
+   "col": "dIoU with window CI",
+   "value": "[-0.4, 0.5]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO + ours",
+   "col": "Gm window fails",
+   "value": "+1.02"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO + ours",
+   "col": "Gm window answers",
+   "value": "+0.78"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO + ours",
+   "col": "dR window fails",
+   "value": "+18.1"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO + ours",
+   "col": "dR window fails CI",
+   "value": "[16.0, 20.3]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO + ours",
+   "col": "dR window answers",
+   "value": "+9.6"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO + ours",
+   "col": "dR window answers CI",
+   "value": "[7.0, 12.2]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO + ours",
+   "col": "dIoU with window",
+   "value": "-0.8"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / IoU-GRPO + ours",
+   "col": "dIoU with window CI",
+   "value": "[-1.3, -0.3]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5",
+   "col": "Gm window fails",
+   "value": "+1.35"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5",
+   "col": "Gm window answers",
+   "value": "+1.83"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5",
+   "col": "dR window fails",
+   "value": "+5.1"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5",
+   "col": "dR window fails CI",
+   "value": "[3.4, 6.9]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5",
+   "col": "dR window answers",
+   "value": "+0.4"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5",
+   "col": "dR window answers CI",
+   "value": "[-1.7, 2.4]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5",
+   "col": "dIoU with window",
+   "value": "-0.6"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5",
+   "col": "dIoU with window CI",
+   "value": "[-0.9, -0.2]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5, seed 3",
+   "col": "Gm window fails",
+   "value": "+1.42"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5, seed 3",
+   "col": "Gm window answers",
+   "value": "+1.67"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5, seed 3",
+   "col": "dR window fails",
+   "value": "+5.0"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5, seed 3",
+   "col": "dR window fails CI",
+   "value": "[3.1, 6.7]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5, seed 3",
+   "col": "dR window answers",
+   "value": "+0.9"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5, seed 3",
+   "col": "dR window answers CI",
+   "value": "[-1.7, 3.2]"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5, seed 3",
+   "col": "dIoU with window",
+   "value": "-1.5"
+  },
+  {
+   "panel": "d",
+   "row": "block1 / ours, alpha=0.5, seed 3",
+   "col": "dIoU with window CI",
+   "value": "[-2.0, -1.0]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "Gm window fails",
+   "value": "+0.02"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "Gm window fails CI",
+   "value": "[-0.00, 0.05]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "Gm window answers",
+   "value": "-0.04"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "dR window fails",
+   "value": "+15.5"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "dR window fails CI",
+   "value": "[13.4, 17.6]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "dR window answers",
+   "value": "+12.0"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "dR window answers CI",
+   "value": "[9.6, 14.5]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "dIoU with window",
+   "value": "+0.9"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / IoU-GRPO, 16 frames",
+   "col": "dIoU with window CI",
+   "value": "[0.4, 1.3]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "Gm window fails",
+   "value": "+0.06"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "Gm window fails CI",
+   "value": "[0.03, 0.10]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "Gm window answers",
+   "value": "-0.24"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "dR window fails",
+   "value": "+13.6"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "dR window fails CI",
+   "value": "[11.5, 15.7]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "dR window answers",
+   "value": "+8.3"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "dR window answers CI",
+   "value": "[5.7, 10.9]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "dIoU with window",
+   "value": "+0.8"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / SFT, 4,800 pairs",
+   "col": "dIoU with window CI",
+   "value": "[0.3, 1.3]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / ours, alpha=0.5, 4,800 pairs",
+   "col": "Gm window fails",
+   "value": "+2.71"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / ours, alpha=0.5, 4,800 pairs",
+   "col": "Gm window answers",
+   "value": "+2.66"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / ours, alpha=0.5, 4,800 pairs",
+   "col": "dR window fails",
+   "value": "+9.2"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / ours, alpha=0.5, 4,800 pairs",
+   "col": "dR window fails CI",
+   "value": "[7.4, 11.1]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / ours, alpha=0.5, 4,800 pairs",
+   "col": "dR window answers",
+   "value": "+5.1"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / ours, alpha=0.5, 4,800 pairs",
+   "col": "dR window answers CI",
+   "value": "[3.0, 7.2]"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / ours, alpha=0.5, 4,800 pairs",
+   "col": "dIoU with window",
+   "value": "-0.7"
+  },
+  {
+   "panel": "d",
+   "row": "block2 / ours, alpha=0.5, 4,800 pairs",
+   "col": "dIoU with window CI",
+   "value": "[-1.1, -0.2]"
+  }
+ ]
+}

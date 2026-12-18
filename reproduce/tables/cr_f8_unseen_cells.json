@@ -1,0 +1,920 @@
+[
+ {
+  "panel": "a",
+  "row": "noise, 40",
+  "col": "base psi (printed)",
+  "value": "0.06"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / ours",
+  "col": "Gamma",
+  "value": "+0.28"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / ours",
+  "col": "lo",
+  "value": "0.21"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / ours",
+  "col": "hi",
+  "value": "0.35"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / ours",
+  "col": "label (printed)",
+  "value": "+0.28"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / sft",
+  "col": "Gamma",
+  "value": "-0.04"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / sft",
+  "col": "lo",
+  "value": "-0.06"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / sft",
+  "col": "hi",
+  "value": "-0.03"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / big",
+  "col": "Gamma",
+  "value": "+0.36"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / big",
+  "col": "lo",
+  "value": "0.29"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / big",
+  "col": "hi",
+  "value": "0.44"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 40 / big",
+  "col": "label (printed)",
+  "value": "+0.36"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 80",
+  "col": "base psi (printed)",
+  "value": "0.11"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 80 / ours",
+  "col": "Gamma",
+  "value": "+0.58"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 80 / ours",
+  "col": "lo",
+  "value": "0.48"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 80 / ours",
+  "col": "hi",
+  "value": "0.68"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 80 / ours",
+  "col": "label (printed)",
+  "value": "+0.58"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 80 / sft",
+  "col": "Gamma",
+  "value": "-0.08"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 80 / sft",
+  "col": "lo",
+  "value": "-0.09"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 80 / sft",
+  "col": "hi",
+  "value": "-0.06"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120",
+  "col": "base psi (printed)",
+  "value": "0.13"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / ours",
+  "col": "Gamma",
+  "value": "+0.85"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / ours",
+  "col": "lo",
+  "value": "0.74"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / ours",
+  "col": "hi",
+  "value": "0.97"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / ours",
+  "col": "label (printed)",
+  "value": "+0.85"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / sft",
+  "col": "Gamma",
+  "value": "-0.10"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / sft",
+  "col": "lo",
+  "value": "-0.12"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / sft",
+  "col": "hi",
+  "value": "-0.08"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / big",
+  "col": "Gamma",
+  "value": "+1.47"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / big",
+  "col": "lo",
+  "value": "1.33"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / big",
+  "col": "hi",
+  "value": "1.61"
+ },
+ {
+  "panel": "a",
+  "row": "noise, 120 / big",
+  "col": "label (printed)",
+  "value": "+1.47"
+ },
+ {
+  "panel": "a",
+  "row": "resolution band",
+  "col": "half-width (printed)",
+  "value": "0.030"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3",
+  "col": "base psi (printed)",
+  "value": "0.03"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / ours",
+  "col": "Gamma",
+  "value": "+0.25"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / ours",
+  "col": "lo",
+  "value": "0.18"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / ours",
+  "col": "hi",
+  "value": "0.32"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / ours",
+  "col": "label (printed)",
+  "value": "+0.25"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / sft",
+  "col": "Gamma",
+  "value": "-0.01"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / sft",
+  "col": "lo",
+  "value": "-0.03"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / sft",
+  "col": "hi",
+  "value": "0.00"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / big",
+  "col": "Gamma",
+  "value": "+0.38"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / big",
+  "col": "lo",
+  "value": "0.32"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / big",
+  "col": "hi",
+  "value": "0.45"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 3 / big",
+  "col": "label (printed)",
+  "value": "+0.38"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 6",
+  "col": "base psi (printed)",
+  "value": "0.04"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 6 / ours",
+  "col": "Gamma",
+  "value": "+0.59"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 6 / ours",
+  "col": "lo",
+  "value": "0.49"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 6 / ours",
+  "col": "hi",
+  "value": "0.70"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 6 / ours",
+  "col": "label (printed)",
+  "value": "+0.59"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 6 / sft",
+  "col": "Gamma",
+  "value": "-0.02"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 6 / sft",
+  "col": "lo",
+  "value": "-0.04"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 6 / sft",
+  "col": "hi",
+  "value": "0.00"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10",
+  "col": "base psi (printed)",
+  "value": "0.07"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / ours",
+  "col": "Gamma",
+  "value": "+0.97"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / ours",
+  "col": "lo",
+  "value": "0.85"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / ours",
+  "col": "hi",
+  "value": "1.09"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / ours",
+  "col": "label (printed)",
+  "value": "+0.97"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / sft",
+  "col": "Gamma",
+  "value": "-0.02"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / sft",
+  "col": "lo",
+  "value": "-0.04"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / sft",
+  "col": "hi",
+  "value": "-0.00"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / big",
+  "col": "Gamma",
+  "value": "+1.78"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / big",
+  "col": "lo",
+  "value": "1.64"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / big",
+  "col": "hi",
+  "value": "1.92"
+ },
+ {
+  "panel": "b",
+  "row": "Gaussian blur, 10 / big",
+  "col": "label (printed)",
+  "value": "+1.78"
+ },
+ {
+  "panel": "b",
+  "row": "resolution band",
+  "col": "half-width (printed)",
+  "value": "0.049"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / noise",
+  "col": "Gamma",
+  "value": "+0.15"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / noise",
+  "col": "lo",
+  "value": "0.07"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / noise",
+  "col": "hi",
+  "value": "0.26"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / Gaussian blur",
+  "col": "Gamma",
+  "value": "+0.16"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / Gaussian blur",
+  "col": "lo",
+  "value": "0.08"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / Gaussian blur",
+  "col": "hi",
+  "value": "0.25"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / patch scrambling",
+  "col": "Gamma",
+  "value": "+1.52"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / patch scrambling",
+  "col": "lo",
+  "value": "1.23"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / patch scrambling",
+  "col": "hi",
+  "value": "1.82"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5 / patch scrambling",
+  "col": "label (printed)",
+  "value": "+1.52"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / noise",
+  "col": "Gamma",
+  "value": "+0.15"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / noise",
+  "col": "lo",
+  "value": "0.02"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / noise",
+  "col": "hi",
+  "value": "0.30"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / Gaussian blur",
+  "col": "Gamma",
+  "value": "+0.07"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / Gaussian blur",
+  "col": "lo",
+  "value": "0.01"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / Gaussian blur",
+  "col": "hi",
+  "value": "0.16"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / patch scrambling",
+  "col": "Gamma",
+  "value": "+1.34"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / patch scrambling",
+  "col": "lo",
+  "value": "1.00"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / patch scrambling",
+  "col": "hi",
+  "value": "1.71"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=0.5, β=0.03 / patch scrambling",
+  "col": "label (printed)",
+  "value": "+1.34"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / noise",
+  "col": "Gamma",
+  "value": "+0.07"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / noise",
+  "col": "lo",
+  "value": "-0.01"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / noise",
+  "col": "hi",
+  "value": "0.14"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / Gaussian blur",
+  "col": "Gamma",
+  "value": "+0.08"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / Gaussian blur",
+  "col": "lo",
+  "value": "0.02"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / Gaussian blur",
+  "col": "hi",
+  "value": "0.14"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / patch scrambling",
+  "col": "Gamma",
+  "value": "+1.12"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / patch scrambling",
+  "col": "lo",
+  "value": "0.87"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / patch scrambling",
+  "col": "hi",
+  "value": "1.38"
+ },
+ {
+  "panel": "c",
+  "row": "Qwen2.5-VL-7B / α=1 / patch scrambling",
+  "col": "label (printed)",
+  "value": "+1.12"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / noise",
+  "col": "Gamma",
+  "value": "+0.28"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / noise",
+  "col": "lo",
+  "value": "0.16"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / noise",
+  "col": "hi",
+  "value": "0.40"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / Gaussian blur",
+  "col": "Gamma",
+  "value": "+0.27"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / Gaussian blur",
+  "col": "lo",
+  "value": "0.16"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / Gaussian blur",
+  "col": "hi",
+  "value": "0.39"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / patch scrambling",
+  "col": "Gamma",
+  "value": "+1.79"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / patch scrambling",
+  "col": "lo",
+  "value": "1.55"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / patch scrambling",
+  "col": "hi",
+  "value": "2.05"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.25 / patch scrambling",
+  "col": "label (printed)",
+  "value": "+1.79"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / noise",
+  "col": "Gamma",
+  "value": "+0.23"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / noise",
+  "col": "lo",
+  "value": "0.13"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / noise",
+  "col": "hi",
+  "value": "0.35"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / Gaussian blur",
+  "col": "Gamma",
+  "value": "+0.23"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / Gaussian blur",
+  "col": "lo",
+  "value": "0.14"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / Gaussian blur",
+  "col": "hi",
+  "value": "0.34"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / patch scrambling",
+  "col": "Gamma",
+  "value": "+1.29"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / patch scrambling",
+  "col": "lo",
+  "value": "1.11"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / patch scrambling",
+  "col": "hi",
+  "value": "1.48"
+ },
+ {
+  "panel": "c",
+  "row": "TimeZero / α=0.5 / patch scrambling",
+  "col": "label (printed)",
+  "value": "+1.29"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / noise",
+  "col": "Gamma",
+  "value": "+0.06"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / noise",
+  "col": "lo",
+  "value": "0.01"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / noise",
+  "col": "hi",
+  "value": "0.11"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / Gaussian blur",
+  "col": "Gamma",
+  "value": "+0.09"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / Gaussian blur",
+  "col": "lo",
+  "value": "0.02"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / Gaussian blur",
+  "col": "hi",
+  "value": "0.15"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / patch scrambling",
+  "col": "Gamma",
+  "value": "+1.48"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / patch scrambling",
+  "col": "lo",
+  "value": "1.24"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / patch scrambling",
+  "col": "hi",
+  "value": "1.69"
+ },
+ {
+  "panel": "c",
+  "row": "Time-R1 / α=0.5 / patch scrambling",
+  "col": "label (printed)",
+  "value": "+1.48"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / noise",
+  "col": "Gamma",
+  "value": "+0.21"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / noise",
+  "col": "lo",
+  "value": "0.13"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / noise",
+  "col": "hi",
+  "value": "0.30"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / Gaussian blur",
+  "col": "Gamma",
+  "value": "+0.17"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / Gaussian blur",
+  "col": "lo",
+  "value": "0.10"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / Gaussian blur",
+  "col": "hi",
+  "value": "0.26"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / patch scrambling",
+  "col": "Gamma",
+  "value": "+1.25"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / patch scrambling",
+  "col": "lo",
+  "value": "1.11"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / patch scrambling",
+  "col": "hi",
+  "value": "1.38"
+ },
+ {
+  "panel": "c",
+  "row": "VideoChat-R1 / α=0.5 / patch scrambling",
+  "col": "label (printed)",
+  "value": "+1.25"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / noise",
+  "col": "Gamma",
+  "value": "+0.25"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / noise",
+  "col": "lo",
+  "value": "0.18"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / noise",
+  "col": "hi",
+  "value": "0.35"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / Gaussian blur",
+  "col": "Gamma",
+  "value": "+0.38"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / Gaussian blur",
+  "col": "lo",
+  "value": "0.31"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / Gaussian blur",
+  "col": "hi",
+  "value": "0.46"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / patch scrambling",
+  "col": "Gamma",
+  "value": "+1.23"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / patch scrambling",
+  "col": "lo",
+  "value": "1.10"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / patch scrambling",
+  "col": "hi",
+  "value": "1.35"
+ },
+ {
+  "panel": "c",
+  "row": "TimeLens-8B / α=0.5 / patch scrambling",
+  "col": "label (printed)",
+  "value": "+1.23"
+ },
+ {
+  "panel": "c",
+  "row": "resolution band",
+  "col": "half-width (printed)",
+  "value": "0.065"
+ },
+ {
+  "panel": "caption",
+  "row": "resolution",
+  "col": "noise",
+  "value": "0.030"
+ },
+ {
+  "panel": "caption",
+  "row": "resolution",
+  "col": "blur",
+  "value": "0.049"
+ },
+ {
+  "panel": "caption",
+  "row": "resolution",
+  "col": "scrambling",
+  "value": "0.065"
+ },
+ {
+  "panel": "caption",
+  "row": "placebo drops within",
+  "col": "nats per token",
+  "value": "0.09"
+ },
+ {
+  "panel": "caption",
+  "row": "questions",
+  "col": "top panels",
+  "value": "600"
+ },
+ {
+  "panel": "caption",
+  "row": "questions",
+  "col": "bottom panels",
+  "value": "200"
+ }
+]

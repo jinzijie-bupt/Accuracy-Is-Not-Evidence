@@ -1,0 +1,625 @@
+{
+ "table": "Table 9",
+ "label": "tab:behaviour-full",
+ "note": "values as printed in the camera-ready paper, parsed from its LaTeX source",
+ "cells": [
+  {
+   "panel": "a_507",
+   "row": "Qwen2.5-VL-7B, base",
+   "col": "clean",
+   "value": "0.538"
+  },
+  {
+   "panel": "a_507",
+   "row": "Qwen2.5-VL-7B, base",
+   "col": "mask xE",
+   "value": "0.188"
+  },
+  {
+   "panel": "a_507",
+   "row": "Qwen2.5-VL-7B, base",
+   "col": "mask xO",
+   "value": "0.559"
+  },
+  {
+   "panel": "a_507",
+   "row": "Qwen2.5-VL-7B, base",
+   "col": "swap xE",
+   "value": "0.246"
+  },
+  {
+   "panel": "a_507",
+   "row": "Qwen2.5-VL-7B, base",
+   "col": "swap xO",
+   "value": "0.562"
+  },
+  {
+   "panel": "a_507",
+   "row": "Qwen2.5-VL-7B, base",
+   "col": "all-black",
+   "value": "0.000"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "clean",
+   "value": "0.591"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "mask xE",
+   "value": "0.055"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "mask xO",
+   "value": "0.630"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "swap xE",
+   "value": "0.181"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "swap xO",
+   "value": "0.630"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "all-black",
+   "value": "0.000"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "dshare swap",
+   "value": "+15.0"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "dshare mask",
+   "value": "+24.9"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, timestamps only",
+   "col": "clean",
+   "value": "0.566"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, timestamps only",
+   "col": "mask xE",
+   "value": "0.010"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, timestamps only",
+   "col": "mask xO",
+   "value": "0.692"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, timestamps only",
+   "col": "swap xE",
+   "value": "0.116"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, timestamps only",
+   "col": "swap xO",
+   "value": "0.651"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, timestamps only",
+   "col": "all-black",
+   "value": "0.000"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, timestamps only",
+   "col": "dshare swap",
+   "value": "+26.0"
+  },
+  {
+   "panel": "a_507",
+   "row": "ours, alpha=0.5, timestamps only",
+   "col": "dshare mask",
+   "value": "+32.2"
+  },
+  {
+   "panel": "a_507",
+   "row": "TimeZero, base",
+   "col": "clean",
+   "value": "0.704"
+  },
+  {
+   "panel": "a_507",
+   "row": "TimeZero, base",
+   "col": "mask xE",
+   "value": "0.236"
+  },
+  {
+   "panel": "a_507",
+   "row": "TimeZero, base",
+   "col": "mask xO",
+   "value": "0.727"
+  },
+  {
+   "panel": "a_507",
+   "row": "TimeZero, base",
+   "col": "swap xE",
+   "value": "0.290"
+  },
+  {
+   "panel": "a_507",
+   "row": "TimeZero, base",
+   "col": "swap xO",
+   "value": "0.727"
+  },
+  {
+   "panel": "a_507",
+   "row": "TimeZero, base",
+   "col": "all-black",
+   "value": "0.141"
+  },
+  {
+   "panel": "a_507",
+   "row": "IoU-GRPO + ours",
+   "col": "clean",
+   "value": "0.715"
+  },
+  {
+   "panel": "a_507",
+   "row": "IoU-GRPO + ours",
+   "col": "mask xE",
+   "value": "0.204"
+  },
+  {
+   "panel": "a_507",
+   "row": "IoU-GRPO + ours",
+   "col": "mask xO",
+   "value": "0.735"
+  },
+  {
+   "panel": "a_507",
+   "row": "IoU-GRPO + ours",
+   "col": "swap xE",
+   "value": "0.237"
+  },
+  {
+   "panel": "a_507",
+   "row": "IoU-GRPO + ours",
+   "col": "swap xO",
+   "value": "0.734"
+  },
+  {
+   "panel": "a_507",
+   "row": "IoU-GRPO + ours",
+   "col": "all-black",
+   "value": "0.084"
+  },
+  {
+   "panel": "a_507",
+   "row": "IoU-GRPO + ours",
+   "col": "dshare swap",
+   "value": "+7.6"
+  },
+  {
+   "panel": "a_507",
+   "row": "IoU-GRPO + ours",
+   "col": "dshare mask",
+   "value": "+4.7"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "n_cap",
+   "value": "110"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "Gamma all",
+   "value": "+0.01"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "Gamma all ci",
+   "value": "[-0.06, 0.07]"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "n answered",
+   "value": "108"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "Gamma answered",
+   "value": "+0.01"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO, 2 fps",
+   "col": "Gamma answered ci",
+   "value": "[-0.06, 0.08]"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours, 2 fps",
+   "col": "n_cap",
+   "value": "110"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours, 2 fps",
+   "col": "Gamma all",
+   "value": "+0.85"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours, 2 fps",
+   "col": "n answered",
+   "value": "108"
+  },
+  {
+   "panel": "c",
+   "row": "IoU-GRPO + ours, 2 fps",
+   "col": "Gamma answered",
+   "value": "+0.83"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5",
+   "col": "n_cap",
+   "value": "108"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5",
+   "col": "Gamma all",
+   "value": "+1.62"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5",
+   "col": "n answered",
+   "value": "72"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5",
+   "col": "Gamma answered",
+   "value": "+1.02"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "n_cap",
+   "value": "107"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "Gamma all",
+   "value": "+1.62"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "n answered",
+   "value": "54"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, seed 3",
+   "col": "Gamma answered",
+   "value": "+1.01"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "n_cap",
+   "value": "105"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "Gamma all",
+   "value": "-0.13"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "Gamma all ci",
+   "value": "[-0.21, -0.06]"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "n answered",
+   "value": "105"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "Gamma answered",
+   "value": "-0.13"
+  },
+  {
+   "panel": "c",
+   "row": "SFT, 4,800 pairs",
+   "col": "Gamma answered ci",
+   "value": "[-0.21, -0.06]"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, 4,800 pairs",
+   "col": "n_cap",
+   "value": "105"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, 4,800 pairs",
+   "col": "Gamma all",
+   "value": "+2.77"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, 4,800 pairs",
+   "col": "n answered",
+   "value": "79"
+  },
+  {
+   "panel": "c",
+   "row": "ours, alpha=0.5, 4,800 pairs",
+   "col": "Gamma answered",
+   "value": "+2.57"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 1",
+   "col": "dR",
+   "value": "+15.9"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 1",
+   "col": "Gamma",
+   "value": "+0.04"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 1",
+   "col": "Gamma ci",
+   "value": "[0.02, 0.07]"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 1",
+   "col": "correct under mask",
+   "value": "0.29 -> 0.32"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 1",
+   "col": "dshare mask",
+   "value": "+3.4"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 1",
+   "col": "dshare mask ci",
+   "value": "[-1.8, 8.7]"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 1",
+   "col": "mismatched",
+   "value": "0.046"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 2",
+   "col": "dR",
+   "value": "+15.8"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 2",
+   "col": "Gamma",
+   "value": "-0.07"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 2",
+   "col": "Gamma ci",
+   "value": "[-0.10, -0.05]"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 2",
+   "col": "correct under mask",
+   "value": "0.30 -> 0.25"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 2",
+   "col": "dshare mask",
+   "value": "+10.4"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO, seed 2",
+   "col": "dshare mask ci",
+   "value": "[5.5, 15.6]"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "dR",
+   "value": "+15.3"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "Gamma",
+   "value": "+0.88"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "correct under mask",
+   "value": "0.29 -> 0.23"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "dshare mask",
+   "value": "+12.8"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "dshare mask ci",
+   "value": "[7.9, 17.8]"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 1",
+   "col": "mismatched",
+   "value": "0.057"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "dR",
+   "value": "+15.9"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "Gamma",
+   "value": "+0.92"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "correct under mask",
+   "value": "0.29 -> 0.18"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "dshare mask",
+   "value": "+15.8"
+  },
+  {
+   "panel": "d",
+   "row": "IoU-GRPO + ours, seed 2",
+   "col": "dshare mask ci",
+   "value": "[10.9, 20.9]"
+  },
+  {
+   "panel": "d",
+   "row": "SFT, after 800 pairs",
+   "col": "dR",
+   "value": "+7.1"
+  },
+  {
+   "panel": "d",
+   "row": "SFT, after 800 pairs",
+   "col": "Gamma",
+   "value": "-0.13"
+  },
+  {
+   "panel": "d",
+   "row": "SFT, after 800 pairs",
+   "col": "Gamma ci",
+   "value": "[-0.20, -0.06]"
+  },
+  {
+   "panel": "d",
+   "row": "SFT, after 800 pairs",
+   "col": "correct under mask",
+   "value": "0.27 -> 0.39"
+  },
+  {
+   "panel": "d",
+   "row": "SFT, after 800 pairs",
+   "col": "dshare mask",
+   "value": "-7.5"
+  },
+  {
+   "panel": "d",
+   "row": "SFT, after 800 pairs",
+   "col": "dshare mask ci",
+   "value": "[-11.9, -2.9]"
+  },
+  {
+   "panel": "d",
+   "row": "SFT, after 800 pairs",
+   "col": "mismatched",
+   "value": "0.092"
+  },
+  {
+   "panel": "d",
+   "row": "ours, alpha=0.5",
+   "col": "dR",
+   "value": "+8.1"
+  },
+  {
+   "panel": "d",
+   "row": "ours, alpha=0.5",
+   "col": "Gamma",
+   "value": "+2.77"
+  },
+  {
+   "panel": "d",
+   "row": "ours, alpha=0.5",
+   "col": "correct under mask",
+   "value": "0.27 -> 0.20"
+  },
+  {
+   "panel": "d",
+   "row": "ours, alpha=0.5",
+   "col": "dshare mask",
+   "value": "+10.5"
+  },
+  {
+   "panel": "d",
+   "row": "ours, alpha=0.5",
+   "col": "dshare mask ci",
+   "value": "[6.0, 15.2]"
+  },
+  {
+   "panel": "d",
+   "row": "ours, alpha=0.5",
+   "col": "mismatched",
+   "value": "0.373"
+  },
+  {
+   "panel": "note",
+   "row": "mismatched, bases",
+   "col": "2 fps base",
+   "value": "0.288"
+  },
+  {
+   "panel": "note",
+   "row": "mismatched, bases",
+   "col": "4,800-pair base",
+   "value": "0.275"
+  }
+ ]
+}
