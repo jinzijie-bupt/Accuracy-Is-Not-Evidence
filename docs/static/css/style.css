@@ -405,3 +405,7 @@ img.ld, img.err { color: transparent; background: rgba(127,127,127,.18); }
 
 /* link buttons: Hugging Face logo is a colour image, the others are drawn in currentColor */
 .links img.ico { width: 19px; height: 19px; flex: none; display: inline-block; vertical-align: -0.2em; }
+
+/* author homepage link: same colour as the names, underlined on hover */
+.authors a { color: inherit; text-decoration: none; border-bottom: 1px solid currentColor; }
+.authors a:hover { opacity: .8; }
