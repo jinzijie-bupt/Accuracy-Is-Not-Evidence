@@ -1,0 +1,26 @@
+# SFT baseline: the answer likelihood only, margin terms off.
+# Train:  python scripts/train.py --config configs/qwen7b-sft-s0.yaml --out runs/qwen7b-sft-s0
+# Every key under `train` is a command-line flag of scripts/train.py (dashes as underscores).
+name: evidence-audit-qwen7b-sft-s0
+adapter: jinzijie-bupt/evidence-audit-qwen7b-sft-s0
+base: Qwen/Qwen2.5-VL-7B-Instruct
+transformers: "4.51"            # software stack of the training run
+requirements: requirements-tf451.txt
+script: scripts/train.py
+optimizer_steps: 300
+load:                             # released weights per transformers version
+  transformers-4.51: {adapter: jinzijie-bupt/evidence-audit-qwen7b-sft-s0}
+  transformers-5: {adapter: jinzijie-bupt/evidence-audit-qwen7b-sft-s0, subfolder: transformers-v5}
+train:
+  objective: mean
+  ops: swap,mask,blur,tshift,shuffle
+  limit: 2400
+  seed: 0
+  npole: false
+  alpha: 1.0
+  beta: 1.0e-9
+  rand_hinge: 0.0
+  accum: 8
+  lr: 5.0e-6
+  prompt_style: timer1_default
+  answer_style: timer1

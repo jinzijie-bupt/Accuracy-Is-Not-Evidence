@@ -1,0 +1,29 @@
+# Placebo-controlled objective, alpha 0.5 (main model).
+# Train:  python scripts/train.py --config configs/qwen7b-pc-a05-s0.yaml --out runs/qwen7b-pc-a05-s0
+# Every key under `train` is a command-line flag of scripts/train.py (dashes as underscores).
+name: evidence-audit-qwen7b-pc-a05-s0
+adapter: jinzijie-bupt/evidence-audit-qwen7b-pc-a05-s0
+base: Qwen/Qwen2.5-VL-7B-Instruct
+transformers: "4.51"            # software stack of the training run
+requirements: requirements-tf451.txt
+script: scripts/train.py
+optimizer_steps: 300
+load:                             # released weights per transformers version
+  transformers-4.51: {adapter: jinzijie-bupt/evidence-audit-qwen7b-pc-a05-s0}
+  transformers-5: {adapter: jinzijie-bupt/evidence-audit-qwen7b-pc-a05-s0, subfolder: transformers-v5}
+train:
+  objective: groupdro
+  ops: swap,mask,blur,tshift,shuffle
+  limit: 2400
+  seed: 0
+  npole: true
+  dro_group_standardize: true
+  alpha: 0.5
+  beta: 0.1
+  rand_hinge: 1.0
+  rand_ratio: 1.25
+  rand_slack: 0.10
+  accum: 8
+  lr: 5.0e-6
+  prompt_style: timer1_default
+  answer_style: timer1

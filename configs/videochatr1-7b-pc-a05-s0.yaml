@@ -1,0 +1,29 @@
+# Placebo-controlled objective, alpha 0.5, in VideoChat-R1's prompt and answer format.
+# Train:  python scripts/train.py --config configs/videochatr1-7b-pc-a05-s0.yaml --out runs/videochatr1-7b-pc-a05-s0
+# Every key under `train` is a command-line flag of scripts/train.py (dashes as underscores).
+name: evidence-audit-videochatr1-7b-pc-a05-s0
+adapter: jinzijie-bupt/evidence-audit-videochatr1-7b-pc-a05-s0
+base: OpenGVLab/VideoChat-R1_7B
+transformers: "4.51"            # software stack of the training run
+requirements: requirements-tf451.txt
+script: scripts/train.py
+optimizer_steps: 300
+load:                             # released weights per transformers version
+  transformers-4.51: {adapter: jinzijie-bupt/evidence-audit-videochatr1-7b-pc-a05-s0}
+  transformers-5: {adapter: jinzijie-bupt/evidence-audit-videochatr1-7b-pc-a05-s0, subfolder: transformers-v5}
+train:
+  objective: groupdro
+  ops: swap,mask,blur,tshift,shuffle
+  limit: 2400
+  seed: 0
+  npole: true
+  dro_group_standardize: true
+  alpha: 0.5
+  beta: 0.1
+  rand_hinge: 1.0
+  rand_ratio: 1.25
+  rand_slack: 0.10
+  accum: 8
+  lr: 5.0e-6
+  prompt_style: vchat
+  answer_style: vchat

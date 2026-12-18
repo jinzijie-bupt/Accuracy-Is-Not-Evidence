@@ -1,0 +1,33 @@
+# IoU-GRPO plus the placebo-controlled term, lambda 0.01.
+# Train:  python scripts/train_iougrpo.py --config configs/timezero7b-iougrpo-pc-lam001-s0.yaml --out runs/timezero7b-iougrpo-pc-lam001-s0
+# Every key under `train` is a command-line flag of scripts/train_iougrpo.py (dashes as underscores).
+name: evidence-audit-timezero7b-iougrpo-pc-lam001-s0
+adapter: jinzijie-bupt/evidence-audit-timezero7b-iougrpo-pc-lam001-s0
+base: wwwyyy/TimeZero-Charades-7B
+transformers: "4.51"            # software stack of the training run
+requirements: requirements-tf451.txt
+script: scripts/train_iougrpo.py
+optimizer_steps: 600
+load:                             # released weights per transformers version
+  transformers-4.51: {adapter: jinzijie-bupt/evidence-audit-timezero7b-iougrpo-pc-lam001-s0}
+train:
+  limit: 2400
+  seed: 0
+  lr: 1.0e-5
+  beta: 0.04
+  num_generations: 8
+  questions_per_step: 4
+  warmup_steps: 20
+  max_new_tokens: 64
+  prompt_style: timer1_default
+  attn_implementation: flash_attention_2
+  lam: 0.01
+  ev_objective: groupdro
+  ev_alpha: 0.5
+  ev_beta: 0.1
+  ev_npole: 1
+  ev_rand_hinge: 1.0
+  ev_rand_ratio: 1.25
+  ev_rand_slack: 0.10
+  ev_dro_group_standardize: 1
+  ev_dro_every: 8

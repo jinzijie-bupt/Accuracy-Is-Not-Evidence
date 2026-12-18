@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evidence-audit"
+version = "1.0.0"
+description = "Measuring and training evidence dependence in video temporal grounding"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [
+    {name = "Zijie Jin"},
+    {name = "Shuai Zhao"},
+    {name = "Haoran Tao"},
+    {name = "Chaomin Huang"},
+    {name = "Liwen Luo"},
+]
+requires-python = ">=3.10"
+# Install the exact versions of one transformers stack first (requirements-tf5.txt or requirements-tf451.txt);
+# the bounds below only name what the package imports.
+dependencies = [
+    "numpy",
+    "torch",
+    "transformers>=4.51",
+    "peft",
+    "accelerate",
+    "safetensors",
+    "qwen-vl-utils",
+    "opencv-python-headless",
+    "pyyaml",
+]
+
+[project.optional-dependencies]
+analysis = ["scipy", "matplotlib", "SciencePlots", "pandas", "huggingface_hub"]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://jinzijie-bupt.github.io/Accuracy-Is-Not-Evidence/"
+Paper = "https://arxiv.org/abs/2611.30320"
+Data = "https://huggingface.co/datasets/jinzijie-bupt/Accuracy-Is-Not-Evidence"
+
+[tool.setuptools]
+packages = ["evidence_audit"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

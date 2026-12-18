@@ -1,0 +1,28 @@
+# Placebo-controlled objective, alpha 0.5.
+# Train:  python scripts/train.py --config configs/timezero7b-pc-a05-s0.yaml --out runs/timezero7b-pc-a05-s0
+# Every key under `train` is a command-line flag of scripts/train.py (dashes as underscores).
+name: evidence-audit-timezero7b-pc-a05-s0
+adapter: jinzijie-bupt/evidence-audit-timezero7b-pc-a05-s0
+base: wwwyyy/TimeZero-Charades-7B
+transformers: "5"            # software stack of the training run
+requirements: requirements-tf5.txt
+script: scripts/train.py
+optimizer_steps: 300
+load:                             # released weights per transformers version
+  transformers-5: {adapter: jinzijie-bupt/evidence-audit-timezero7b-pc-a05-s0}
+train:
+  objective: groupdro
+  ops: swap,mask,blur,tshift,shuffle
+  limit: 2400
+  seed: 0
+  npole: true
+  dro_group_standardize: true
+  alpha: 0.5
+  beta: 0.1
+  rand_hinge: 1.0
+  rand_ratio: 1.25
+  rand_slack: 0.10
+  accum: 8
+  lr: 5.0e-6
+  prompt_style: timer1_default
+  answer_style: timer1

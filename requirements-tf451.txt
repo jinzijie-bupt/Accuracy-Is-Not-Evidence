@@ -1,6 +1,6 @@
-# transformers 4.51 stack (adapters marked "transformers 4.51" in their model cards; 29_/30_ GRPO trainers).
-# Versions recorded by the author-response training runs (Python 3.10). FlashAttention-2 was enabled through
-# setup/attn_launch.py; its version was not recorded (any build matching torch 2.5.1 / your CUDA).
+# transformers 4.51 stack (adapters marked "transformers 4.51" in their model cards; scripts/train_iougrpo.py).
+# Versions recorded by the IoU-GRPO training runs (Python 3.10). The IoU-GRPO configs use FlashAttention-2; its version
+# was not recorded (any build matching torch 2.5.1 / your CUDA).
 torch==2.5.1
 torchvision==0.20.1
 transformers==4.51.3
