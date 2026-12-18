@@ -84,11 +84,16 @@ def main(argv=None):
     ap.add_argument("--gpu", type=int, default=0)
     ap.add_argument("--tol", type=float, default=1e-3)
     ap.add_argument("--workdir", required=True)
+    ap.add_argument("--research-code", default=None,
+                    help="folder holding the tag's code/ (default: extract it from the git tag)")
     args = ap.parse_args(argv)
     if not os.environ.get("DATA_ROOT"):
         ap.error("set DATA_ROOT (the folder holding data/charades_sta/)")
     os.makedirs(args.workdir, exist_ok=True)
-    old_script = extract_research_code(os.path.join(args.workdir, "research_code"))
+    if args.research_code:
+        old_script = os.path.join(args.research_code, RESEARCH_AUDIT)
+    else:
+        old_script = extract_research_code(os.path.join(args.workdir, "research_code"))
     anno = os.path.join(os.environ["DATA_ROOT"], "data", "charades_sta", "anno", "charades_sta_test.txt")
     common = ["--model", args.model, "--anno", anno, "--n", str(args.n), "--offset", str(args.offset),
               "--ops", args.ops, "--prompt-style", args.prompt_style, "--answer-style", args.answer_style,
@@ -99,7 +104,7 @@ def main(argv=None):
     out_new = os.path.join(args.workdir, "package_audit.json")
     subprocess.run([sys.executable, old_script] + common + ["--out", out_old], check=True)
     subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "audit.py")] + common
-                   + ["--no-key-check", "--out", out_new], check=True)
+                   + ["--out", out_new], check=True)  # keeps the adapter key check: a mismatch would be a silent no-op
     rep, ok = compare(json.load(open(out_old)), json.load(open(out_new)), [o for o in args.ops.split(",") if o], args.tol)
     rep["tol"] = args.tol
     rep["result"] = "EQUIVALENT" if ok else "DIFFERENT"

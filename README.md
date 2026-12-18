@@ -103,6 +103,40 @@ One group at a time (after the download):
 
 The qualitative-case figure also needs the two Charades-STA videos named in `reproduce/assets/source_videos/` and is skipped without them. The schematic figures are built by `reproduce/concept_figures/*/build.py`.
 
+**Where each output appears in the paper.** Table and figure numbers are those of the camera-ready PDF. The paper merges and trims the outputs: a table may show only some rows or columns of an output, and intervals for the appendix cells are kept in the released data. Values the paper takes from an output are the output's values.
+
+| Output | Camera-ready |
+|---|---|
+| `T1_audit.tex` | Table 6 (Appendix C, both panels), Table 7 (Appendix D, accuracy column), Table 1 (the three released checkpoints' ΔR@0.5 only) |
+| `T2_objectives.tex` | Table 7 (Appendix D) |
+| `T3_families.tex` | Table 2 (swap Γ and own placebo drop at α = 0.5), Table 6 (Appendix C) |
+| `T4_split.tex` | Table 9 (Appendix E) |
+| `S1_audit_matrix.tex` | Table 6 (Appendix C), Table 7 (Appendix D) |
+| `S2_alpha_beta_grid.tex` | Table 2, Table 7 (Appendix D), Figure 7 |
+| `S3_black_screen.tex` | Table 5(a) (Appendix B) |
+| `S4_foreign_query.tex` | not a table in the paper; quoted in Appendix E ("The query") and drawn in Figure 5(d) |
+| `S5_reannotation.tex` | Table 5(b) (Appendix B), Figure 3(b,c) |
+| `S6_behavioural.tex` | Table 9 (Appendix E), Figure 5(a) |
+| `S7_operator_components.tex` | Table 7 (Appendix D) |
+| `S8_out_of_distribution.tex` | Table 10 (Appendix F), Table 2 (QVHighlights columns) |
+| `S9_window_oracle.tex` | Table 5(c) (Appendix B) |
+| `S11_query_specificity.tex` | not a table in the paper; quoted in Appendix E ("The query") and drawn in Figure 5(b) |
+| `S12_newly_correct.tex`, `S16_newly_psi.tex` | Table 6(b) (Appendix C) |
+| `S13_message_order.tex` | not a table in the paper; the ΔR@0.5 values are quoted in Appendix A ("Message order") |
+| `S14_charades_cd.tex` | Table 10 (Appendix F, Charades-CD panel) |
+| `S15_scale.tex` | Table 4(e) (Appendix B) |
+| `S17_unseen_operators.tex` | Figure 8(c), Table 2 (patch-scrambling column) |
+| `fig1_map` | Figure 1(b,c), drawn from the same readouts with a different layout |
+| `fig2_findings` | Figure 3, same readouts, different layout |
+| `fig5_mechanism` | Figure 4, same readouts, different layout |
+| `fig6_dose` | Figure 7, same readouts, different layout |
+| `fig5_readouts` | Figure 5, same readouts, different layout |
+| `fig8_cases` | Figure 6 (the same two questions, redrawn) |
+| `fig9_ood` | no figure in the paper; its values are in Table 10 and Table 2 |
+| `fig10_dynamics` | no figure in the paper; the trend is described in Appendix D ("Training dynamics") |
+
+Not rebuilt by `make_all.py`, because the paper takes them from readouts that have no builder here: Table 1 except the released-checkpoint ΔR@0.5, the 2 fps matched-training block of Table 6, the checks in Table 4(a-d), the seed, prompt and variant tables (Table 8, Table 7b), the lower block of Table 9, Table 10 outside the Charades-CD and QVHighlights panels, the second-seed and extra-base QVHighlights cells of Table 2, and Figure 8(a,b). Table 3 is the notation table. Figure 1(a) and Figure 2 are schematics.
+
 **Measurements and training** (CUDA GPU). Run each model on a stack its model card names; the base model of a comparison runs on the same stack.
 
 | Step | Command | Stack |

@@ -3,117 +3,243 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Accuracy Is Not Evidence</title>
-<meta name="description" content="Measuring and training evidence dependence in video temporal grounding.">
-<style>
-  :root {
-    --ink: #1d1d1f; --muted: #5f6368; --line: #e3e3e3; --bg: #ffffff; --panel: #f6f7f8; --btn: #1d1d1f; --btn-ink: #ffffff;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink: #e8e8e8; --muted: #a0a4a8; --line: #333; --bg: #141414; --panel: #1d1d1d; --btn: #e8e8e8; --btn-ink: #141414; }
-    figure img { background: #fff; }
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 17px/1.65 "Noto Sans", "Helvetica Neue", Arial, sans-serif; }
-  main { max-width: 960px; margin: 0 auto; padding: 48px 20px 64px; }
-  header { text-align: center; }
-  h1 { font-size: 2.1rem; line-height: 1.25; margin: 0 0 20px; font-weight: 700; }
-  h1 span { display: block; font-weight: 500; font-size: 1.45rem; margin-top: 6px; }
-  .authors { font-size: 1.1rem; margin: 0 0 6px; }
-  .authors a { color: inherit; text-underline-offset: .15em; }
-  .aff { color: var(--muted); font-size: .95rem; margin: 0; }
-  .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin: 24px 0 8px; }
-  .links a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 18px; border-radius: 999px;
-             background: var(--btn); color: var(--btn-ink); text-decoration: none; font-size: .95rem; }
-  .links a.off { opacity: .45; pointer-events: none; }
-  .links svg { width: 17px; height: 17px; fill: currentColor; }
-  h2 { font-size: 1.45rem; margin: 56px 0 12px; padding-bottom: 6px; border-bottom: 1px solid var(--line); }
-  p { margin: 0 0 14px; }
-  figure { margin: 22px 0 8px; }
-  figure img { width: 100%; height: auto; display: block; border-radius: 4px; }
-  figcaption { color: var(--muted); font-size: .92rem; margin-top: 8px; }
-  .pair { display: grid; grid-template-columns: 46fr 54fr; gap: 18px; align-items: center; }
-  @media (max-width: 680px) { .pair { grid-template-columns: 1fr; } h1 { font-size: 1.6rem; } h1 span { font-size: 1.15rem; } }
-  .tldr { background: var(--panel); border-radius: 8px; padding: 16px 20px; margin-top: 28px; }
-  pre { background: var(--panel); border-radius: 8px; padding: 16px; overflow-x: auto; font-size: .85rem; line-height: 1.5; }
-  footer { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 56px; }
-  a { color: inherit; }
-</style>
+<title>Accuracy Is Not Evidence (ICLR 2027)</title>
+<meta name="description" content="A correct interval in video temporal grounding can rest on the event's frames or not. We measure evidence dependence against a placebo edit in the same video, show that post-training for accuracy leaves it flat, and train it directly. ICLR 2027.">
+<meta name="author" content="Zijie Jin, Shuai Zhao, Haoran Tao, Chaomin Huang, Liwen Luo">
+<meta name="theme-color" content="#0b1426">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://jinzijie-bupt.github.io/Accuracy-Is-Not-Evidence/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Accuracy Is Not Evidence">
+<meta property="og:title" content="Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding">
+<meta property="og:description" content="Two models can return the same correct interval while only one rests on the event's frames. We measure this evidence dependence, show that training for accuracy does not raise it, and train it directly. ICLR 2027.">
+<meta property="og:url" content="https://jinzijie-bupt.github.io/Accuracy-Is-Not-Evidence/">
+<meta property="og:image" content="https://jinzijie-bupt.github.io/Accuracy-Is-Not-Evidence/static/images/teaser.png">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="970">
+<meta property="og:image:alt" content="Figure 1 of the paper: the same correct interval rests on the event for our model and not for the base.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Accuracy Is Not Evidence (ICLR 2027)">
+<meta name="twitter:description" content="Measuring and training evidence dependence in video temporal grounding.">
+<meta name="twitter:image" content="https://jinzijie-bupt.github.io/Accuracy-Is-Not-Evidence/static/images/teaser.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B7034'/%3E%3Crect x='6' y='19' width='8' height='7' rx='1.5' fill='%23ffffff' fill-opacity='.55'/%3E%3Crect x='17' y='7' width='9' height='19' rx='1.5' fill='%23ffffff'/%3E%3C/svg%3E">
+<link rel="preload" as="image" href="static/frames/q68_00.jpg">
+<link rel="stylesheet" href="static/css/style.css?v=df5bdd5307">
+<script>(function(d){var r=d.documentElement;r.className+=" js";try{var q=location.search;if(/[?&]motion=off/.test(q)||(!/[?&]motion=on/.test(q)&&window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches))r.className+=" rm";}catch(e){}})(document);</script>
 </head>
 <body>
-<main>
-<header>
-  <h1>Accuracy Is Not Evidence<span>Measuring and Training Evidence Dependence in Video Temporal Grounding</span></h1>
-  <p><span aria-hidden="true">🎉</span> <strong>Accepted at ICLR 2027!</strong></p>
-  <p class="authors"><a href="https://jinzijie-bupt.github.io/" target="_blank" rel="noopener">Zijie Jin</a><sup>1</sup>, Shuai Zhao<sup>1,†</sup>, Haoran Tao<sup>2</sup>, Chaomin Huang<sup>3</sup>, Liwen Luo<sup>4</sup></p>
-  <p class="aff"><sup>1</sup>Beijing University of Posts and Telecommunications &nbsp; <sup>2</sup>Institute of Automation, Chinese Academy of Sciences</p>
-  <p class="aff"><sup>3</sup>Peking University &nbsp; <sup>4</sup>Independent Researcher &nbsp; <sup>†</sup>Corresponding author</p>
-  <nav class="links">
-    <a id="paper-link" href="https://arxiv.org/abs/2611.30320"><svg viewBox="0 0 384 512"><path d="M224 136V0H24C10.7 0 0 10.7 0 24v464c0 13.3 10.7 24 24 24h336c13.3 0 24-10.7 24-24V160H248c-13.2 0-24-10.8-24-24zm160-14.1v6.1H256V0h6.1c6.4 0 12.5 2.5 17 7l97.9 98c4.5 4.5 7 10.6 7 16.9z"/></svg>Paper (arXiv)</a>
-    <a href="https://github.com/jinzijie-bupt/Accuracy-Is-Not-Evidence"><svg viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8z"/></svg>Code</a>
-    <a href="https://huggingface.co/jinzijie-bupt"><svg viewBox="0 0 512 512"><path d="M239.1 6.3l-208 78c-18.7 7-31.1 25-31.1 45v225.1c0 18.2 10.3 34.8 26.5 42.9l208 104c13.5 6.8 29.4 6.8 42.9 0l208-104c16.3-8.1 26.5-24.8 26.5-42.9V129.3c0-20-12.4-37.9-31.1-44.9l-208-78C262 2.2 250 2.2 239.1 6.3zM256 68.4l192 72v1.1l-192 78-192-78v-1.1l192-72zm32 356V275.5l160-65v133.9l-160 80z"/></svg>Models</a>
-    <a href="https://huggingface.co/datasets/jinzijie-bupt/Accuracy-Is-Not-Evidence"><svg viewBox="0 0 448 512"><path d="M448 73.1v45.7C448 159.1 347.7 192 224 192S0 159.1 0 118.9V73.1C0 32.9 100.3 0 224 0s224 32.9 224 73.1zM448 176v102.9C448 319.1 347.7 352 224 352S0 319.1 0 278.9V176c48.1 33.1 136.2 48.6 224 48.6S399.9 209.1 448 176zm0 160v102.9C448 479.1 347.7 512 224 512S0 479.1 0 438.9V336c48.1 33.1 136.2 48.6 224 48.6S399.9 369.1 448 336z"/></svg>Data</a>
-  </nav>
+<a class="skip" href="#abstract">Skip to the abstract</a>
+<div class="progress" aria-hidden="true"><span></span></div>
+
+<nav class="topnav" id="topnav" aria-label="Sections">
+  <div class="in">
+    <a class="brand" href="#top">Accuracy Is Not Evidence</a>
+    <a href="#abstract">Abstract</a>
+    <a href="#findings">Findings</a>
+    <a href="#example">Try it</a>
+    <a href="#models">Models</a>
+    <a href="#bibtex-sec">Cite</a>
+  </div>
+</nav>
+
+<div class="dz">
+<header class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <p class="venue">ICLR 2027</p>
+      <h1>Accuracy Is Not <span class="grad">Evidence</span></h1>
+      <p class="sub">Measuring and Training Evidence Dependence in Video Temporal Grounding</p>
+      <p class="tagline">The same correct interval can rest on the event, or not. We measure the difference and train for it.</p>
+      <p class="authors"><span>Zijie Jin<sup>1</sup>,</span> <span>Shuai Zhao<sup>1,&dagger;</sup>,</span> <span>Haoran Tao<sup>2</sup>,</span> <span>Chaomin Huang<sup>3</sup>,</span> <span>Liwen Luo<sup>4</sup></span></p>
+      <p class="aff"><span><sup>1</sup>Beijing University of Posts and Telecommunications</span> <span><sup>2</sup>Institute of Automation, Chinese Academy of Sciences</span> <span><sup>3</sup>Peking University</span> <span><sup>4</sup>Independent Researcher</span> <span><sup>&dagger;</sup>Corresponding author</span></p>
+      <ul class="links">
+        <li><a href="https://arxiv.org/abs/2611.30320" target="_blank" rel="noopener"><svg viewBox="0 0 256 256" aria-hidden="true"><path fill="currentColor" d="m213.66 82.34l-56-56A8 8 0 0 0 152 24H56a16 16 0 0 0-16 16v176a16 16 0 0 0 16 16h144a16 16 0 0 0 16-16V88a8 8 0 0 0-2.34-5.66M160 176H96a8 8 0 0 1 0-16h64a8 8 0 0 1 0 16m0-32H96a8 8 0 0 1 0-16h64a8 8 0 0 1 0 16m-8-56V44l44 44Z"/></svg>Paper (arXiv)</a></li>
+        <li><a href="https://github.com/jinzijie-bupt/Accuracy-Is-Not-Evidence" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>Code</a></li>
+        <li><a href="https://huggingface.co/jinzijie-bupt" target="_blank" rel="noopener"><img class="ico" src="static/img/hf.svg" alt="" width="20" height="20">Models</a></li>
+        <li><a href="https://huggingface.co/datasets/jinzijie-bupt/Accuracy-Is-Not-Evidence" target="_blank" rel="noopener"><img class="ico" src="static/img/hf.svg" alt="" width="20" height="20">Data</a></li>
+      </ul>
+    </div>
+
+    <div class="hero-stage" id="hero" role="group" aria-label="The audit on the Figure 1 question: the video plays unedited while the filmstrip marks the event's frames, then as many frames elsewhere, as masked, and the drops in the likelihood of the same answer are shown for the base and our model.">
+      <div class="hs-head">
+        <span class="hs-q">&ldquo;person opens a cabinet door twice&rdquo;</span>
+        <button type="button" class="hs-pause" id="hero-pause" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="4" y="3" width="3" height="10" rx="1"/><rect x="9" y="3" width="3" height="10" rx="1"/></svg><span>Pause</span></button>
+      </div>
+      <div class="hs-screen">
+        <video id="hero-video" width="480" height="270" muted loop playsinline preload="auto" poster="static/frames/q68_00.jpg" aria-label="The test video of the Figure 1 question, unedited.">
+          <source src="static/video/clip_q68.webm" type="video/webm">
+          <source src="static/video/clip_q68.mp4" type="video/mp4">
+        </video>
+        <span class="hs-time" id="hero-time" aria-hidden="true">0.0 s</span>
+        <span class="hs-chip fade" id="hero-chip" aria-hidden="true"></span>
+      </div>
+      <div class="hs-cells" id="hero-cells" aria-hidden="true"><span class="hs-head-mark" id="hero-mark"></span></div>
+      <div class="hs-gt" aria-hidden="true"><span class="hs-track"><i class="gt" style="left:0%;width:32.4%"></i></span></div>
+      <p class="hs-phase" id="hero-phase" aria-hidden="true"><b>Both models return 0.0&ndash;6.9 s.</b> We score the annotated answer, 0.0&ndash;4.8 s.</p>
+      <div class="hs-grid">
+        <span></span><span class="hs-col ev">mask event</span><span class="hs-col el">mask elsewhere</span>
+        <span class="hs-name base">base</span>
+        <span class="hs-bar" data-m="base" data-k="event"><i class="fill base"></i><b class="v">0.14</b></span>
+        <span class="hs-bar" data-m="base" data-k="other"><i class="fill base"></i><b class="v">&minus;0.01</b></span>
+        <span class="hs-name ours">ours</span>
+        <span class="hs-bar" data-m="ours" data-k="event"><i class="fill ours"></i><b class="v">1.57</b></span>
+        <span class="hs-bar" data-m="ours" data-k="other"><i class="fill ours"></i><b class="v">0.00</b></span>
+      </div>
+      <p class="hs-foot">Drop in the log-likelihood of the same answer, nats per token. Qwen2.5-VL-7B base and our model (&alpha; = 0.5).</p>
+    </div>
+  </div>
+  <a class="scrollcue" href="#intro" aria-label="Scroll to the video overview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </header>
 
-<div class="tldr"><strong>TL;DR.</strong> A correct interval in video temporal grounding can come from the event's frames or from shortcuts. We measure how much the answer rests on the event against a placebo edit in the same video, show that post-training for accuracy does not raise it, and train it directly.</div>
-
-<figure>
-  <div class="pair">
-    <img src="static/images/teaser.png" alt="Schematic of the evidence edit and the placebo edit, with the two likelihood drops for three kinds of model.">
-    <img src="static/images/map.png" alt="Post-trained models placed by their change in accuracy and in evidence dependence.">
+<section class="intro" id="intro" aria-label="Video overview">
+  <div class="iv-frame">
+    <video id="intro-video" width="1280" height="720" muted loop playsinline controls preload="metadata" poster="static/video/intro_poster.jpg" aria-label="Narrated overview of the paper">
+      <source src="static/video/intro.webm" type="video/webm">
+      <source src="static/video/intro.mp4" type="video/mp4">
+    </video>
+    <button type="button" class="sound" id="intro-sound" aria-pressed="false"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 6h3l4-3v10l-4-3H2z"/><path d="M11 5.5a3.5 3.5 0 0 1 0 5M12.8 3.5a6 6 0 0 1 0 9" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg><span>Sound on</span></button>
   </div>
-  <figcaption><strong>Accuracy and evidence dependence are separate axes.</strong> Left: the audit scores the same correct answer with the event's frames masked and with as many frames masked elsewhere, the placebo. Right: each post-trained model, placed by its change from its own base in R@0.5 (horizontal) and in evidence dependence Γ (vertical).</figcaption>
-</figure>
+</section>
 
-<h2>Abstract</h2>
-<p>In video temporal grounding, a correct interval can come from finding the event, answering blind or fitting one annotation style, and Recall at IoU scores them alike. We measure evidence dependence, how much the answer rests on the event's frames. Our fixed-answer audit edits either the frames inside the annotated interval or, as a placebo, as many frames elsewhere in the same video, and compares the two drops in the annotated answer's likelihood. Supervised fine-tuning and three public checkpoints trained with IoU-reward reinforcement learning raise the accuracy of Qwen2.5-VL-7B by 9 to 20 points, partly by answering blind and by fitting one annotation. Yet their answers rest on the event no more than the base model's, and the same holds for IoU-reward training on our data at the audit's frame rate. This comparison is a difference of the model's own likelihoods, so we can train on it. A placebo contrast and a bound on the placebo drop rule out learning to react to any edit. With them, evidence dependence rises in all five base models we train, and the weight on clean supervision controls how much. Added to IoU-reward training, the objective raises evidence dependence while keeping the accuracy gain. Masking the event's frames makes the trained models decline or miss the event more often than their base; masking as many other frames does not. The dependence moves to another event when the query names it, and holds on a second dataset and under patch scrambling, an edit never used in training.</p>
-
-<h2>The fixed-answer audit</h2>
-<p>The audit holds the annotated answer and the query fixed and scores the answer by teacher forcing. Editing the frames inside the annotated interval gives the evidence drop; editing as many frames outside it with the same operator gives the placebo drop. Their difference is zero for a model that reacts equally to every edit, and a trained model is compared with its own base on the questions both localise correctly.</p>
-<figure>
-  <img src="static/images/audit.png" alt="The audit scores one fixed answer while editing either the evidence frames or as many other frames.">
-  <figcaption>On each question, the audit scores one fixed answer while editing either the evidence frames or as many other frames.</figcaption>
-</figure>
-
-<h2>What post-training for accuracy learns</h2>
-<p>Part of the accuracy that post-training adds comes from answering blind or from fitting one annotation style. On the questions annotated in both Charades-STA and TimeLens, the two label sets rank the 7B models very differently, while the sign of evidence dependence holds under both.</p>
-<figure>
-  <img src="static/images/findings.png" alt="Answers on all-black videos, scores under two label sets, and evidence dependence under both.">
-  <figcaption>Part of the added accuracy comes from answering blind or fitting one annotation; Γ keeps its sign under both label sets.</figcaption>
-</figure>
-
-<h2>The placebo-controlled objective</h2>
-<p>Rewarding the evidence drop alone teaches the model to react to any edit. The objective adds a contrast against the matched placebo and a bound on the placebo drop, both computed against the frozen base, next to clean supervision on the annotated answer.</p>
-<figure>
-  <img src="static/images/objective.png" alt="The objective scores each training pair on the clean video and on both edits.">
-  <figcaption>The objective scores each training pair on the clean video and on both edits, for the trainable model and the frozen base.</figcaption>
-</figure>
-<figure>
-  <div class="pair">
-    <img src="static/images/mechanism.png" alt="Evidence drop and own placebo drop of objectives trained from Qwen2.5-VL-7B.">
-    <img src="static/images/dose.png" alt="Evidence dependence and accuracy change against the weight on clean supervision.">
+<div class="dz-body">
+<section id="overview" aria-label="Overview">
+  <div class="tldr reveal">
+    <p><strong>TL;DR.</strong> Two video LLMs can return the same correct interval while only one of them relies on the frames of the event. We measure this evidence dependence by scoring a fixed answer with the event's frames edited and, as a placebo, with as many frames edited elsewhere in the same video. Post-training for accuracy raises R@0.5 by 9 to 20 points without raising this dependence, and a placebo-controlled objective trains it in all five base models we train.</p>
   </div>
-  <figcaption>Left: the placebo contrast, and then the bound, bring the trained model's own placebo drop back to the base's. Right: evidence dependence falls with the weight on clean supervision, across five base models.</figcaption>
-</figure>
+  <ul class="stats">
+    <li class="reveal"><span class="stat"><span class="count" data-to="9" data-dec="0">9</span>&ndash;<span class="count" data-to="20" data-dec="0">20</span></span><span class="stat-l">points of R@0.5 added by post-training for accuracy</span></li>
+    <li class="reveal"><span class="stat"><span class="count" data-to="0.23" data-dec="2">0.23</span></span><span class="stat-l">the audit's resolution; &Gamma; of every model trained for accuracy stays within it</span></li>
+    <li class="reveal"><span class="stat"><span class="count" data-to="5" data-dec="0">5</span> of 5</span><span class="stat-l">base models in which our objective raises &Gamma;</span></li>
+    <li class="reveal"><span class="stat">+<span class="count" data-to="0.9" data-dec="1">0.9</span></span><span class="stat-l">&Gamma; when added to IoU-GRPO, which keeps its accuracy gain</span></li>
+  </ul>
+</section>
+</div>
+</div>
 
-<h2>Outside the training loss</h2>
-<p>The trained models respond to the query and to the evidence. The dependence moves to a partner event when the query names it, and masking the event's frames removes a larger share of the accuracy than it does for the base.</p>
-<figure>
-  <img src="static/images/readouts.png" alt="Partner-event contrast, rejection of mismatched queries, and evidence share of the accuracy.">
-  <figcaption>The placebo-controlled models respond to the query and to the evidence.</figcaption>
-</figure>
+<main>
 
-<h2>BibTeX</h2>
-<pre><code>@article{jin2026accuracy,
-  title   = {Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding},
-  author  = {Jin, Zijie and Zhao, Shuai and Tao, Haoran and Huang, Chaomin and Luo, Liwen},
-  journal = {arXiv preprint arXiv:2611.30320},
-  year    = {2026}
-}</code></pre>
+<section id="abstract">
+  <h2 class="reveal">Abstract</h2>
+  <p class="abstract reveal">In video temporal grounding, a correct interval can come from finding the event, answering blind or fitting one annotation style, and accuracy scores them alike. We measure evidence dependence, how much a correct answer rests on the event's frames. Our audit scores the annotated answer while editing either the frames inside the annotated interval or, as a placebo, as many frames elsewhere in the same video, and compares the two drops in likelihood. Post-training for accuracy, by supervised fine-tuning, IoU-reward reinforcement learning and in four released checkpoints, raises accuracy by 9 to 20 points and leaves this dependence within the variation between two seeds of one recipe. Because the comparison is a difference of the model's own likelihoods, we can train on it. Rewarding the evidence drop alone teaches a model to react to any edit, and a placebo contrast with a bound on the placebo drop prevents this. With them, evidence dependence rises in all five base models we train, and added to IoU-reward training the objective keeps the accuracy gain. The trained models lose correct answers when the event is masked but not when other frames are, and their dependence moves with the query.</p>
+  <figure class="card reveal">
+    <button type="button" class="zoom" aria-label="Enlarge this figure"><img src="static/images/teaser.png" width="1920" height="970" alt="Figure 1. (a) On the Charades-STA question 'person opens a cabinet door twice', the base and our model return the same interval; masking the event lowers the likelihood of the answer by 0.14 nats per token for the base and 1.57 for our model, and masking as many frames elsewhere lowers neither. (b) Gamma for accuracy-trained models and our objective on five base models. (c) IoU-GRPO with and without our objective. (d) The three terms of the objective."></button>
+    <figcaption><b>The same correct interval can rest on the event or not.</b> (a) Masking the event lowers the likelihood of this answer by 0.14 nats per token for the base and by 1.57 for our model, and masking as many frames elsewhere lowers neither. (b&ndash;d) &Gamma;, the change in this difference from the base, for models trained for accuracy and with our objective on five bases; IoU-GRPO with and without our objective; the three terms of the objective.</figcaption>
+  </figure>
+</section>
 
-<footer>Icons: Font Awesome Free (CC BY 4.0).</footer>
+<section id="findings">
+  <h2 class="reveal">Findings</h2>
+
+
+  <article class="finding reveal">
+    <span class="kicker">The audit</span>
+    <h3>A placebo edit in the same video measures how much an answer rests on the event</h3>
+    <p>The audit holds the annotated answer fixed and scores it by teacher forcing, once with the frames inside the annotated interval edited and once with as many frames edited elsewhere in the same video. The difference of the two drops, &psi;, is zero for a model that reacts equally to every edit. &Gamma; is the change in &psi; from the base on the questions both models answer correctly, and we read it as an effect only beyond 0.23, the farthest that two seeds of one recipe reach against each other.</p>
+    <figure class="card reveal">
+      <button type="button" class="zoom" aria-label="Enlarge this figure"><img src="static/images/audit.png" width="1920" height="1096" loading="lazy" alt="Method figure. Top: the original video, the video with the event's frames masked and the video with as many frames masked elsewhere are scored with the same teacher-forced answer; the evidence drop d_E is 1.57 and the placebo drop d_O is 0.00 for the trained model, and psi is their difference. Bottom: five edit operators (mask, swap, pixelate, shift, shuffle) and the three terms of the objective: evidence margin, placebo contrast and placebo bound."></button>
+      <figcaption><b>One quantity, &psi;, audits a model and trains it.</b> Top: the annotated answer is scored with the event's frames masked (d<sub>E</sub>) and with as many other frames masked (d<sub>O</sub>, three draws). Bottom: five edits produce the two edited videos, and &psi; enters an evidence margin, a placebo contrast and a bound on the placebo drop.</figcaption>
+    </figure>
+  </article>
+
+  <article class="finding reveal">
+    <span class="kicker">What accuracy training learns</span>
+    <h3>Training for accuracy raises R@0.5 but not evidence dependence</h3>
+    <p>SFT, IoU-reward GRPO and four released checkpoints raise R@0.5 by 9 to 20 points, and every &Gamma; stays within the audit's resolution. Part of the added accuracy needs no video: with every frame black, SFT still returns an interval for 78% of Charades-STA questions, Time-R1 for 80% and TimeZero for 97%. Part of it fits one label set, since the models trade places when Charades-STA is scored against its TimeLens re-annotation.</p>
+    <figure class="card reveal">
+      <button type="button" class="zoom" aria-label="Enlarge this figure"><img src="static/images/routes.png" width="1800" height="1130" loading="lazy" alt="Four panels. (a) Share of all-black videos each model still answers, before and after training. (b) R@0.5 on 870 questions under the original and the TimeLens labels; the ranking of models reverses. (c) Gamma under the TimeLens labels against Gamma under the original labels; every model keeps its sign. (d) Gamma when the masked window is the event or the frames just before or after it, and on questions the label prior fails or answers."></button>
+      <figcaption><b>Accuracy has routes around the event's frames.</b> (a, b) Share of all-black videos each model still answers, and R@0.5 on the same 870 questions under the original and the TimeLens labels. (c, d) &Gamma; keeps its sign under either label set and lies within 0.08 of zero when the masked window moves just before or after the event.</figcaption>
+    </figure>
+  </article>
+
+  <article class="finding reveal">
+    <span class="kicker">The objective and what it changes</span>
+    <h3>Evidence dependence can be trained, and the trained models answer differently</h3>
+    <p>Because &psi; is a difference of the model's own log-likelihoods, it can go into the loss. Rewarding the evidence drop alone teaches the model to react to any edit; a contrast against the placebo and a bound on the placebo drop remove this solution, and &Gamma; then rises in all five base models we train. Added to IoU-GRPO, the objective keeps the accuracy gain within 0.6 points at either seed and raises &Gamma; to about +0.9.</p>
+    <figure class="card reveal">
+      <button type="button" class="zoom" aria-label="Enlarge this figure"><img src="static/images/objective.png" width="1800" height="802" loading="lazy" alt="Evidence drop and placebo drop for objectives trained from Qwen2.5-VL-7B. SFT and an mDPO-style objective leave both near zero; the evidence margin alone raises the placebo drop to 1.65; adding the placebo contrast leaves it at 0.49 to 0.66; adding the bound returns it to the base level while Gamma stays between 1.63 and 1.99."></button>
+      <figcaption><b>Both placebo terms are needed.</b> With the evidence margin alone, the model's own placebo drop rises to 1.65 nats per token; the contrast lowers it to 0.5&ndash;0.7 and the bound returns it to the base's. All variants start from Qwen2.5-VL-7B at &alpha; = 0.5.</figcaption>
+    </figure>
+    <p style="margin-top:22px">The change reaches the generated answers, which never enter the loss. Masking the event costs our models correct answers that masking elsewhere does not, and when the query names another event in the same video, the dependence moves to that event.</p>
+    <figure class="card reveal">
+      <button type="button" class="zoom" aria-label="Enlarge this figure"><img src="static/images/behaviour.png" width="1800" height="1179" loading="lazy" alt="Four panels. (a) Change in the share of correct answers that the event mask removes, positive for our models and negative for SFT. (b) Contrast under the partner event's query against the event's own query; most of our models fall below zero. (c) At equal accuracy gains, fewer correct answers survive the event mask with our objective. (d) Extra declines on queries about other videos for the base, SFT and our models."></button>
+      <figcaption><b>Training with our objective changes the answers.</b> (a, c) Masking the event removes a larger share of correct answers than before training, also at equal accuracy gains. (b, d) Below zero in (b), the dependence moved with the query; queries about other videos are still declined.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section id="example">
+  <h2 class="reveal">Try it: one answer, two edits</h2>
+  <p class="reveal">Each test question below is one the paper shows. The base and our model return almost the same correct interval. Switch between editing the event's frames and editing as many frames elsewhere, and compare how much each model's likelihood of the annotated answer drops.</p>
+  <div class="demo reveal">
+    <div class="demo-top">
+      <button type="button" class="autoplay" id="demo-auto" aria-pressed="true"><svg viewBox="0 0 16 16" aria-hidden="true"><rect class="pa" x="4" y="3" width="3" height="10" rx="1"/><rect class="pa" x="9" y="3" width="3" height="10" rx="1"/><path class="pl" d="M5 3l8 5-8 5z"/></svg><span>Stop the tour</span></button>
+    </div>
+    <fieldset class="control">
+      <legend>Test question</legend>
+      <div class="opts">
+        <label class="opt"><input type="radio" name="demo-q" value="q68" checked><span>&ldquo;person opens a cabinet door twice&rdquo;</span></label>
+        <label class="opt"><input type="radio" name="demo-q" value="q157"><span>&ldquo;a person was sitting on a bed&rdquo;</span></label>
+        <label class="opt"><input type="radio" name="demo-q" value="q52"><span>&ldquo;the person throws shoes under the window&rdquo;</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="control">
+      <legend>Edit</legend>
+      <div class="opts">
+        <label class="opt ev"><input type="radio" name="demo-where" value="event" checked><span>Replace the event's frames</span></label>
+        <label class="opt el"><input type="radio" name="demo-where" value="other"><span>Replace as many frames elsewhere</span></label>
+      </div>
+    </fieldset>
+    <div id="demo-stage" class="stage"><noscript>The interactive example needs JavaScript. The same numbers appear in Figure 1 and in the appendix case figure of the paper.</noscript></div>
+    <p id="demo-live" class="sr-only" aria-live="polite"></p>
+  </div>
+</section>
+
+<section id="models">
+  <h2 class="reveal">Released models</h2>
+  <p>LoRA adapters, one repository each. Every model card lists the tables and figures the model appears in, its training settings and the transformers version to load it with.</p>
+  <div class="tablewrap">
+    <table>
+      <thead><tr><th scope="col">Model</th><th scope="col">Base</th><th scope="col">Training</th></tr></thead>
+      <tbody>
+        <tr class="main"><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-qwen7b-pc-a05-s0" target="_blank" rel="noopener"><code>evidence-audit-qwen7b-pc-a05-s0</code></a></td><td>Qwen2.5-VL-7B-Instruct</td><td>placebo-controlled objective, &alpha; = 0.5 (main model)</td></tr>
+        <tr><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-timezero7b-pc-a05-s0" target="_blank" rel="noopener"><code>evidence-audit-timezero7b-pc-a05-s0</code></a></td><td>TimeZero-Charades-7B</td><td>placebo-controlled objective, &alpha; = 0.5</td></tr>
+        <tr><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-timer1-7b-pc-a05-s0" target="_blank" rel="noopener"><code>evidence-audit-timer1-7b-pc-a05-s0</code></a></td><td>Time-R1-7B</td><td>placebo-controlled objective, &alpha; = 0.5</td></tr>
+        <tr><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-videochatr1-7b-pc-a05-s0" target="_blank" rel="noopener"><code>evidence-audit-videochatr1-7b-pc-a05-s0</code></a></td><td>VideoChat-R1-7B</td><td>placebo-controlled objective, &alpha; = 0.5</td></tr>
+        <tr><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-timelens8b-pc-a05-s0" target="_blank" rel="noopener"><code>evidence-audit-timelens8b-pc-a05-s0</code></a></td><td>TimeLens-8B</td><td>placebo-controlled objective, &alpha; = 0.5</td></tr>
+        <tr><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-qwen7b-iougrpo-pc-lam001-s0" target="_blank" rel="noopener"><code>evidence-audit-qwen7b-iougrpo-pc-lam001-s0</code></a></td><td>Qwen2.5-VL-7B-Instruct</td><td>IoU-GRPO plus the placebo-controlled term, &lambda; = 0.01</td></tr>
+        <tr><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-timezero7b-iougrpo-pc-lam001-s0" target="_blank" rel="noopener"><code>evidence-audit-timezero7b-iougrpo-pc-lam001-s0</code></a></td><td>TimeZero-Charades-7B</td><td>IoU-GRPO plus the placebo-controlled term, &lambda; = 0.01</td></tr>
+        <tr><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-qwen7b-sft-s0" target="_blank" rel="noopener"><code>evidence-audit-qwen7b-sft-s0</code></a></td><td>Qwen2.5-VL-7B-Instruct</td><td>SFT baseline</td></tr>
+        <tr><td><a href="https://huggingface.co/jinzijie-bupt/evidence-audit-qwen7b-iougrpo-2fps-s0" target="_blank" rel="noopener"><code>evidence-audit-qwen7b-iougrpo-2fps-s0</code></a></td><td>Qwen2.5-VL-7B-Instruct</td><td>IoU-GRPO baseline at 2 fps</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="bibtex-sec" aria-labelledby="bibtex-h">
+  <h2 class="reveal" id="bibtex-h">BibTeX</h2>
+  <div class="bib reveal" id="bibtex-wrap">
+    <button type="button" class="copy" id="copy-bib" aria-label="Copy BibTeX to clipboard"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5.5" y="5.5" width="8.5" height="8.5" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M10.5 3V2.8A1.3 1.3 0 0 0 9.2 1.5H3A1.5 1.5 0 0 0 1.5 3v6.2A1.3 1.3 0 0 0 2.8 10.5H3" fill="none" stroke="currentColor" stroke-width="1.5"/></svg><span>Copy</span></button>
+<pre id="bibtex">@inproceedings{jin2027accuracy,
+  title     = {Accuracy Is Not Evidence: Measuring and Training Evidence Dependence in Video Temporal Grounding},
+  author    = {Jin, Zijie and Zhao, Shuai and Tao, Haoran and Huang, Chaomin and Luo, Liwen},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}</pre>
+  </div>
+</section>
+
+<footer>
+  <p>Icons: Phosphor (MIT) for Paper, Simple Icons (CC0) for Code, SVG Logos (CC0) for the Hugging Face logo.</p>
+</footer>
+
 </main>
+
+<dialog class="lightbox" id="lightbox" aria-label="Enlarged figure">
+  <button type="button" class="lb-close" id="lb-close" aria-label="Close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <img id="lb-img" src="" alt="">
+  <p class="lb-cap" id="lb-cap"></p>
+</dialog>
+
+<script src="static/js/main.js?v=d34dfe6e6c"></script>
 </body>
 </html>
