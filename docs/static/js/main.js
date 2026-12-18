@@ -12,6 +12,9 @@
 
   var root = document.documentElement;
   var REDUCED = /\brm\b/.test(root.className);
+  // Videos play unless the reader asks for ?motion=off; the OS reduced-motion setting only stills decorative motion
+  // (reveals, counters). Every video has a pause control.
+  var STILL = /[?&]motion=off\b/.test(location.search);
 
   function fmt(v) {
     var s = Math.abs(v).toFixed(2);
@@ -178,7 +181,7 @@
     ];
     var LOOP = 32;
 
-    if (REDUCED) {
+    if (STILL) {
       Object.keys(bars).forEach(function (k) { setBar(k, true, false); });
       phaseEl.innerHTML = "<b>Same correct interval, different evidence.</b> Masking the event's frames costs our model 1.57 nats per token and the base 0.14; masking as many frames elsewhere costs neither.";
       if (pauseBtn) pauseBtn.hidden = true;
@@ -281,18 +284,20 @@
       v.addEventListener("volumechange", label);
     }
     label();
-    if (REDUCED) return;   // no autoplay; the native controls start it
-    onView(v, function (vis) {
-      if (vis && !userPaused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
-      else if (!vis && !v.paused) { ours = true; v.pause(); }
-    }, { threshold: 0.35 });
+    if (STILL) return;   // ?motion=off: no autoplay; the native controls start it
+    // muted autoplay from the moment the page opens; it keeps playing off screen and stops only on the reader's pause
+    function go() { if (!userPaused && v.paused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+    v.setAttribute("preload", "auto");
+    go();
+    v.addEventListener("canplay", go);
+    onView(v, function (vis) { if (vis) go(); }, { threshold: 0.35 });
   })();
 
   /* ------------------------------------------------------------ generated audit video (until the narrated one lands) */
   (function video() {
     var v = document.getElementById("audit-video");
     if (!v) return;
-    if (REDUCED) { v.removeAttribute("autoplay"); v.pause(); return; }
+    if (STILL) { v.removeAttribute("autoplay"); v.pause(); return; }
     v.removeAttribute("controls");
     var userPaused = false;
     v.addEventListener("click", function () {
@@ -474,17 +479,17 @@
     }
     headRaf = requestAnimationFrame(headLoop);
   }
-  function headStart() { if (!headRaf && !REDUCED) { headT0 = performance.now(); headRaf = requestAnimationFrame(headLoop); } }
+  function headStart() { if (!headRaf && !STILL) { headT0 = performance.now(); headRaf = requestAnimationFrame(headLoop); } }
   function attachPlayhead(c) {
     if (c.video) {
       c.video.addEventListener("play", headStart);
       c.video.addEventListener("seeked", function () { drawHead(c, c.video.currentTime || 0); });
-      c.video.addEventListener("timeupdate", function () { if (REDUCED) drawHead(c, c.video.currentTime || 0); });
+      c.video.addEventListener("timeupdate", function () { if (STILL) drawHead(c, c.video.currentTime || 0); });
     }
     drawHead(c, c.video ? 0 : c.q.frames[0].t);
   }
   function clipPlay() {
-    if (!cur || REDUCED) return;
+    if (!cur || STILL) return;
     if (cur.video) {
       if (demoVisible) { var p = cur.video.play(); if (p && p.catch) p.catch(function () {}); } else cur.video.pause();
     } else if (demoVisible) headStart();
@@ -531,7 +536,7 @@
     if (rw) rw.checked = true;
     if (!qChanged) { update(); return; }
     var q = QUESTIONS.filter(function (x) { return x.id === qid; })[0];
-    if (cur && !REDUCED) {
+    if (cur && !STILL) {
       cur.body.classList.add("fade");
       setTimeout(function () { cur = build(q); update(); clipPlay(); }, 200);
     } else {
@@ -543,7 +548,7 @@
     // tour: step through the six question and edit pairs until the reader takes over
     var TOUR = [];
     QUESTIONS.forEach(function (q) { TOUR.push([q.id, "event"], [q.id, "other"]); });
-    var tourOn = !REDUCED, tourIdx = 0, tourTimer = 0, demoVisible = false;
+    var tourOn = !STILL, tourIdx = 0, tourTimer = 0, demoVisible = false;
     function tourStep() {
       tourTimer = 0;
       if (!tourOn || !demoVisible) return;
@@ -563,7 +568,7 @@
     }
     if (autoBtn) {
       autoBtn.addEventListener("click", function () { if (tourOn) stopTour(); else startTour(); });
-      if (REDUCED) autoBtn.hidden = true;
+      if (STILL) autoBtn.hidden = true;
     }
     document.querySelectorAll('input[name="demo-q"]').forEach(function (r) {
       r.addEventListener("change", function () { if (r.checked) { stopTour(); show(r.value, state.where); } });
