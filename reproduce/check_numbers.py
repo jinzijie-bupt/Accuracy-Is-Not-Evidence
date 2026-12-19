@@ -211,6 +211,12 @@ def build_tables():
     tdir = os.path.join(HERE, "tables")
     for s in ["build_numbers.py", "canonical.py"] + BUILDERS + ["rename_display.py"]:
         run(os.path.join(tdir, s), tdir)
+        if s == "build_numbers.py":
+            skipped = json.load(open(os.path.join(OUT, "paper_numbers.json"), encoding="utf-8"))["skipped"]
+            if skipped:
+                hint = (" On Windows, enable long paths or move the repository to a shorter path: some result files"
+                        " have long names." if os.name == "nt" else "")
+                raise RuntimeError(f"build_numbers.py could not read {len(skipped)} source(s): {skipped[:3]}.{hint}")
 
 
 def diff_cells(exp, got, key):
