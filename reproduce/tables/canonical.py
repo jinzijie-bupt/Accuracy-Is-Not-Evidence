@@ -27,7 +27,7 @@ from canonical_base import M, key_str, base_of, rec_name, Q7, Q3, TZ, TR, VC, TL
 
 ROOT = v2.ROOT
 MANIFEST3 = os.path.join(ROOT, "out", "CANONICAL_MANIFEST.json")
-OVERRIDES3 = os.path.join(ROOT, "tables", "CANONICAL_OVERRIDES_v3.json")   # optional manual overrides {"<key>": "tf5"|"C"}; none is shipped
+OVERRIDES3 = os.path.join(ROOT, "tables", "CANONICAL_OVERRIDES.json")   # optional manual overrides {"<key>": "tf5"|"C"}; none is shipped
 CAPTION_NOTE = "$\\Delta$ is paired against the base run on the same software environment."
 # trained on node4 (tf4.51, env C) and otherwise read through a key-converted adapter under tf5; for them every
 # (kind, dataset) that C holds is taken from C, and only the kinds C lacks stay in tf5.  The converted adapter lost
@@ -162,7 +162,7 @@ class Canon(v2.Canon):
         out = [r for r in self.R if r.get("kind") == "pair_acc" and r["_key"] == k and r["_env"] == env
                and r["_ref_env"] == env and r.get("dataset") == dataset and r.get("_ref_key") == base_of(k)]
         if len(out) > 1:
-            raise SystemExit(f"canonical_v3: pair selector {key_str(k)} matched {len(out)}")
+            raise SystemExit(f"canonical: pair selector {key_str(k)} matched {len(out)}")
         if out:
             self.note(out[0], "Delta", "canonical")
             return out[0]["delta_R50"], out[0]["delta_R50_ci"], False, env
@@ -203,7 +203,7 @@ class Canon(v2.Canon):
         hits = [x for x in self.ext if x[0] == kind and x[2] == k and x[3] == env and (dataset is None or x[1] == dataset)
                 and all(x[5].get(kk) == vv for kk, vv in extra.items())]
         if len(hits) > 1:
-            raise SystemExit(f"canonical_v3: external {kind} {key_str(k)} env={env} matched {len(hits)}")
+            raise SystemExit(f"canonical: external {kind} {key_str(k)} env={env} matched {len(hits)}")
         if hits:
             x = hits[0]
             self.sources.append({"table": self._ctx[0], "row": self._ctx[1], "column": column, "kind": kind,
@@ -222,7 +222,7 @@ class Canon(v2.Canon):
         return None
 
     def manifest(self):
-        out = {"generated_by": "canonical_v3.py", "registry": os.path.basename(self.reg_path), "registry_sha16": self.reg_sha16,
+        out = {"generated_by": "canonical.py", "registry": os.path.basename(self.reg_path), "registry_sha16": self.reg_sha16,
                "rules": __doc__.strip(), "primary_run": {"|".join(map(str, k)): {"must_contain": v[0], "reason": v[1]}
                                                          for k, v in v2.PRIMARY_RUN.items()},
                "configurations": {key_str(k): d for k, d in self.decisions.items()}}

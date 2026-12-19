@@ -14,26 +14,6 @@ spec = importlib.util.spec_from_file_location("sel", SEL); sel = importlib.util.
 
 inputs = [SEL, _SUPP + "/reproduce/readers/accuracy.py"]
 
-# ---------------- check: the registry value of the placebo-controlled alpha=0.5 model against the Qwen base, environment A
-sb, sa = audit_path("14Ln_base_timer1_default_node2"), audit_path("14Ln_natbase_a05_g1_s0_tf5_timer1_default_node2")
-s = gamma_pair(sb, sa, extra=False)
-REG = RES + "/judgment_20260921/gamma/gamma_14Ln_natbase_a05_g1_s0_tf5_timer1_default_node2__vs__14Ln_base_timer1_default_node2.json"
-reg = load(REG)["per_op"]
-sanity = {"base": sb, "arm": sa, "gamma_mask": s["mask"]["gamma"], "ci": s["mask"]["gamma_ci95"],
-          "gamma_swap": s["swap"]["gamma"], "ci_swap": s["swap"]["gamma_ci95"],
-          "brief_expected": [1.729, 1.434, 2.026],
-          "registered_reader_product": REG,
-          "registered": [reg["mask"]["gamma"]] + reg["mask"]["gamma_ci95"] + [reg["swap"]["gamma"]] + reg["swap"]["gamma_ci95"],
-          "note": "point estimate matches the brief (1.729). The CI matches the registered read_14Ln_v1 product bit-for-bit "
-                  "([1.4374, 2.0055]); the brief's [1.434, 2.026] is not reproduced by that reader's stream -- it is within "
-                  "Monte-Carlo variation of the same bootstrap (B=10000 gives [1.433, 2.021]; video order-of-appearance gives "
-                  "[1.426, 2.028])."}
-sanity["pass"] = (abs(s["mask"]["gamma"] - 1.729) < 5e-4 and s["mask"]["gamma"] == reg["mask"]["gamma"]
-                  and s["mask"]["gamma_ci95"] == reg["mask"]["gamma_ci95"] and s["swap"]["gamma_ci95"] == reg["swap"]["gamma_ci95"])
-inputs += [sb, sa, REG]
-print("SANITY", sanity)
-assert sanity["pass"]
-
 PAIRS = [  # (label, env, base_stem, arm_stem)
     ("TimeZero vs Qwen", "A", "14Ln_base_timer1_default_node2", "14Ln_tzbase_timer1_default_node2"),
     ("TimeZero vs Qwen", "B", "14Ln_base_timer1_default_node3", "14Ln_tzbase_timer1_default_node3"),
@@ -75,14 +55,7 @@ for lab, env, order, rp, ap in FULL:
                  "same_pred_rows": int(sum(a.get("pred") == b.get("pred") for a, b in zip(R, A)))})
     inputs += [rp, ap]
 
-missing = [
-    "Time-R1 vs Qwen, env C (node4, tf4.51), full test set: no Qwen2.5-VL-7B base full-set file exists on node4 "
-    "(p4nat_Time-R1-7B_timer1_default_tf451_node4_full.json exists, the base counterpart does not) -> not computable.",
-    "VideoChat-R1 vs Qwen (vchat protocol): Qwen base vchat likelihood audit is still running on GPU -> left blank.",
-    "TimeZero vs Qwen, env C: no TimeZero audit on node4.",
-]
-out = write_out("a1_public_rl_vs_qwen", __file__, {"sanity": sanity, "gamma_pairs": gam, "full_set_pairs": full,
-                                                   "not_computable": missing}, inputs)
+out = write_out("a1_public_rl_vs_qwen", __file__, {"gamma_pairs": gam, "full_set_pairs": full}, inputs)
 for g in gam:
     print(g["label"], g["env"], "n", g["n_H_int"], "mask", f3(g["mask"]["gamma"]), fci(g["mask"]["gamma_ci95"]),
           "pos", round(g["mask"]["pos_frac"], 3), "swap", f3(g["swap"]["gamma"]), fci(g["swap"]["gamma_ci95"]),

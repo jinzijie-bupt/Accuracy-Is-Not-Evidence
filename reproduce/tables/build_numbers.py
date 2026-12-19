@@ -453,7 +453,7 @@ def main():
             fn(jroot, out, skipped)
         except Exception as e:  # keep going, report
             skipped.append((fn.__name__, "EXC", repr(e)))
-    reg = {"generated_by": "build_numbers_v2.py", "n_records": len(out),
+    reg = {"generated_by": "build_numbers.py", "n_records": len(out),
            "kinds": {k: sum(1 for r in out if r.get("kind") == k) for k in sorted({r.get("kind") for r in out})},
            "skipped": skipped, "records": out}
     dst = a.out or os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "out", "paper_numbers.json")

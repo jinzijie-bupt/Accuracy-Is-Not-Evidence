@@ -32,7 +32,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-analysis = ["scipy", "matplotlib", "SciencePlots", "pandas", "huggingface_hub"]
+analysis = ["numpy", "scipy", "huggingface_hub"]
 test = ["pytest"]
 
 [project.urls]

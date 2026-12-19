@@ -4,7 +4,7 @@ clean NLL (-lp_clean_mean, nats/token) of arm and base on H_int; scale-free vari
  (a) sign fraction  P(psi_arm > psi_base) on H_int, Wilson 95% CI (iid) and video-cluster CI;
  (b) normalised contrast c = (dE - dO)/(|dE| + |dO| + 0.05); Gamma_c = mean(c_arm - c_base), video-cluster CI.
 Then across configs: Spearman(Gamma_mask, Delta NLL); sign/rank agreement of Gamma, sign fraction, Gamma_c.
-Pair list = every 14Ln gamma record with a mask value in inputs/paper_numbers_v1.json, an earlier export of the
+Pair list = every 14Ln gamma record with a mask value in inputs/gamma_records.json, an earlier export of the
 registry (Charades-STA, Charades-STA with TimeLens labels, QVHighlights), recomputed from the raw audits and checked
 to equal the registry values, plus the public-checkpoint pairs of A1."""
 import os as _os_supp
@@ -14,7 +14,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _common import *
 from scipy.stats import spearmanr
 
-REGF = os.path.join(_SUPP, "reproduce", "inputs", "paper_numbers_v1.json")
+REGF = os.path.join(_SUPP, "reproduce", "inputs", "gamma_records.json")
 reg = load(REGF)
 pairs = []
 for r in reg["records"]:

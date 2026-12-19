@@ -40,7 +40,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 RESULTS = _SUPP + "/results"
 REG_V2 = os.path.join(ROOT, "out", "paper_numbers.json")
-OVERRIDES = os.path.join(ROOT, "tables", "CANONICAL_OVERRIDES_v2.json")   # optional manual overrides {"<key>": "A|B|C"}; none is shipped
+OVERRIDES = os.path.join(ROOT, "tables", "CANONICAL_OVERRIDES_base.json")   # optional manual overrides {"<key>": "A|B|C"}; none is shipped
 MANIFEST = os.path.join(ROOT, "out", "CANONICAL_MANIFEST_BASE.json")
 
 Q7, Q3 = "Qwen2.5-VL-7B", "Qwen2.5-VL-3B"
@@ -140,11 +140,11 @@ def eval_order(r, files=None):
     pvals = {v for v, _ in pv}
     rd = r.get("text_first_eval")
     if len(pvals) > 1:
-        raise SystemExit(f"canonical_v2: inputs of {rec_name(r)} disagree on message order: {pv}")
+        raise SystemExit(f"canonical_base: inputs of {rec_name(r)} disagree on message order: {pv}")
     if pvals:
         v = pvals.pop()
         if rd is not None and bool(rd) != v:
-            raise SystemExit(f"canonical_v2: prov and reader disagree on message order for {rec_name(r)}")
+            raise SystemExit(f"canonical_base: prov and reader disagree on message order for {rec_name(r)}")
         return ("t" if v else "v"), "prov:" + ",".join(sorted(b for _, b in pv))
     if rd is not None:
         return ("t" if rd else "v"), "reader"
@@ -229,12 +229,12 @@ def external_inventory():
     for p in sorted(glob.glob(os.path.join(RESULTS, "judgment_20260922", "qswap3_*.json"))):
         tag = re.sub(r"^qswap3_|\.json$", "", os.path.basename(p))
         if tag not in QS:
-            raise SystemExit(f"canonical_v2: unmapped qswap3 product {tag}")
+            raise SystemExit(f"canonical_base: unmapped qswap3 product {tag}")
         env = ENV_OF_MACHINE[tag.rsplit("_", 1)[1]]
         for i in json.load(open(p, encoding="utf-8")).get("inputs", []):
             po = prov_order(i.get("file", ""))
             if po is not None and po[0] != (QS[tag][6] == "t"):
-                raise SystemExit(f"canonical_v2: qswap3 {tag} input {i.get('file')} order disagrees with the mapped key")
+                raise SystemExit(f"canonical_base: qswap3 {tag} input {i.get('file')} order disagrees with the mapped key")
         inv.append(("qswap", "charades-sta", QS[tag], env, p, {"tag": tag}))
     # S12 newly-correct keys
     NC = {"iou_grpo_envB": (M(Q7, "iou-grpo"), "B"), "grouped_a05_envA": (M(Q7, "grouped", 0.5, 0.1, 0), "A"),
@@ -246,7 +246,7 @@ def external_inventory():
             if k in ("reader", "B", "inputs"):
                 continue
             if k not in NC:
-                raise SystemExit(f"canonical_v2: unmapped newly-correct key {k}")
+                raise SystemExit(f"canonical_base: unmapped newly-correct key {k}")
             inv.append(("newly", "charades-sta", NC[k][0], NC[k][1], pnc, {"key": k}))
     # S13 message-order runs (node3, all four bases, both orders)
     OB = [(Q7, "qwenbase", "timer1_default"), (TZ, "tzbase", "timer1_default"),
@@ -258,7 +258,7 @@ def external_inventory():
             for f_ in (fc, fb):
                 po = prov_order(os.path.basename(f_))
                 if po is not None and po[0] != (ev == "t"):
-                    raise SystemExit(f"canonical_v2: S13 run {os.path.basename(f_)} prov order disagrees with its name")
+                    raise SystemExit(f"canonical_base: S13 run {os.path.basename(f_)} prov order disagrees with its name")
             if os.path.exists(fc) and os.path.exists(fb):
                 inv.append(("order", "charades-sta", M(fam, "base", eval=ev), "B", fc, {"black": fb, "base": b}))
     # S14 Charades-CD runs
@@ -272,10 +272,10 @@ def external_inventory():
     for p in sorted(glob.glob(os.path.join(RESULTS, "cd_20260923", "p4cd_*.json"))):
         m = re.match(r"p4cd_(.+)_(iid|ood)_([a-z0-9]+)\.json$", os.path.basename(p))
         if not m or m.group(1) not in CD:
-            raise SystemExit(f"canonical_v2: unmapped CD product {os.path.basename(p)}")
+            raise SystemExit(f"canonical_base: unmapped CD product {os.path.basename(p)}")
         tfs = {int(bool(row.get("text_first"))) for row in json.load(open(p, encoding="utf-8"))}
         if tfs != {1 if CD[m.group(1)][6] == "t" else 0}:     # message order recorded per row must match the key
-            raise SystemExit(f"canonical_v2: CD product {os.path.basename(p)} order {tfs} != key {key_str(CD[m.group(1)])}")
+            raise SystemExit(f"canonical_base: CD product {os.path.basename(p)} order {tfs} != key {key_str(CD[m.group(1)])}")
         inv.append(("cd", "charades-cd-" + m.group(2), CD[m.group(1)], ENV_OF_MACHINE[m.group(3)], p,
                     {"tag": m.group(1), "split": m.group(2)}))
     return inv
@@ -321,7 +321,7 @@ class Canon:
                 if r.get("kind") == "gamma":
                     envs = {ENV_OF_MACHINE.get(i.get("machine")) for i in (r.get("inputs") or []) if isinstance(i, dict) and i.get("machine")}
                     if len(envs) > 1:
-                        raise SystemExit(f"canonical_v2: gamma {rec_name(r)} pairs runs from different environments {envs}")
+                        raise SystemExit(f"canonical_base: gamma {rec_name(r)} pairs runs from different environments {envs}")
             if r.get("_key") and r["_key"][0] in EXCLUDE_FAMILIES:
                 continue
             self.R.append(r)
@@ -398,7 +398,7 @@ class Canon:
                     why = f"R2: A and B tie on coverage and pairing ({a[0]}/{a[1]}), take A by fixed order (listed as pending in report)"
             ks = key_str(k)
             if ks in self.overrides:
-                env, why = self.overrides[ks], f"OVERRIDE (CANONICAL_OVERRIDES_v2.json); rule decision was {env}: {why}"
+                env, why = self.overrides[ks], f"OVERRIDE (CANONICAL_OVERRIDES_base.json); rule decision was {env}: {why}"
             self.decisions[k] = {"env": env, "candidates": cand, "coverage": covn, "base_pairing": pair, "reason": why,
                                  "cells": {e: {f"{c[0]}@{c[1]}": v for c, v in sorted(envs[e].items())} for e in cand}}
 
@@ -438,7 +438,7 @@ class Canon:
                 out2[0]["_primary_reason"] = pr[1]
                 return out2
         names = [rec_name(o) for o in out]
-        raise SystemExit(f"canonical_v2: selector {kind} {key_str(k)} env={env} ds={dataset} matched {len(out)}: {names}")
+        raise SystemExit(f"canonical_base: selector {kind} {key_str(k)} env={env} ds={dataset} matched {len(out)}: {names}")
 
     def note(self, rec, column, env_rule):
         src = rec.get("src") or {}
@@ -481,7 +481,7 @@ class Canon:
         out = [r for r in self.R if r.get("kind") == "pair_acc" and r["_key"] == k and r["_env"] == env
                and r["_ref_env"] == env and r.get("dataset") == dataset and r.get("_ref_key") == base_of(k)]
         if len(out) > 1:
-            raise SystemExit(f"canonical_v2: pair selector {key_str(k)} matched {len(out)}")
+            raise SystemExit(f"canonical_base: pair selector {key_str(k)} matched {len(out)}")
         if out:
             self.note(out[0], column, "canonical")
             return out[0]
@@ -521,7 +521,7 @@ class Canon:
         hits = [x for x in self.ext if x[0] == kind and x[2] == k and x[3] == env and (dataset is None or x[1] == dataset)
                 and all(x[5].get(kk) == vv for kk, vv in extra.items())]
         if len(hits) > 1:
-            raise SystemExit(f"canonical_v2: external {kind} {key_str(k)} env={env} matched {len(hits)}")
+            raise SystemExit(f"canonical_base: external {kind} {key_str(k)} env={env} matched {len(hits)}")
         if hits:
             x = hits[0]
             self.sources.append({"table": self._ctx[0], "row": self._ctx[1], "column": column, "kind": kind,
@@ -542,7 +542,7 @@ class Canon:
             if k[1] != "base":
                 bk = base_of(k)
                 base_pair_envs.setdefault(bk, set()).add(self.decisions[k]["env"])
-        out = {"generated_by": "canonical_v2.py", "registry": os.path.basename(self.reg_path),
+        out = {"generated_by": "canonical_base.py", "registry": os.path.basename(self.reg_path),
                "registry_sha16": self.reg_sha16, "overrides": self.overrides,
                "rules": __doc__.split("Usage as a module")[0].strip(),
                "primary_run": {"|".join(map(str, k)): {"must_contain": v[0], "reason": v[1]} for k, v in PRIMARY_RUN.items()},

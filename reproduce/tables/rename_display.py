@@ -60,8 +60,8 @@ def main():
     if left:
         for x in left:
             print("   leftover:", *x)
-        raise SystemExit(f"rename_display_v3: {len(left)} printed 'grouped' remain")
-    print("   rename_display_v3: no printed 'grouped' left")
+        raise SystemExit(f"rename_display: {len(left)} printed 'grouped' remain")
+    print("   rename_display: no printed 'grouped' left")
 
 
 if __name__ == "__main__":

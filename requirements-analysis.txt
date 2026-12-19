@@ -1,4 +1,4 @@
 # Readers and table scripts (no GPU). Regenerated with Python 3.14.
 numpy
 scipy
-pandas
+huggingface_hub
