@@ -1,0 +1,392 @@
+{
+ "table": "T4_split",
+ "label": "tab:split",
+ "source": "T4_split.tex",
+ "note": "cells of the .tex file the paper was built from, parsed by check_numbers.tex_cells",
+ "cells": [
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "SFT",
+   "col": 0,
+   "value": "SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "SFT",
+   "col": 1,
+   "value": "-14.9$^\\ast$ [-18.5, -11.6]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "SFT",
+   "col": 2,
+   "value": "-8.7 [-13.2, -4.3]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "SFT",
+   "col": 3,
+   "value": "-0.01"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "SFT",
+   "col": 4,
+   "value": "-0.01"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "SFT",
+   "col": 5,
+   "value": "-0.12"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "TimeZero (public)",
+   "col": 0,
+   "value": "TimeZero (public)"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "TimeZero (public)",
+   "col": 1,
+   "value": "-14.9$^\\ast$ [-18.5, -11.6]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "TimeZero (public)",
+   "col": 2,
+   "value": "+4.6 [-0.5, 9.7]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "TimeZero (public)",
+   "col": 3,
+   "value": "-0.02"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "TimeZero (public)",
+   "col": 4,
+   "value": "+0.04"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "TimeZero (public)",
+   "col": 5,
+   "value": "-0.09"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "Time-R1 (public)",
+   "col": 0,
+   "value": "Time-R1 (public)"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "Time-R1 (public)",
+   "col": 1,
+   "value": "-12.1 [-15.3, -9.0]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "Time-R1 (public)",
+   "col": 2,
+   "value": "-0.6 [-5.6, 4.5]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "Time-R1 (public)",
+   "col": 3,
+   "value": "+0.03"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "Time-R1 (public)",
+   "col": 4,
+   "value": "+0.01"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "Time-R1 (public)",
+   "col": 5,
+   "value": "-0.02"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "VideoChat-R1 (public)",
+   "col": 0,
+   "value": "VideoChat-R1 (public)"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "VideoChat-R1 (public)",
+   "col": 1,
+   "value": "n/a"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "VideoChat-R1 (public)",
+   "col": 2,
+   "value": "-0.1 [-7.2, 7.2]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "VideoChat-R1 (public)",
+   "col": 3,
+   "value": "n/a"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "VideoChat-R1 (public)",
+   "col": 4,
+   "value": "+0.06"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Trained for accuracy, against the Qwen2.5-VL-7B base",
+   "label": "VideoChat-R1 (public)",
+   "col": 5,
+   "value": "n/a"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Qwen2.5-VL-7B, $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Qwen2.5-VL-7B, $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+21.5 [16.7, 26.3]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Qwen2.5-VL-7B, $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+10.4 [5.4, 15.4]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Qwen2.5-VL-7B, $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+0.79"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Qwen2.5-VL-7B, $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "+0.07"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Qwen2.5-VL-7B, $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.86"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "TimeZero, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 0,
+   "value": "TimeZero, $\\alpha{=}0.5$$^\\ddagger$"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "TimeZero, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 1,
+   "value": "+0.8 [0.1, 1.6]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "TimeZero, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 2,
+   "value": "+6.6 [3.7, 9.7]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "TimeZero, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 3,
+   "value": "+0.44"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "TimeZero, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 4,
+   "value": "+0.34"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "TimeZero, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 5,
+   "value": "+0.62"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Time-R1, $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "Time-R1, $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Time-R1, $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "+3.2 [1.4, 5.1]"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Time-R1, $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "+6.6 [3.7, 9.5]"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Time-R1, $\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+1.06"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Time-R1, $\\alpha{=}0.25$",
+   "col": 4,
+   "value": "+0.07"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "Time-R1, $\\alpha{=}0.25$",
+   "col": 5,
+   "value": "+0.83"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "VideoChat-R1, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 0,
+   "value": "VideoChat-R1, $\\alpha{=}0.5$$^\\ddagger$"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "VideoChat-R1, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 1,
+   "value": "n/a"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "VideoChat-R1, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 2,
+   "value": "+15.0 [11.8, 18.4]"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "VideoChat-R1, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 3,
+   "value": "n/a"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "VideoChat-R1, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 4,
+   "value": "+1.40"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Placebo-controlled, against the base it was trained from",
+   "label": "VideoChat-R1, $\\alpha{=}0.5$$^\\ddagger$",
+   "col": 5,
+   "value": "n/a"
+  }
+ ]
+}

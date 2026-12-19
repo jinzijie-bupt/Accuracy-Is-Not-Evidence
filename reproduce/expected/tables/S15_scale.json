@@ -1,0 +1,2120 @@
+{
+ "table": "S15_scale",
+ "label": "tab:scale",
+ "source": "S15_scale.tex",
+ "note": "cells of the .tex file the paper was built from, parsed by check_numbers.tex_cells",
+ "cells": [
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, IoU-GRPO"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 1,
+   "value": "104"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 2,
+   "value": "1.35 / 1.39"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 3,
+   "value": "0.00"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 4,
+   "value": "0.49"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 5,
+   "value": "+0.02 [-0.09, 0.12]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 1,
+   "value": "112"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 2,
+   "value": "1.38 / 0.39"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 3,
+   "value": "-0.09"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 4,
+   "value": "0.40"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 5,
+   "value": "0.00 [-0.14, 0.13]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, evidence margin only",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, evidence margin only"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, evidence margin only",
+   "col": 1,
+   "value": "104"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, evidence margin only",
+   "col": 2,
+   "value": "1.36 / 0.40"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, evidence margin only",
+   "col": 3,
+   "value": "+0.54"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, evidence margin only",
+   "col": 4,
+   "value": "0.74"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, evidence margin only",
+   "col": 5,
+   "value": "-0.34 [-0.45, -0.22]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "101"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "1.34 / 0.59"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+2.03"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 5,
+   "value": "+0.35 [0.25, 0.44]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "112"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "1.38 / 0.46"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.63"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.97"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.40 [0.30, 0.51]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 1,
+   "value": "89"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 2,
+   "value": "1.35 / 0.39"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 3,
+   "value": "+1.36"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 4,
+   "value": "0.73"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 5,
+   "value": "+0.26 [0.14, 0.38]"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, 8,434 pairs, trained on 16 frames",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, 8,434 pairs, trained on 16 frames"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, 8,434 pairs, trained on 16 frames",
+   "col": 1,
+   "value": "89"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, 8,434 pairs, trained on 16 frames",
+   "col": 2,
+   "value": "1.34 / 2.05"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, 8,434 pairs, trained on 16 frames",
+   "col": 3,
+   "value": "+0.23"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, 8,434 pairs, trained on 16 frames",
+   "col": 4,
+   "value": "0.83"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$, 8,434 pairs, trained on 16 frames",
+   "col": 5,
+   "value": "+0.19 [0.09, 0.29]"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "102"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "1.35 / 0.40"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "+1.03"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "0.80"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 5,
+   "value": "+0.28 [0.18, 0.37]"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 1,
+   "value": "100"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 2,
+   "value": "1.35 / 0.39"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 3,
+   "value": "+1.13"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 4,
+   "value": "0.88"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 5,
+   "value": "+0.28 [0.20, 0.38]"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$, $\\beta{=}0.03$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$, $\\beta{=}0.03$"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$, $\\beta{=}0.03$",
+   "col": 1,
+   "value": "105"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$, $\\beta{=}0.03$",
+   "col": 2,
+   "value": "1.37 / 0.38"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$, $\\beta{=}0.03$",
+   "col": 3,
+   "value": "+0.82"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$, $\\beta{=}0.03$",
+   "col": 4,
+   "value": "0.83"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$, $\\beta{=}0.03$",
+   "col": 5,
+   "value": "+0.34 [0.23, 0.46]"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, uniform weights",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, uniform weights"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, uniform weights",
+   "col": 1,
+   "value": "103"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, uniform weights",
+   "col": 2,
+   "value": "1.35 / 0.48"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, uniform weights",
+   "col": 3,
+   "value": "+1.99"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, uniform weights",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, uniform weights",
+   "col": 5,
+   "value": "+0.34 [0.26, 0.45]"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no placebo bound",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, no placebo bound"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no placebo bound",
+   "col": 1,
+   "value": "87"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no placebo bound",
+   "col": 2,
+   "value": "1.35 / 0.39"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no placebo bound",
+   "col": 3,
+   "value": "+2.05"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no placebo bound",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no placebo bound",
+   "col": 5,
+   "value": "+0.11 [-0.02, 0.22]"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no bound, uniform",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, no bound, uniform"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no bound, uniform",
+   "col": 1,
+   "value": "98"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no bound, uniform",
+   "col": 2,
+   "value": "1.35 / 0.41"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no bound, uniform",
+   "col": 3,
+   "value": "+2.62"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no bound, uniform",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, no bound, uniform",
+   "col": 5,
+   "value": "+0.14 [0.04, 0.26]"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, two-stage, $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "84"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "1.35 / 0.39"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+2.10"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.36 [0.25, 0.49]"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\beta{=}0.03$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, two-stage, $\\beta{=}0.03$"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\beta{=}0.03$",
+   "col": 1,
+   "value": "86"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\beta{=}0.03$",
+   "col": 2,
+   "value": "1.36 / 0.39"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\beta{=}0.03$",
+   "col": 3,
+   "value": "+2.75"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\beta{=}0.03$",
+   "col": 4,
+   "value": "0.98"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Charades-STA",
+   "label": "Qwen2.5-VL-7B, two-stage, $\\beta{=}0.03$",
+   "col": 5,
+   "value": "+0.38 [0.28, 0.49]"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "133"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "1.36 / 0.54"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+2.00"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.25$",
+   "col": 4,
+   "value": "0.99"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.25$",
+   "col": 5,
+   "value": "+0.39 [0.30, 0.47]"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "135"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "1.36 / 0.49"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.40"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.99"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.35 [0.27, 0.44]"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 1,
+   "value": "131"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 2,
+   "value": "1.36 / 0.39"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 3,
+   "value": "+0.32"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 4,
+   "value": "0.91"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 5,
+   "value": "+0.27 [0.17, 0.36]"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 1,
+   "value": "143"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 2,
+   "value": "1.41 / 0.47"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 3,
+   "value": "+1.29"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 4,
+   "value": "0.98"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 5,
+   "value": "+0.58 [0.45, 0.71]"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "130"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "1.36 / 0.43"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "+1.07"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "0.93"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Charades-STA",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}1$",
+   "col": 5,
+   "value": "+0.37 [0.27, 0.47]"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.1$",
+   "col": 0,
+   "value": "Time-R1, placebo-controlled $\\alpha{=}0.1$"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.1$",
+   "col": 1,
+   "value": "130"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.1$",
+   "col": 2,
+   "value": "1.30 / 0.85"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.1$",
+   "col": 3,
+   "value": "+2.40"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.1$",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.1$",
+   "col": 5,
+   "value": "+0.37 [0.27, 0.46]"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "Time-R1, placebo-controlled $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "131"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "1.34 / 0.58"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+1.88"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 5,
+   "value": "+0.42 [0.31, 0.54]"
+  },
+  {
+   "tabular": 0,
+   "row": 22,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Time-R1, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 22,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "127"
+  },
+  {
+   "tabular": 0,
+   "row": 22,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "1.29 / 0.42"
+  },
+  {
+   "tabular": 0,
+   "row": 22,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.46"
+  },
+  {
+   "tabular": 0,
+   "row": 22,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.98"
+  },
+  {
+   "tabular": 0,
+   "row": 22,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.32 [0.23, 0.42]"
+  },
+  {
+   "tabular": 0,
+   "row": 23,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "Time-R1, placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 23,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "102"
+  },
+  {
+   "tabular": 0,
+   "row": 23,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "1.31 / 0.39"
+  },
+  {
+   "tabular": 0,
+   "row": 23,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "+0.95"
+  },
+  {
+   "tabular": 0,
+   "row": 23,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "0.86"
+  },
+  {
+   "tabular": 0,
+   "row": 23,
+   "section": "Charades-STA",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 5,
+   "value": "+0.25 [0.14, 0.34]"
+  },
+  {
+   "tabular": 0,
+   "row": 24,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "VideoChat-R1, placebo-controlled $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 24,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "136"
+  },
+  {
+   "tabular": 0,
+   "row": 24,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "0.58 / 0.58"
+  },
+  {
+   "tabular": 0,
+   "row": 24,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+1.63"
+  },
+  {
+   "tabular": 0,
+   "row": 24,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 4,
+   "value": "0.99"
+  },
+  {
+   "tabular": 0,
+   "row": 24,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 5,
+   "value": "+0.42 [0.33, 0.51]"
+  },
+  {
+   "tabular": 0,
+   "row": 25,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 25,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "132"
+  },
+  {
+   "tabular": 0,
+   "row": 25,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.57 / 0.42"
+  },
+  {
+   "tabular": 0,
+   "row": 25,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.43"
+  },
+  {
+   "tabular": 0,
+   "row": 25,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 25,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.44 [0.36, 0.53]"
+  },
+  {
+   "tabular": 0,
+   "row": 26,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "VideoChat-R1, placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 26,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "129"
+  },
+  {
+   "tabular": 0,
+   "row": 26,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "0.58 / 0.38"
+  },
+  {
+   "tabular": 0,
+   "row": 26,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "+1.20"
+  },
+  {
+   "tabular": 0,
+   "row": 26,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 26,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}1$",
+   "col": 5,
+   "value": "+0.40 [0.32, 0.48]"
+  },
+  {
+   "tabular": 0,
+   "row": 27,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 27,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "85"
+  },
+  {
+   "tabular": 0,
+   "row": 27,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "1.98 / 0.49"
+  },
+  {
+   "tabular": 0,
+   "row": 27,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.36"
+  },
+  {
+   "tabular": 0,
+   "row": 27,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 27,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.64 [0.46, 0.83]"
+  },
+  {
+   "tabular": 0,
+   "row": 28,
+   "section": "Charades-STA",
+   "label": "TimeZero (public)",
+   "col": 0,
+   "value": "TimeZero (public)"
+  },
+  {
+   "tabular": 0,
+   "row": 28,
+   "section": "Charades-STA",
+   "label": "TimeZero (public)",
+   "col": 1,
+   "value": "103"
+  },
+  {
+   "tabular": 0,
+   "row": 28,
+   "section": "Charades-STA",
+   "label": "TimeZero (public)",
+   "col": 2,
+   "value": "1.35 / 1.36"
+  },
+  {
+   "tabular": 0,
+   "row": 28,
+   "section": "Charades-STA",
+   "label": "TimeZero (public)",
+   "col": 3,
+   "value": "-0.08"
+  },
+  {
+   "tabular": 0,
+   "row": 28,
+   "section": "Charades-STA",
+   "label": "TimeZero (public)",
+   "col": 4,
+   "value": "0.42"
+  },
+  {
+   "tabular": 0,
+   "row": 28,
+   "section": "Charades-STA",
+   "label": "TimeZero (public)",
+   "col": 5,
+   "value": "-0.11 [-0.25, 0.03]"
+  },
+  {
+   "tabular": 0,
+   "row": 29,
+   "section": "Charades-STA",
+   "label": "Time-R1 (public)",
+   "col": 0,
+   "value": "Time-R1 (public)"
+  },
+  {
+   "tabular": 0,
+   "row": 29,
+   "section": "Charades-STA",
+   "label": "Time-R1 (public)",
+   "col": 1,
+   "value": "101"
+  },
+  {
+   "tabular": 0,
+   "row": 29,
+   "section": "Charades-STA",
+   "label": "Time-R1 (public)",
+   "col": 2,
+   "value": "1.35 / 1.28"
+  },
+  {
+   "tabular": 0,
+   "row": 29,
+   "section": "Charades-STA",
+   "label": "Time-R1 (public)",
+   "col": 3,
+   "value": "+0.02"
+  },
+  {
+   "tabular": 0,
+   "row": 29,
+   "section": "Charades-STA",
+   "label": "Time-R1 (public)",
+   "col": 4,
+   "value": "0.60"
+  },
+  {
+   "tabular": 0,
+   "row": 29,
+   "section": "Charades-STA",
+   "label": "Time-R1 (public)",
+   "col": 5,
+   "value": "-0.02 [-0.10, 0.06]"
+  },
+  {
+   "tabular": 0,
+   "row": 30,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1 (public)",
+   "col": 0,
+   "value": "VideoChat-R1 (public)"
+  },
+  {
+   "tabular": 0,
+   "row": 30,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1 (public)",
+   "col": 1,
+   "value": "101"
+  },
+  {
+   "tabular": 0,
+   "row": 30,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1 (public)",
+   "col": 2,
+   "value": "0.66 / 0.56"
+  },
+  {
+   "tabular": 0,
+   "row": 30,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1 (public)",
+   "col": 3,
+   "value": "+0.05"
+  },
+  {
+   "tabular": 0,
+   "row": 30,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1 (public)",
+   "col": 4,
+   "value": "0.71"
+  },
+  {
+   "tabular": 0,
+   "row": 30,
+   "section": "Charades-STA",
+   "label": "VideoChat-R1 (public)",
+   "col": 5,
+   "value": "0.00 [-0.13, 0.12]"
+  },
+  {
+   "tabular": 0,
+   "row": 31,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B (public) against Qwen3-VL-8B",
+   "col": 0,
+   "value": "TimeLens-8B (public) against Qwen3-VL-8B"
+  },
+  {
+   "tabular": 0,
+   "row": 31,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B (public) against Qwen3-VL-8B",
+   "col": 1,
+   "value": "85"
+  },
+  {
+   "tabular": 0,
+   "row": 31,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B (public) against Qwen3-VL-8B",
+   "col": 2,
+   "value": "0.51 / 2.00"
+  },
+  {
+   "tabular": 0,
+   "row": 31,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B (public) against Qwen3-VL-8B",
+   "col": 3,
+   "value": "-0.16"
+  },
+  {
+   "tabular": 0,
+   "row": 31,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B (public) against Qwen3-VL-8B",
+   "col": 4,
+   "value": "0.29"
+  },
+  {
+   "tabular": 0,
+   "row": 31,
+   "section": "Charades-STA",
+   "label": "TimeLens-8B (public) against Qwen3-VL-8B",
+   "col": 5,
+   "value": "-0.42 [-0.65, -0.23]"
+  },
+  {
+   "tabular": 0,
+   "row": 32,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 32,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 1,
+   "value": "55"
+  },
+  {
+   "tabular": 0,
+   "row": 32,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 2,
+   "value": "1.22 / 0.40"
+  },
+  {
+   "tabular": 0,
+   "row": 32,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 3,
+   "value": "-0.03"
+  },
+  {
+   "tabular": 0,
+   "row": 32,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 4,
+   "value": "0.51"
+  },
+  {
+   "tabular": 0,
+   "row": 32,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 5,
+   "value": "+0.05 [-0.09, 0.18]"
+  },
+  {
+   "tabular": 0,
+   "row": 33,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 33,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "57"
+  },
+  {
+   "tabular": 0,
+   "row": 33,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "1.21 / 0.57"
+  },
+  {
+   "tabular": 0,
+   "row": 33,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.21"
+  },
+  {
+   "tabular": 0,
+   "row": 33,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.91"
+  },
+  {
+   "tabular": 0,
+   "row": 33,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.41 [0.26, 0.57]"
+  },
+  {
+   "tabular": 0,
+   "row": 34,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 34,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "58"
+  },
+  {
+   "tabular": 0,
+   "row": 34,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "1.21 / 0.41"
+  },
+  {
+   "tabular": 0,
+   "row": 34,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "+0.87"
+  },
+  {
+   "tabular": 0,
+   "row": 34,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "0.90"
+  },
+  {
+   "tabular": 0,
+   "row": 34,
+   "section": "Charades, TimeLens labels",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 5,
+   "value": "+0.41 [0.29, 0.54]"
+  },
+  {
+   "tabular": 0,
+   "row": 35,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 35,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "63"
+  },
+  {
+   "tabular": 0,
+   "row": 35,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "1.30 / 0.60"
+  },
+  {
+   "tabular": 0,
+   "row": 35,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 35,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.92"
+  },
+  {
+   "tabular": 0,
+   "row": 35,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.50 [0.37, 0.64]"
+  },
+  {
+   "tabular": 0,
+   "row": 36,
+   "section": "Charades, TimeLens labels",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "Time-R1, placebo-controlled $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 36,
+   "section": "Charades, TimeLens labels",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "62"
+  },
+  {
+   "tabular": 0,
+   "row": 36,
+   "section": "Charades, TimeLens labels",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "1.23 / 0.79"
+  },
+  {
+   "tabular": 0,
+   "row": 36,
+   "section": "Charades, TimeLens labels",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+1.43"
+  },
+  {
+   "tabular": 0,
+   "row": 36,
+   "section": "Charades, TimeLens labels",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 4,
+   "value": "0.98"
+  },
+  {
+   "tabular": 0,
+   "row": 36,
+   "section": "Charades, TimeLens labels",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 5,
+   "value": "+0.53 [0.40, 0.67]"
+  },
+  {
+   "tabular": 0,
+   "row": 37,
+   "section": "Charades, TimeLens labels",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 37,
+   "section": "Charades, TimeLens labels",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "57"
+  },
+  {
+   "tabular": 0,
+   "row": 37,
+   "section": "Charades, TimeLens labels",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.54 / 0.46"
+  },
+  {
+   "tabular": 0,
+   "row": 37,
+   "section": "Charades, TimeLens labels",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+0.98"
+  },
+  {
+   "tabular": 0,
+   "row": 37,
+   "section": "Charades, TimeLens labels",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.98"
+  },
+  {
+   "tabular": 0,
+   "row": 37,
+   "section": "Charades, TimeLens labels",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.48 [0.36, 0.59]"
+  },
+  {
+   "tabular": 0,
+   "row": 38,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, SFT",
+   "col": 0,
+   "value": "TimeLens-8B, SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 38,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, SFT",
+   "col": 1,
+   "value": "75"
+  },
+  {
+   "tabular": 0,
+   "row": 38,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, SFT",
+   "col": 2,
+   "value": "0.23 / 0.44"
+  },
+  {
+   "tabular": 0,
+   "row": 38,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, SFT",
+   "col": 3,
+   "value": "-0.21"
+  },
+  {
+   "tabular": 0,
+   "row": 38,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, SFT",
+   "col": 4,
+   "value": "0.05"
+  },
+  {
+   "tabular": 0,
+   "row": 38,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, SFT",
+   "col": 5,
+   "value": "-0.13 [-0.17, -0.09]"
+  },
+  {
+   "tabular": 0,
+   "row": 39,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 39,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "70"
+  },
+  {
+   "tabular": 0,
+   "row": 39,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.24 / 0.49"
+  },
+  {
+   "tabular": 0,
+   "row": 39,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+0.95"
+  },
+  {
+   "tabular": 0,
+   "row": 39,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.96"
+  },
+  {
+   "tabular": 0,
+   "row": 39,
+   "section": "Charades, TimeLens labels",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.11 [0.04, 0.17]"
+  },
+  {
+   "tabular": 0,
+   "row": 40,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 40,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 1,
+   "value": "52"
+  },
+  {
+   "tabular": 0,
+   "row": 40,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 2,
+   "value": "1.18 / 0.36"
+  },
+  {
+   "tabular": 0,
+   "row": 40,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 3,
+   "value": "-0.02"
+  },
+  {
+   "tabular": 0,
+   "row": 40,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 4,
+   "value": "0.46"
+  },
+  {
+   "tabular": 0,
+   "row": 40,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 5,
+   "value": "+0.04 [-0.03, 0.13]"
+  },
+  {
+   "tabular": 0,
+   "row": 41,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 41,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "43"
+  },
+  {
+   "tabular": 0,
+   "row": 41,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "1.16 / 0.88"
+  },
+  {
+   "tabular": 0,
+   "row": 41,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.30"
+  },
+  {
+   "tabular": 0,
+   "row": 41,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 41,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "+0.27 [0.17, 0.38]"
+  },
+  {
+   "tabular": 0,
+   "row": 42,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 42,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "39"
+  },
+  {
+   "tabular": 0,
+   "row": 42,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "1.13 / 0.63"
+  },
+  {
+   "tabular": 0,
+   "row": 42,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "+1.06"
+  },
+  {
+   "tabular": 0,
+   "row": 42,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "0.95"
+  },
+  {
+   "tabular": 0,
+   "row": 42,
+   "section": "QVHighlights",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 5,
+   "value": "+0.19 [0.11, 0.28]"
+  },
+  {
+   "tabular": 0,
+   "row": 43,
+   "section": "QVHighlights",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first"
+  },
+  {
+   "tabular": 0,
+   "row": 43,
+   "section": "QVHighlights",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 1,
+   "value": "51"
+  },
+  {
+   "tabular": 0,
+   "row": 43,
+   "section": "QVHighlights",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 2,
+   "value": "1.16 / 0.80"
+  },
+  {
+   "tabular": 0,
+   "row": 43,
+   "section": "QVHighlights",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 3,
+   "value": "+0.92"
+  },
+  {
+   "tabular": 0,
+   "row": 43,
+   "section": "QVHighlights",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 4,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 43,
+   "section": "QVHighlights",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$, text-first",
+   "col": 5,
+   "value": "+0.27 [0.18, 0.37]"
+  }
+ ]
+}

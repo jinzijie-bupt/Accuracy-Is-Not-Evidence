@@ -1,0 +1,968 @@
+{
+ "table": "S2_alpha_beta_grid",
+ "label": "tab:s2",
+ "source": "S2_alpha_beta_grid.tex",
+ "note": "cells of the .tex file the paper was built from, parsed by check_numbers.tex_cells",
+ "cells": [
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 0,
+   "value": "$\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 1,
+   "value": "+2.1 [0.8, 3.2]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 2,
+   "value": "+2.03 [1.76, 2.29]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+1.84 [1.58, 2.10]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 4,
+   "value": "101"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 5,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 0,
+   "value": "$\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+4.4 [3.1, 5.7]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+1.63 [1.36, 1.89]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.41 [1.18, 1.63]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 4,
+   "value": "112"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 5,
+   "value": "0.973"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}1$",
+   "col": 0,
+   "value": "$\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}1$",
+   "col": 1,
+   "value": "+6.7 [5.2, 8.2]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}1$",
+   "col": 2,
+   "value": "+1.03 [0.80, 1.27]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}1$",
+   "col": 3,
+   "value": "+1.00 [0.79, 1.23]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}1$",
+   "col": 4,
+   "value": "102"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}1$",
+   "col": 5,
+   "value": "0.804"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 0,
+   "value": "$\\alpha{=}0.5$, $\\beta{=}0.03$"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 1,
+   "value": "+1.2 [-0.6, 2.9]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 2,
+   "value": "+1.36 [0.99, 1.72]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 3,
+   "value": "+1.16 [0.81, 1.50]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 4,
+   "value": "89"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 5,
+   "value": "0.730"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Qwen2.5-VL-7B",
+   "label": "SFT",
+   "col": 0,
+   "value": "SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Qwen2.5-VL-7B",
+   "label": "SFT",
+   "col": 1,
+   "value": "+9.4 [7.9, 11.0]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Qwen2.5-VL-7B",
+   "label": "SFT",
+   "col": 2,
+   "value": "-0.09 [-0.15, -0.02]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Qwen2.5-VL-7B",
+   "label": "SFT",
+   "col": 3,
+   "value": "-0.03 [-0.08, 0.01]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Qwen2.5-VL-7B",
+   "label": "SFT",
+   "col": 4,
+   "value": "112"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "Qwen2.5-VL-7B",
+   "label": "SFT",
+   "col": 5,
+   "value": "0.402"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, 4,800 pairs",
+   "col": 0,
+   "value": "$\\alpha{=}0.5$, 4,800 pairs"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, 4,800 pairs",
+   "col": 1,
+   "value": "+8.1 [6.7, 9.5]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, 4,800 pairs",
+   "col": 2,
+   "value": "+2.78 [2.54, 3.03]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, 4,800 pairs",
+   "col": 3,
+   "value": "+2.58 [2.28, 2.86]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, 4,800 pairs",
+   "col": 4,
+   "value": "105"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "Qwen2.5-VL-7B",
+   "label": "$\\alpha{=}0.5$, 4,800 pairs",
+   "col": 5,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.25$",
+   "col": 0,
+   "value": "$\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.25$",
+   "col": 1,
+   "value": "+0.2$^\\dagger$"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.25$",
+   "col": 2,
+   "value": "+2.00 [1.73, 2.26]"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+1.66 [1.40, 1.91]"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.25$",
+   "col": 4,
+   "value": "133"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.25$",
+   "col": 5,
+   "value": "0.992"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$",
+   "col": 0,
+   "value": "$\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+0.5 [-0.7, 1.5]"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+1.40 [1.19, 1.60]"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.31 [1.11, 1.50]"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$",
+   "col": 4,
+   "value": "135"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$",
+   "col": 5,
+   "value": "0.985"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}1$",
+   "col": 0,
+   "value": "$\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}1$",
+   "col": 1,
+   "value": "-0.6$^\\dagger$"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}1$",
+   "col": 2,
+   "value": "+1.07 [0.89, 1.25]"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}1$",
+   "col": 3,
+   "value": "+0.92 [0.75, 1.08]"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}1$",
+   "col": 4,
+   "value": "130"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}1$",
+   "col": 5,
+   "value": "0.931"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 0,
+   "value": "$\\alpha{=}0.5$, $\\beta{=}0.03$"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 1,
+   "value": "-1.0 [-2.1, 0.1]"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 2,
+   "value": "+0.32 [0.26, 0.39]"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 3,
+   "value": "+0.23 [0.18, 0.27]"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 4,
+   "value": "131"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "TimeZero",
+   "label": "$\\alpha{=}0.5$, $\\beta{=}0.03$",
+   "col": 5,
+   "value": "0.908"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.1$",
+   "col": 0,
+   "value": "$\\alpha{=}0.1$"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.1$",
+   "col": 1,
+   "value": "+0.3$^\\dagger$"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.1$",
+   "col": 2,
+   "value": "+2.40 [2.12, 2.67]"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.1$",
+   "col": 3,
+   "value": "+2.20 [1.88, 2.50]"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.1$",
+   "col": 4,
+   "value": "130"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.1$",
+   "col": 5,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 0,
+   "value": "$\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 1,
+   "value": "+1.6$^\\dagger$"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 2,
+   "value": "+1.88 [1.64, 2.09]"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+1.66 [1.42, 1.87]"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 4,
+   "value": "131"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 5,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 0,
+   "value": "$\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+0.9 [-0.2, 2.0]"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+1.46 [1.23, 1.68]"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+1.20 [1.00, 1.38]"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 4,
+   "value": "127"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 5,
+   "value": "0.976"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 0,
+   "value": "$\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 1,
+   "value": "-8.4$^\\dagger$"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 2,
+   "value": "+0.95 [0.72, 1.19]"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 3,
+   "value": "+0.99 [0.75, 1.21]"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 4,
+   "value": "102"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Time-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 5,
+   "value": "0.863"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 0,
+   "value": "$\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 1,
+   "value": "-3.2 [-4.6, -1.8]"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 2,
+   "value": "+1.63 [1.46, 1.79]"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+0.92 [0.75, 1.08]"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 4,
+   "value": "136"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.25$",
+   "col": 5,
+   "value": "0.993"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 0,
+   "value": "$\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 1,
+   "value": "-2.7 [-4.2, -1.2]"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+1.43 [1.27, 1.58]"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+0.89 [0.74, 1.04]"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 4,
+   "value": "132"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}0.5$",
+   "col": 5,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 0,
+   "value": "$\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 1,
+   "value": "-2.4 [-3.8, -0.9]"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 2,
+   "value": "+1.20 [1.05, 1.34]"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 3,
+   "value": "+0.85 [0.72, 1.00]"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 4,
+   "value": "129"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "VideoChat-R1",
+   "label": "$\\alpha{=}1$",
+   "col": 5,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 0,
+   "value": "$\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 1,
+   "value": "+17.9 [15.9, 20.0]"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 2,
+   "value": "+1.72 [1.60, 1.85]"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+1.15 [0.96, 1.32]"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 4,
+   "value": "84"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.25$",
+   "col": 5,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 0,
+   "value": "$\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+20.9 [18.9, 22.8]"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+1.36 [1.24, 1.47]"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+0.88 [0.76, 1.01]"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 4,
+   "value": "85"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}0.5$",
+   "col": 5,
+   "value": "1.00"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}1$",
+   "col": 0,
+   "value": "$\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}1$",
+   "col": 1,
+   "value": "+23.2 [21.4, 25.1]"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}1$",
+   "col": 2,
+   "value": "+0.92 [0.83, 1.01]"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}1$",
+   "col": 3,
+   "value": "+0.66 [0.57, 0.76]"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}1$",
+   "col": 4,
+   "value": "87"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "TimeLens-8B",
+   "label": "$\\alpha{=}1$",
+   "col": 5,
+   "value": "1.00"
+  }
+ ]
+}

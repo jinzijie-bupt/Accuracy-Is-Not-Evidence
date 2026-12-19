@@ -1,0 +1,328 @@
+{
+ "table": "S16_newly_psi",
+ "label": "tab:newly_psi",
+ "source": "S16_newly_psi.tex",
+ "note": "cells of the .tex file the paper was built from, parsed by check_numbers.tex_cells",
+ "cells": [
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 1,
+   "value": "23"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 2,
+   "value": "+0.11 [0.06, 0.15]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 3,
+   "value": "+0.18 [0.12, 0.23]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 4,
+   "value": "-0.07 [-0.13, -0.01]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, IoU-GRPO"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 1,
+   "value": "38"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 2,
+   "value": "+0.15 [0.09, 0.23]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 3,
+   "value": "+0.23 [0.16, 0.30]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, IoU-GRPO",
+   "col": 4,
+   "value": "-0.08 [-0.17, 0.02]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "11"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "+2.22 [1.63, 2.83]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 3,
+   "value": "+0.23 [0.16, 0.30]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.25$",
+   "col": 4,
+   "value": "+1.99 [1.41, 2.61]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "14"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+1.75 [1.11, 2.34]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "+0.18 [0.12, 0.23]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "+1.57 [0.93, 2.14]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "26"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "+1.16 [0.84, 1.55]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "+0.23 [0.16, 0.30]"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "+0.93 [0.60, 1.32]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 1,
+   "value": "28"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 2,
+   "value": "+1.24 [0.87, 1.66]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 3,
+   "value": "+0.23 [0.16, 0.30]"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$ (second seed)",
+   "col": 4,
+   "value": "+1.01 [0.63, 1.44]"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "TimeZero (public)",
+   "col": 0,
+   "value": "TimeZero (public)"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "TimeZero (public)",
+   "col": 1,
+   "value": "39"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "TimeZero (public)",
+   "col": 2,
+   "value": "+0.26 [0.19, 0.32]"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "TimeZero (public)",
+   "col": 3,
+   "value": "+0.23 [0.16, 0.30]"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "TimeZero (public)",
+   "col": 4,
+   "value": "+0.03 [-0.08, 0.12]"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "Time-R1 (public)",
+   "col": 0,
+   "value": "Time-R1 (public)"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "Time-R1 (public)",
+   "col": 1,
+   "value": "35"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "Time-R1 (public)",
+   "col": 2,
+   "value": "+0.22 [0.15, 0.30]"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "Time-R1 (public)",
+   "col": 3,
+   "value": "+0.23 [0.16, 0.30]"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "Time-R1 (public)",
+   "col": 4,
+   "value": "-0.01 [-0.11, 0.10]"
+  }
+ ]
+}

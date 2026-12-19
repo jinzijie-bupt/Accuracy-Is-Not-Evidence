@@ -13,7 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _common import *
 from scipy.stats import spearmanr
 
-REGF = os.path.join(_SUPP, "reproduce", "tables", "paper_numbers_v1.json")
+REGF = os.path.join(_SUPP, "reproduce", "inputs", "paper_numbers_v1.json")
 reg = load(REGF)
 pairs = []
 for r in reg["records"]:

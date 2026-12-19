@@ -16,6 +16,7 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 RES = _SUPP + "/results"
+OUT = _SUPP + "/reproduce/out/derived"
 AUD = RES + "/native_audit_20260917"
 OPS = ("mask", "swap")
 ENV_BY_MACHINE = {"node2": "A", "node1": "B", "node3": "B", "node5": "B", "node4": "C"}
@@ -192,7 +193,7 @@ def write_out(name, script_file, payload, inputs):
             "generated_utc": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
             "inputs": [{"path": p, "sha16": sha16(p)} for p in ins]}
     out = {"provenance": prov, **payload}
-    op = os.path.join(HERE, name + ".json")
+    op = os.path.join(OUT, name + ".json")
     json.dump(out, open(op, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     return op
 

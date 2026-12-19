@@ -1,0 +1,200 @@
+{
+ "table": "S9_window_oracle",
+ "label": "tab:s9",
+ "source": "S9_window_oracle.tex",
+ "note": "cells of the .tex file the paper was built from, parsed by check_numbers.tex_cells",
+ "cells": [
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "constant 8\\,s"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.626"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "0.649"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.540"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "0.519"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "length of the annotated interval"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.626"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "0.644"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.540"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "0.562"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 0,
+   "value": "TimeLens-8B, base"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 1,
+   "value": "constant 8\\,s"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 2,
+   "value": "0.417"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 3,
+   "value": "0.678"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 4,
+   "value": "0.434"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 5,
+   "value": "0.542"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 0,
+   "value": "TimeLens-8B, base"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 1,
+   "value": "length of the annotated interval"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 2,
+   "value": "0.417"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 3,
+   "value": "0.685"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 4,
+   "value": "0.434"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeLens-8B, base",
+   "col": 5,
+   "value": "0.593"
+  }
+ ]
+}

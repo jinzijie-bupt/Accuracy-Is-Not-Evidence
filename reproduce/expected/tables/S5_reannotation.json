@@ -1,0 +1,888 @@
+{
+ "table": "S5_reannotation",
+ "label": "tab:s5",
+ "source": "S5_reannotation.tex",
+ "note": "cells of the .tex file the paper was built from, parsed by check_numbers.tex_cells",
+ "cells": [
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, base",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, base"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, base",
+   "col": 1,
+   "value": "0.525"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, base",
+   "col": 2,
+   "value": "0.369"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, base",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, base",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "0.561"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.382"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 1,
+   "value": "0.622"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 2,
+   "value": "0.331"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeZero, base",
+   "col": 0,
+   "value": "TimeZero, base"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeZero, base",
+   "col": 1,
+   "value": "0.713"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeZero, base",
+   "col": 2,
+   "value": "0.361"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeZero, base",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "TimeZero, base",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "0.726"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.380"
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 4,
+   "section": "",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Time-R1, base",
+   "col": 0,
+   "value": "Time-R1, base"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Time-R1, base",
+   "col": 1,
+   "value": "0.616"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Time-R1, base",
+   "col": 2,
+   "value": "0.340"
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Time-R1, base",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 5,
+   "section": "",
+   "label": "Time-R1, base",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "Time-R1, placebo-controlled $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "0.644"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "0.364"
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 6,
+   "section": "",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "VideoChat-R1, base",
+   "col": 0,
+   "value": "VideoChat-R1, base"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "VideoChat-R1, base",
+   "col": 1,
+   "value": "0.711"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "VideoChat-R1, base",
+   "col": 2,
+   "value": "0.378"
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "VideoChat-R1, base",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 7,
+   "section": "",
+   "label": "VideoChat-R1, base",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "0.697"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.394"
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 8,
+   "section": "",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "",
+   "label": "Qwen3-VL-8B, base of TimeLens-8B",
+   "col": 0,
+   "value": "Qwen3-VL-8B, base of TimeLens-8B"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "",
+   "label": "Qwen3-VL-8B, base of TimeLens-8B",
+   "col": 1,
+   "value": "0.631"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "",
+   "label": "Qwen3-VL-8B, base of TimeLens-8B",
+   "col": 2,
+   "value": "0.537"
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "",
+   "label": "Qwen3-VL-8B, base of TimeLens-8B",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 9,
+   "section": "",
+   "label": "Qwen3-VL-8B, base of TimeLens-8B",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "",
+   "label": "TimeLens-8B (public checkpoint)",
+   "col": 0,
+   "value": "TimeLens-8B (public checkpoint)"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "",
+   "label": "TimeLens-8B (public checkpoint)",
+   "col": 1,
+   "value": "0.432"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "",
+   "label": "TimeLens-8B (public checkpoint)",
+   "col": 2,
+   "value": "0.624"
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "",
+   "label": "TimeLens-8B (public checkpoint)",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 10,
+   "section": "",
+   "label": "TimeLens-8B (public checkpoint)",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "0.670"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "0.429"
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 11,
+   "section": "",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": ""
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Model / objective",
+   "col": 0,
+   "value": "Model / objective"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Model / objective",
+   "col": 1,
+   "value": "$\\Gm$"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Model / objective",
+   "col": 2,
+   "value": "$\\Gs$"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Model / objective",
+   "col": 3,
+   "value": "$n_\\cap$"
+  },
+  {
+   "tabular": 0,
+   "row": 12,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Model / objective",
+   "col": 4,
+   "value": "sign frac."
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+1.21 [0.92, 1.49]"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+1.06 [0.77, 1.37]"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "57"
+  },
+  {
+   "tabular": 0,
+   "row": 13,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.912"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "+0.87 [0.63, 1.10]"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "+1.04 [0.77, 1.33]"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "58"
+  },
+  {
+   "tabular": 0,
+   "row": 14,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "0.897"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 0,
+   "value": "Qwen2.5-VL-7B, SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 1,
+   "value": "-0.03 [-0.08, 0.01]"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 2,
+   "value": "+0.04 [0.00, 0.08]"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 3,
+   "value": "55"
+  },
+  {
+   "tabular": 0,
+   "row": 15,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Qwen2.5-VL-7B, SFT",
+   "col": 4,
+   "value": "0.509"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeZero, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+1.00 [0.78, 1.28]"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+0.95 [0.74, 1.20]"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "63"
+  },
+  {
+   "tabular": 0,
+   "row": 16,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeZero, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.921"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 0,
+   "value": "Time-R1, placebo-controlled $\\alpha{=}0.25$"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 1,
+   "value": "+1.43 [1.19, 1.70]"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 2,
+   "value": "+1.19 [0.90, 1.52]"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 3,
+   "value": "62"
+  },
+  {
+   "tabular": 0,
+   "row": 17,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "Time-R1, placebo-controlled $\\alpha{=}0.25$",
+   "col": 4,
+   "value": "0.984"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+0.98 [0.86, 1.14]"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+0.68 [0.51, 0.84]"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "57"
+  },
+  {
+   "tabular": 0,
+   "row": 18,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "VideoChat-R1, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.982"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B against Qwen3-VL-8B",
+   "col": 0,
+   "value": "TimeLens-8B against Qwen3-VL-8B"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B against Qwen3-VL-8B",
+   "col": 1,
+   "value": "+0.01 [-0.03, 0.05]"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B against Qwen3-VL-8B",
+   "col": 2,
+   "value": "+0.03 [-0.01, 0.07]"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B against Qwen3-VL-8B",
+   "col": 3,
+   "value": "78"
+  },
+  {
+   "tabular": 0,
+   "row": 19,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B against Qwen3-VL-8B",
+   "col": 4,
+   "value": "0.564"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "+0.95 [0.82, 1.08]"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "+0.64 [0.53, 0.75]"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "70"
+  },
+  {
+   "tabular": 0,
+   "row": 20,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "0.957"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, SFT",
+   "col": 0,
+   "value": "TimeLens-8B, SFT"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, SFT",
+   "col": 1,
+   "value": "-0.21 [-0.24, -0.18]"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, SFT",
+   "col": 2,
+   "value": "-0.17 [-0.21, -0.13]"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, SFT",
+   "col": 3,
+   "value": "75"
+  },
+  {
+   "tabular": 0,
+   "row": 21,
+   "section": "Evidence dependence measured against the re-annotated intervals",
+   "label": "TimeLens-8B, SFT",
+   "col": 4,
+   "value": "0.053"
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "table": "S12_newly_correct",
+ "label": "tab:s12",
+ "source": "S12_newly_correct.tex",
+ "note": "cells of the .tex file the paper was built from, parsed by check_numbers.tex_cells",
+ "cells": [
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "IoU-GRPO",
+   "col": 0,
+   "value": "IoU-GRPO"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "IoU-GRPO",
+   "col": 1,
+   "value": "666"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "IoU-GRPO",
+   "col": 2,
+   "value": "26.0 [22.0, 29.7]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "IoU-GRPO",
+   "col": 3,
+   "value": "4.5 [2.9, 6.2]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "IoU-GRPO",
+   "col": 4,
+   "value": "24.3 [17.6, 31.7]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "IoU-GRPO",
+   "col": 5,
+   "value": "87.8 [83.0, 92.1]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}0.5$",
+   "col": 0,
+   "value": "placebo-controlled $\\alpha{=}0.5$"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}0.5$",
+   "col": 1,
+   "value": "273"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}0.5$",
+   "col": 2,
+   "value": "19.8 [14.7, 25.3]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}0.5$",
+   "col": 3,
+   "value": "0.0 [0.0, 0.0]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}0.5$",
+   "col": 4,
+   "value": "\\NA"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}0.5$",
+   "col": 5,
+   "value": "\\NA"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}1$",
+   "col": 0,
+   "value": "placebo-controlled $\\alpha{=}1$"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}1$",
+   "col": 1,
+   "value": "445"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}1$",
+   "col": 2,
+   "value": "24.7 [19.9, 29.5]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}1$",
+   "col": 3,
+   "value": "0.0 [0.0, 0.0]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}1$",
+   "col": 4,
+   "value": "\\NA"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "placebo-controlled $\\alpha{=}1$",
+   "col": 5,
+   "value": "\\NA"
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "table": "T2_objectives",
+ "label": "tab:objectives",
+ "source": "T2_objectives.tex",
+ "note": "cells of the .tex file the paper was built from, parsed by check_numbers.tex_cells",
+ "cells": [
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "uniform weights",
+   "col": 0,
+   "value": "uniform weights"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "uniform weights",
+   "col": 1,
+   "value": "+5.4 [4.1, 6.7]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "uniform weights",
+   "col": 2,
+   "value": "+1.99 [1.72, 2.24]"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "uniform weights",
+   "col": 3,
+   "value": "+1.89"
+  },
+  {
+   "tabular": 0,
+   "row": 0,
+   "section": "",
+   "label": "uniform weights",
+   "col": 4,
+   "value": "0.02"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "no placebo bound",
+   "col": 0,
+   "value": "no placebo bound"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "no placebo bound",
+   "col": 1,
+   "value": "-3.8 [-5.4, -2.1]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "no placebo bound",
+   "col": 2,
+   "value": "+2.05 [1.75, 2.34]"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "no placebo bound",
+   "col": 3,
+   "value": "+2.34"
+  },
+  {
+   "tabular": 0,
+   "row": 1,
+   "section": "",
+   "label": "no placebo bound",
+   "col": 4,
+   "value": "0.49"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "no bound, uniform",
+   "col": 0,
+   "value": "no bound, uniform"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "no bound, uniform",
+   "col": 1,
+   "value": "+3.8 [2.4, 5.2]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "no bound, uniform",
+   "col": 2,
+   "value": "+2.62 [2.34, 2.93]"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "no bound, uniform",
+   "col": 3,
+   "value": "+2.60"
+  },
+  {
+   "tabular": 0,
+   "row": 2,
+   "section": "",
+   "label": "no bound, uniform",
+   "col": 4,
+   "value": "0.66"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "evidence margin only",
+   "col": 0,
+   "value": "evidence margin only"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "evidence margin only",
+   "col": 1,
+   "value": "+6.7 [5.2, 8.3]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "evidence margin only",
+   "col": 2,
+   "value": "+0.54 [0.34, 0.71]"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "evidence margin only",
+   "col": 3,
+   "value": "+1.09"
+  },
+  {
+   "tabular": 0,
+   "row": 3,
+   "section": "",
+   "label": "evidence margin only",
+   "col": 4,
+   "value": "1.65"
+  }
+ ]
+}
