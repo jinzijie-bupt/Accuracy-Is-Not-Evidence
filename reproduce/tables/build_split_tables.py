@@ -1,17 +1,16 @@
 #!/usr/bin/env python3
-"""build_split_tables_v3.py (2026-09-24): what changes when a model depends more on the evidence (main-text table).
+"""build_split_tables.py -- T4_split: what changes when a model depends more on the evidence (main-text table).
 
-T4_split.tex: per pair (trained model against its base, mask),
-  - behavioural split of the evidence share (analysis/behav_split.py): among answers correct with the placebo frames
-    masked, the change in the share that returns no interval, and in the share that is a wrong interval, once the
-    evidence frames are masked instead;
-  - where in the answer string Gamma sits (analysis/read_r3_tokclass.py): answer onset, timestamps, tags.
-Base and trained model of every pair were run on one machine with identical frames and draws.
-
-Round 2 (2026-09-24): the moved-event column went to Table 1 (and, for the three placebo-controlled models of the
-other bases, to Table S6); the token parts carry no bold/grey rule; the VideoChat-R1 public checkpoint gets its
-"wrong interval" change from the same registered behav_split computation, run on the pair Table 1 uses for its
-evidence share (Qwen base and VideoChat-R1, both under the VideoChat template).  That product is written once to
+Per pair (trained model against its base, mask operator):
+  - behavioural split of the evidence share (readers/behavioural_split.py; results/judgment_20260924_r3/behav_split.json):
+    among answers correct with the placebo frames masked, the change in the share that returns no interval, and in
+    the share that is a wrong interval, once the evidence frames are masked instead;
+  - where in the answer string Gamma sits (token-class readings in results/judgment_20260924_r3/): answer onset,
+    timestamps, tags.
+Base and trained model of every pair were run on one machine with identical frames and draws. The moved-event column
+is in Table 1 (and, for the three placebo-controlled models of the other bases, in Table S6). The VideoChat-R1 public
+checkpoint gets its "wrong interval" change from the same behavioural split, run on the pair Table 1 uses for its
+evidence share (Qwen base and VideoChat-R1, both under the VideoChat template); that output is written once to
 results/judgment_20260924_r3/behav_split_vcpub.json and read back.
 """
 import os as _os_supp
@@ -25,7 +24,7 @@ P5N_DIR = _SUPP + "/results/native_p5n_20260920"
 BEHAV_SPLIT = _SUPP + "/reproduce/readers/behavioural_split.py"
 VCPUB = os.path.join(J, "behav_split_vcpub.json")
 VCPUB_PAIR = ("VideoChat-R1 public", "p5n6_qwenbase_vchat_node5_n1000_o0.json", "p5n6_vcbase_vchat_node5_n1000_o0.json")
-# the two per-question files must be the inputs of the product Table 1 reads (read_p5n_v2_node5_qwenvchat_vs_vcbasepub.json)
+# the two per-question files must be the inputs of the reading Table 1 uses (read_p5n_v2_node5_qwenvchat_vs_vcbasepub.json)
 VCPUB_SHA = {"p5n6_qwenbase_vchat_node5_n1000_o0.json": "9121075997d75a90", "p5n6_vcbase_vchat_node5_n1000_o0.json": "6bba22c9666eae98"}
 PEND = "\\pending"
 
@@ -49,7 +48,7 @@ def fe(v):
 
 
 def vcpub_product():
-    """behav_split on the VideoChat-R1 public pair, with the registered reader's own pair() (file not modified)."""
+    """behavioural split of the VideoChat-R1 public pair, with pair() of readers/behavioural_split.py."""
     if os.path.exists(VCPUB):
         return ld(VCPUB)
     lab, b, t = VCPUB_PAIR

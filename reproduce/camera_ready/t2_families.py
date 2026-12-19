@@ -1,10 +1,10 @@
-"""Table 2 (tab:families-main, paper/tables/T2_main.tex): the cells without an earlier repo builder.
+"""Table 2 (tab:families-main): the cells that tables/build_*.py do not build.
 
-Reads only root/results/camera_ready/t2_families/ (staged by stage_t1_t2_t6_t9.py, manifest files/t2_families.json).
-  * Time-R1, VideoChat-R1, TimeLens-8B at alpha 0.5 (node10 transfer run, node10):
+Reads only root/results/camera_ready/t2_families/.
+  * Time-R1, VideoChat-R1, TimeLens-8B at alpha 0.5 (run on node10):
       QVHighlights Delta R@0.5 = paired hit difference adapter minus base on the 1,541 questions of the merged
-      p6n_qvh files, hit = IoU(pred, (gsA, geA)) >= 0.5 (iou_1d of analysis/read_p4nat_v1.py; equals
-      point.delta_marginal of read_p4nat_selective_v1); QVHighlights Gamma = gamma_qvh_* per_op.mask.gamma (first 200);
+      p6n_qvh files, hit = IoU(pred, (gsA, geA)) >= 0.5 (iou_1d of readers/accuracy.py; equals
+      point.delta_marginal of readers/accuracy_selective.py); QVHighlights Gamma = gamma_qvh_* per_op.mask.gamma (first 200);
       unseen edit = gamma_unseen_* per_op.pscram.gamma (patch scrambling, Charades-STA first 200).
   * Lower block (600 further questions, 2 fps, base at R@0.5 0.507): Delta R@0.5 = R@0.5 of the p4nat_cell readout
     of the model minus that of the base (full test split, 3,720 q); Gamma mask and own d_O =
@@ -34,7 +34,7 @@ def tex(v):
     return v.replace("-", "$-$")
 
 
-def iou_1d(a, b):  # analysis/read_p4nat_v1.py
+def iou_1d(a, b):  # as readers/accuracy.py
     if not a or not b or len(a) != 2 or len(b) != 2:
         return 0.0
     s1, e1 = float(a[0]), float(a[1]); s2, e2 = float(b[0]), float(b[1])

@@ -1,7 +1,7 @@
-"""Figure 8 (fig:unseen, paper/sections/app/F.tex; drawn by paper/figures/src/make_fig_app_unseen.py).
+"""Figure 8 (fig:unseen): edit operators never used in training.
 
 build(root) computes every plotted value and every number printed on the figure or in its caption:
-  (a) noise and (b) Gaussian blur at three strengths, Qwen2.5-VL-7B, 600 further test questions (read_14Ln_v1 readouts):
+  (a) noise and (b) Gaussian blur at three strengths, Qwen2.5-VL-7B, 600 further test questions (likelihood-audit readouts):
         strength 1 = A1U_*_vs_base*.json, strengths 2, 3 = A1S_*_L2 / _L3.json;
         ours = alpha=0.5 vs base (tf4.51), SFT vs the same base, ours 4,800 pairs vs the tf5 base (strengths 1 and 3);
         Gamma, interval = per_op.<op>.gamma, gamma_ci95; base psi = per_op.<op>.base_on_cohort.psi of the alpha=0.5 file.
@@ -10,9 +10,8 @@ build(root) computes every plotted value and every number printed on the figure 
   resolution of each edit = the farthest end from zero of the interval of the third-seed-vs-first audit
         (A1U_seedpair_s2_vs_s0.json per_op.<op>.gamma_ci95), 3 decimals; caption "placebo drops within" = the largest
         |per_op.<op>.arm_on_cohort.dO| over the S17 rows, 2 decimals (the node10 rows must stay within it).
-Values are rounded half-up to the printed digits; the figure plots the rounded values, as the original script does.
-usage: python f8_unseen.py [root] [--plot OUTDIR]   (root = folder that contains results/; default ../stage)
-       --plot needs matplotlib (e.g. any Python with requirements-analysis.txt); style from crstyle.py next to this file.
+Values are rounded half-up to the printed digits; the figure plots the rounded values.
+usage: python f8_unseen.py [root]   (root = folder that contains results/; default: the repository root)
 """
 import json
 import os
@@ -43,7 +42,7 @@ TOP_FILES = {  # strength index -> (ours, SFT, ours 4,800 pairs or None)
     1: ("A1S_a05_451_L2.json", "A1S_sft451_L2.json", None),
     2: ("A1S_a05_451_L3.json", "A1S_sft451_L3.json", "A1S_l4800_L3.json")}
 SETTINGS = {"noise": ("noise s.d., 8-bit pixel values", ["40", "80", "120"]),
-            "gblur": ("blur s.d., pixels", ["3", "6", "10"])}   # design parameters (rebuttal/a1/mk_a1s_jobs.py)
+            "gblur": ("blur s.d., pixels", ["3", "6", "10"])}   # design parameters of the edits
 G = "results/judgment_20260921/gamma/"
 LOW_FILES = [  # group, label, readout
     ("Qwen2.5-VL-7B", "\u03b1=0.5", G + "gamma_14Ln7_natbase_a05_g1_s0_tf5_timer1_default_node2__vs__14Ln7_base_timer1_default_node2.json"),
@@ -54,7 +53,7 @@ LOW_FILES = [  # group, label, readout
     ("Time-R1", "\u03b1=0.5", CR + "gamma_unseen_tr1a05_vs_tr1base_tf5_node10.json"),
     ("VideoChat-R1", "\u03b1=0.5", CR + "gamma_unseen_vca05_vs_vcbase_tf451fa2_node10.json"),
     ("TimeLens-8B", "\u03b1=0.5", CR + "gamma_unseen_tl8a05_vs_tl8base_tf5_node10.json")]
-N_S17 = 5   # the first five rows are the repo's S17 (tab:unseen)
+N_S17 = 5   # the first five rows are those of S17 (tab:unseen)
 
 
 def gci(d, op):

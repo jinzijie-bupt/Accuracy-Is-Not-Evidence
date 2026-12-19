@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""canonical_v2.py -- one canonical evaluation environment per model configuration (2026-09-23).
+"""canonical_base.py -- one evaluation environment per model configuration (the tables use canonical.py, which
+subclasses Canon and refines rules R2 and R4).
 
-Rules (approved by the author, enforced here and nowhere else):
+Rules (enforced here and nowhere else):
   R1  every model configuration (family, objective, alpha, beta, seed, trained message order,
       evaluated message order) has exactly ONE canonical environment; every absolute number of that
       configuration in every table (main text and appendix) comes from that environment;
@@ -25,11 +26,11 @@ products that live outside the registry (S11 query-swap qswap3_*, S12 newly-corr
 order runs, S14 Charades-CD runs), each counted once per (kind, dataset).
 
 Usage as a module:
-    from canonical_v2 import Canon, M
-    C = Canon()                          # reads tables/paper_numbers_v2.json
+    from canonical_base import Canon, M
+    C = Canon()                          # reads reproduce/out/paper_numbers.json
     C.ctx("T1", "Qwen / grouped a=0.5")
     acc = C.pick("acc", M(Q7, "grouped", 0.5, 0.1, 0), column="R50")
-Usage as a script:  python canonical_v2.py   -> writes tables/CANONICAL_MANIFEST_v2.json
+Usage as a script:  python canonical_base.py   -> writes reproduce/out/CANONICAL_MANIFEST_BASE.json
 """
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..")).replace("\\", "/")
@@ -39,7 +40,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
 RESULTS = _SUPP + "/results"
 REG_V2 = os.path.join(ROOT, "out", "paper_numbers.json")
-OVERRIDES = os.path.join(ROOT, "tables", "CANONICAL_OVERRIDES_v2.json")   # optional, {"<key>": "A|B|C", ...}
+OVERRIDES = os.path.join(ROOT, "tables", "CANONICAL_OVERRIDES_v2.json")   # optional manual overrides {"<key>": "A|B|C"}; none is shipped
 MANIFEST = os.path.join(ROOT, "out", "CANONICAL_MANIFEST_BASE.json")
 
 Q7, Q3 = "Qwen2.5-VL-7B", "Qwen2.5-VL-3B"
@@ -100,9 +101,9 @@ def rec_name(r):
 
 
 # ---------------------------------------------------------------------------- evaluated message order
-# Order of evidence (, after the S6 finding that four node5 behavioural runs of TimeZero /
-# VideoChat-R1 were evaluated text-first although their names carry no 'textfirst'):
-#   1. the run's prov sidecar (ops/mon/prov/<run>.prov.json) when its text_first_basis is meta/cli;
+# Sources of the evaluated message order, in this order (a run name alone is not enough: four node5 behavioural runs
+# of TimeZero / VideoChat-R1 were evaluated text first although their names carry no 'textfirst'):
+#   1. the run's settings file results/run_order/<run>.prov.json when its text_first_basis is meta or cli;
 #   2. the reader's own text_first field (black / gamma / tneg readers);
 #   3. the run name ('textfirst', trailing '_tf_<machine>').
 # A disagreement between 1 and 2 raises.
@@ -111,7 +112,7 @@ _PROV = None
 
 
 def prov_order(fname):
-    """True/False from the prov sidecar of a run file, or None when absent / basis unknown."""
+    """True/False from the settings file of a run, or None when absent or its basis is unknown."""
     global _PROV
     if _PROV is None:
         _PROV = {}
@@ -205,11 +206,11 @@ PRIMARY_RUN = {
 def external_inventory():
     """[(kind, dataset, key, env, file, extra)] for S11/S12/S13/S14 products."""
     inv = []
-    # S11 query-swap r3 (tag -> key, env by machine suffix)
+    # S11 query-swap readings (tag -> key; environment from the machine suffix)
     QS = {
         "natbase_a025_vs_base_node1": M(Q7, "grouped", 0.25, 0.1, 0),
         "natbase_a05_vs_base_node4": M(Q7, "grouped", 0.5, 0.1, 0),
-        "natbase_a05_tf5_vs_base_node2": M(Q7, "grouped", 0.5, 0.1, 0),   # 2026-09-24: canonical env A adapter (_tf5)
+        "natbase_a05_tf5_vs_base_node2": M(Q7, "grouped", 0.5, 0.1, 0),   # the adapter of environment A (_tf5)
         "natbase_a05_b003_vs_base_node2": M(Q7, "grouped", 0.5, 0.03, 0),
         "natbase_a10_s0_vs_base_node2": M(Q7, "grouped", 1.0, 0.1, 0),
         "natbase_a10_s1_vs_base_node2": M(Q7, "grouped", 1.0, 0.1, 1),
@@ -515,7 +516,7 @@ class Canon:
         return out
 
     def ext_pick(self, kind, k, dataset=None, column=None, **extra):
-        """S11-S14 products: the one in k's canonical env, else None (+pending)."""
+        """S11-S14 products: the one in k's canonical env, else None, and the cell is logged as missing."""
         env = self.env(k)
         hits = [x for x in self.ext if x[0] == kind and x[2] == k and x[3] == env and (dataset is None or x[1] == dataset)
                 and all(x[5].get(kk) == vv for kk, vv in extra.items())]

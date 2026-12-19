@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
-"""A4: per-question agreement between the likelihood reading (14Ln, psi) and generation behaviour (12p5n).
-Model-by-model, same environment, same message order, same adapter (verified from prov + clean-prediction agreement).
+"""A4: per-question agreement between the likelihood audit (14Ln, psi) and the regenerated answers.
+Model by model, same environment, same message order, same adapter (checked from the recorded run settings and from
+the agreement of the clean predictions).
 Cohort: qid 0..199, likelihood hit (scored) AND behaviour clean hit (none_hit==1) AND not degenerate.
 Behavioural contrast per question b_op = {op}_rand_hit - {op}_evid_hit  (= evidence-failure - placebo-failure).
 Reported per op: Spearman(psi_op, b_op) and Pearson (point-biserial generalisation, b is ternary),

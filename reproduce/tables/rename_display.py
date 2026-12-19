@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""rename_display_v3.py -- method-name pass over the generated tables (2026-09-24).
+"""rename_display.py -- printed names and number signs in the generated tables (reproduce/out/*.tex).
 
-The generators and the registry keep their internal objective keys ("grouped", "grouped-nohinge", ...). Only the
+The builders and the registry keep their internal objective keys ("grouped", "grouped-nohinge", ...). Only the
 printed labels change: the objective is called the placebo-controlled objective everywhere in the paper, and its
-ablations are named by what they remove. Runs after the generators and after diff_tables_v3.py (which compares
-against the original copy), replaces a fixed list of display strings, and fails if any printed "grouped" remains.
+ablations are named by what they remove. Runs after the builders, replaces a fixed list of display strings, and fails
+if any printed "grouped" remains. In data rows it also prints a value that rounds to zero without a sign, an interval
+" [lo, hi]" as \\ci{lo}{hi} and a hyphen before a number as a minus sign; appendix tables get the placement [!htbp].
 Comment lines (sources, hashes) are left untouched.
 """
 import glob, os, re
@@ -13,7 +14,7 @@ import glob, os, re
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 # longest patterns first
 REPL = [
-    ("grouped, no hinge, no group wts", "no bound, uniform"),     # the name Table 2 and Figure 3 use (round 2)
+    ("grouped, no hinge, no group wts", "no bound, uniform"),     # the name Table 2 and Figure 3 use
     ("grouped, no group wts", "uniform weights"),
     ("grouped, no hinge", "no placebo bound"),
     ("two-stage (SFT then grouped)", "two-stage (SFT, then placebo-controlled)"),
@@ -24,7 +25,7 @@ REPL = [
 ]
 KEEP = re.compile(r"Rows are grouped by")
 NEGZERO = re.compile(r"(?<![\d.])-(0\.0+)(?!\d)")   # a value that rounds to zero prints without a sign
-# a " [lo, hi]" interval after an estimate prints lighter (\ci, main.tex); a text-mode hyphen before a number prints
+# a " [lo, hi]" interval after an estimate prints lighter (\ci, defined in the paper); a text-mode hyphen before a number prints
 # as a minus sign (never before a length such as -2pt)
 CIV = re.compile(r"\s\[\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)\s*\]")
 MINUS = re.compile(r"(?<=[\s&{\[(])-(?=\d+(?:\.\d+)?(?![\d.]*(?:pt|em|ex|cm|mm)))")
@@ -33,7 +34,7 @@ MINUS = re.compile(r"(?<=[\s&{\[(])-(?=\d+(?:\.\d+)?(?![\d.]*(?:pt|em|ex|cm|mm))
 def main():
     left = []
     for f in sorted(glob.glob(os.path.join(ROOT, "out", "*.tex"))):
-        if "T3_survival" in f:      # legacy table of the original copy, not \input anywhere (same exclusion as check_tex)
+        if "T3_survival" in f:      # an older table the paper does not include
             continue
         src = open(f, encoding="utf-8").read()
         out = []

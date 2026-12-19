@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """A1: public RL checkpoints (TimeZero, Time-R1) vs their common base Qwen2.5-VL-7B-Instruct.
-(i)  paired Gamma on the 200-question likelihood audit, same environment, same protocol (timer1_default, video-first)
-(ii) paired Delta R@0.5 on the full Charades-STA test set (3720), same environment/protocol, via the registered
-     reader read_p4nat_selective_v1.read_pair (video-cluster bootstrap B=4000 seed 0)."""
+(i)  paired Gamma on the 200-question likelihood audit, same environment and template (timer1_default, video first);
+(ii) paired Delta R@0.5 on the full Charades-STA test set (3,720 questions), same environment and template, from
+     accuracy_selective.read_pair (video-cluster bootstrap, B=4000, seed 0)."""
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..", "..")).replace("\\", "/")
 import os, sys, importlib.util
@@ -14,7 +14,7 @@ spec = importlib.util.spec_from_file_location("sel", SEL); sel = importlib.util.
 
 inputs = [SEL, _SUPP + "/reproduce/readers/accuracy.py"]
 
-# ---------------- sanity: registry value grouped a05 vs Qwen base, env A
+# ---------------- check: the registry value of the placebo-controlled alpha=0.5 model against the Qwen base, environment A
 sb, sa = audit_path("14Ln_base_timer1_default_node2"), audit_path("14Ln_natbase_a05_g1_s0_tf5_timer1_default_node2")
 s = gamma_pair(sb, sa, extra=False)
 REG = RES + "/judgment_20260921/gamma/gamma_14Ln_natbase_a05_g1_s0_tf5_timer1_default_node2__vs__14Ln_base_timer1_default_node2.json"
@@ -48,7 +48,7 @@ for lab, env, bs, as_ in PAIRS:
     r.update({"label": lab, "env": env, "base": bp, "arm": ap})
     gam.append(r); inputs += [bp, ap]
 
-# ---------------- full test set, same env & protocol
+# ---------------- full test set, same environment and template
 FULL = [
     ("TimeZero vs Qwen", "A", "video-first", RES + "/native_full_20260918/p4nat_qwenbase_timer1_default_tf5meta_node2_full.json",
      RES + "/native_full_20260918/p4nat_tzbase_timer1_default_tf5meta_node2_full.json"),

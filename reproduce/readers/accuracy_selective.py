@@ -1,21 +1,21 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""accuracy_selective.py -- reader: selective prediction on native-protocol
-grounding products (12p4n Charades-STA n=3720 / 12p6n QVH n=1541 / 12p6n chtl n=3363).
+"""accuracy_selective.py -- selective-prediction reading of a temporal-grounding run
+(Charades-STA n=3720, QVHighlights n=1541, Charades-STA with TimeLens labels n=3363).
 
-Why: the frozen reader accuracy.py scores unparsed rows as IoU=0, so "abstained" and "answered
-wrong" collapse into one column (verdicts C6/C1).  This reader keeps that marginal number untouched (it IMPORTS
-iou_1d / metrics / load_rows from the frozen file and records its sha16; it never edits it) and adds the
-selective-prediction axis: coverage, conditional accuracy on the answered subset, the abstention-string
-taxonomy, predicted-span median, GT-length-tertile strata, and (in --pair mode) the paired reference contrasts.
+accuracy.py scores an unparsed row as IoU 0, so an abstention and a wrong answer fall into the same number. This
+reader keeps that marginal number unchanged (it imports iou_1d / metrics / load_rows from accuracy.py and records the
+file's hash) and adds coverage, accuracy on the answered questions, a classification of the abstention strings, the
+median predicted span, strata by tertile of the annotated length and, in --pair mode, paired contrasts against a
+reference run.
 
 usage:
   single  : accuracy_selective.py --label L --files f1.json [f2 ...] [--expect-n N] --out out.json
   paired  : accuracy_selective.py --label L --pair REF.json ARM.json [--B 4000] [--seed 0] --out out.json
   selftest: accuracy_selective.py --selftest
 
-Conventions kept identical to read_p4nat_v1: unparsed row -> IoU 0 for the *marginal* numbers; video-cluster
-bootstrap; percentile CIs.  Conditional numbers are computed on the answered subset only (pred non-empty).
+Conventions as in accuracy.py: an unparsed row counts as IoU 0 for the marginal numbers; video-cluster bootstrap;
+percentile intervals. Conditional numbers use the answered questions only (pred non-empty).
 """
 import argparse, json, hashlib, os, sys, re, random, importlib.util
 import numpy as np
@@ -43,7 +43,7 @@ metrics = V1.metrics
 # ---------------------------------------------------------------- abstention string taxonomy
 # Two word lists are reported side by side (wide / strict).  STRICT demands an explicit inability
 # statement bound to a grounding verb (or one of three verbatim refusal forms); WIDE adds the softer
-# hedges that also appear in these products.  Both are applied to the whole raw string, case-insensitive.
+# hedges that also appear in these outputs.  Both are applied to the whole raw string, case-insensitive.
 REFUSE_STRICT = re.compile(
     r"(?:\b(?:cannot|can\s?not|can't|unable|not\s+possible|impossible|no\s+way)\b[^.]{0,70}?"
     r"\b(?:determin|identif|pinpoint|provid|answer|tell|analyz|extract|locat|specif|find|detect|ground)\w*)"
@@ -70,7 +70,7 @@ def _inner(raw):
 
 
 def is_gibberish(raw):
-    """degenerate/junk generation.  Three disjunctive signals, all seen in these products:
+    """degenerate generation.  Any one of three signals, all seen in these outputs:
        (a) a whitespace token repeated >=4x and making up >=25% of the tokens;
        (b) a long run of blank lines with almost no distinct tokens (the 'addCriterion\\n ...' collapse);
        (c) a long string whose token diversity is below 0.30."""
@@ -89,7 +89,7 @@ def is_gibberish(raw):
 
 
 def is_truncated(raw):
-    """C4's heuristic: no closing </answer> anywhere AND the last non-space char is not terminal punctuation"""
+    """truncated output: no closing </answer> anywhere and the last non-space character is not terminal punctuation"""
     s = (raw or "").rstrip()
     if not s:
         return False
@@ -162,7 +162,7 @@ def two_sided_p(draws, null=0.0):
 
 
 def tertile_table(iou, gl, ans, cuts):
-    """R@0.5 by GT-length tertile (fixed cut points, default 8 s / 25 s; C1 uses the same on QVH)"""
+    """R@0.5 by GT-length tertile (fixed cut points, default 8 s / 25 s, the same on QVHighlights)"""
     lab = ["short(<=%g)" % cuts[0], "mid(%g-%g]" % (cuts[0], cuts[1]), "long(>%g)" % cuts[1]]
     b = np.digitize(gl, cuts, right=True)
     out = {}
@@ -184,7 +184,7 @@ def read_one(rows, B=4000, seed=0, cuts=(8.0, 25.0)):
     v = vecs(rows)
     n, iou, ans = v["n"], v["iou"], v["ans"]
     na = int(ans.sum())
-    m = metrics(rows, B=min(B, 2000), seed=seed)          # frozen marginal numbers (unparsed = IoU 0)
+    m = metrics(rows, B=min(B, 2000), seed=seed)          # marginal numbers of accuracy.py (unparsed = IoU 0)
     out = {"n": n, "coverage": float(ans.mean()), "n_answered": na,
            "marginal": {"R@0.3": m["R@0.3"], "R@0.5": m["R@0.5"], "R@0.7": m["R@0.7"], "mIoU": m["mIoU"],
                         "R@0.5_ci95": m["R@0.5_ci95"], "parse_rate": m["parse_rate"]},

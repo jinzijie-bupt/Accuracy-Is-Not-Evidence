@@ -1,9 +1,9 @@
 # -*- coding: utf-8 -*-
-"""A5: selectivity to mismatched (foreign) queries.  Source list = the ten S4 (tneg) products in
+"""A5: selectivity to mismatched (foreign) queries.  Source list = the S4 (tneg) reader outputs in
 results/judgment_20260921/tneg; their clean/foreign raw files are re-read here.  Per model, on the paired
 qids 0..999: clean abstention rate, foreign abstention rate, J = P(abstain|foreign) - P(abstain|clean)
 (for a binary abstain/answer score, AUROC = (1+J)/2), and the same with the strict refusal taxonomy
-(literal 'There are none.' + explicit inability statements, from read_p4nat_selective_v1).
+(the literal 'There are none.' and explicit inability statements, from accuracy_selective.py).
 CIs: video-cluster bootstrap over the 1000 paired qids, B=2000, seed 4."""
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..", "..")).replace("\\", "/")

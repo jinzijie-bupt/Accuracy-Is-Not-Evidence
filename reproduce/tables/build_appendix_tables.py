@@ -1,22 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""build_appendix_tables_v3.py -- appendix S1-S9 under canonical_v3 (2026-09-23; copy of the v2 builder).
-v3: environments per (configuration, kind, dataset) from canonical_v3.env_for; stack by pairing completeness;
-S1/S8 captions get the same-environment Delta sentence when a displayed base value and a paired Delta come
-from different environments; S9 base "as pred." R@0.5 is the registered selective reading.
+"""build_appendix_tables.py -- appendix tables S1-S9 and S17.
 
-v2 docstring:
-
-Differences from build_appendix_tables_v1.py:
-  * no environment appears in any selector; every configuration is read in its canonical environment
-    (canonical_v2), one row per configuration;
-  * v1's cross-run merging is gone: S1 no longer fills a row's empty cells from a replicate run in
-    another environment, and S3/S6 no longer keep "the most complete / larger reading" replicate
-    (dedup_best); a configuration whose canonical stack lacks the product prints \\pending;
-  * S5: the TL-label full-split column and the reproducibility column (ident.) are printed only when the
-    TL run sits in the configuration's canonical stack (v1 compared an node2/node4 STA run with a node5 TL run);
-  * trained message order and evaluated message order are separate parts of the configuration key.
-Outputs tables/S1..S9 (.tex), tables/APPENDIX_SOURCES_v2.json, tables/_v2_logs/build_appendix_tables_v2.json.
+No environment appears in any selector: every configuration is read in its canonical environment (canonical.env_for,
+per configuration, kind and dataset), one row per configuration. A row never fills its empty cells from a replicate
+run in another environment, and a configuration whose canonical stack lacks the output prints \\pending. Trained and
+evaluated message order are separate parts of the configuration key. The base "as pred." R@0.5 of S9 is the selective
+reading of that run, the value S1 prints.
+Outputs out/S1..S9 and S17 (.tex), out/APPENDIX_SOURCES.json and out/logs/build_appendix_tables.json.
 """
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..")).replace("\\", "/")
@@ -36,7 +27,7 @@ def delta_cell(C, k, ds="charades-sta"):
 
 
 def dans_cell(C, k, ds="charades-sta"):
-    """round 4: trained rows of S1's ans. column give the paired change in R@0.5 on the questions the trained model
+    """trained rows of S1's ans. column give the paired change in R@0.5 on the questions the trained model
     answers (the pair record C.delta3 uses: delta_conditional_paired); without a pair record, the difference of the two
     runs' R@0.5 on answered questions inside the arm's environment, marked with a dagger (as delta3's else branch)."""
     env = C.env_for(k, "pair_acc", ds)
@@ -84,7 +75,7 @@ FAM = {Q7: "Qwen2.5-VL-7B", Q3: "Qwen2.5-VL-3B", TZ: "TimeZero", TR: "Time-R1", 
 FAM_ORDER = list(FAM)
 OBJ = {
     "base": "base",
-    "sft": "SFT",                     # round 2 (2026-09-24): one printed name per model across all tables
+    "sft": "SFT",                     # one printed name per model across all tables
     "iou-grpo": "IoU-GRPO",
     "mdpo": "mDPO-style",
     "grouped-nodro": "grouped, no group wts",
@@ -105,7 +96,7 @@ def obj_label(k):
         if b is not None and abs(b - 0.1) > 1e-9:
             s_ += ", $\\beta{=}%g$" % b
         return s_
-    if o == "two-stage":     # two Qwen two-stage adapters exist (alpha 0.5 / beta 0.03); v1 S7 showed one of them only
+    if o == "two-stage":     # two Qwen two-stage adapters exist (alpha 0.5 / beta 0.03)
         s_ = OBJ[o]
         if a is not None:
             s_ += ", $\\alpha{=}%g$" % a
@@ -174,8 +165,8 @@ TZ_TF_node3 = _SUPP + "/results/native_eval_20260918_node3/p4nat_tzbase_timer1_d
 
 
 def tz_textfirst_base_acc(C):
-    """TimeZero base, text-first: the run Table S13 pairs against the video-first run (C7, round 2).  S1 prints the
-    registered selective reading of that same run, so the two tables show one value."""
+    """TimeZero base, text-first: the run Table S13 pairs against the video-first run.  S1 prints the
+    selective reading of that same run, so the two tables show one value."""
     lab = os.path.basename(TZ_TF_node3)[:-5]
     out = os.path.join(SEL_DIR, f"read_selective_{lab}.json")
     if not os.path.exists(out):
@@ -192,7 +183,7 @@ def tz_textfirst_base_acc(C):
 
 
 def build_S1(C, out):
-    """round 2 (2026-09-24): base rows give R@0.5, trained rows only its paired change (their base run can differ from
+    """base rows give R@0.5, trained rows only its paired change (their base run can differ from
     the base row's run, so an absolute R@0.5 next to it would not subtract to the change); parse is dropped when it
     equals coverage on every row."""
     global TRK
@@ -326,7 +317,7 @@ def build_S3(C, out):
            "charades-timelens": ("C-TL", "Charades, TimeLens re-annotation")}
     seen = None
     for k, ds, r, envs in exhaustive(C, "black", "S3", dsorder=list(DS3)):
-        if r is None:   # author ruling: a configuration with no black run in its canonical environment is not listed
+        if r is None:   # a configuration with no black run in its canonical environment is not listed
             C.pending[:] = [p for p in C.pending if not (p["table"] == "S3" and p["key"] == key_str(k) and p["dataset"] == ds)]
             continue
         if ds != seen:
@@ -421,7 +412,7 @@ def build_S5(C, out):
             by.setdefault(r["_key"], []).append(r)
     for k in sorted(by, key=lambda k: sort_key(k)):
         env = C.env_for(k, "labelswap", "charades-sta")
-        # 09-25: the Qwen2.5-VL-7B trained rows are read on their training machine (C); the base row
+        # the Qwen2.5-VL-7B trained rows are read on their training machine (C); the base row
         # of this block must come from the same machine so the three rows compare like with like
         if k[0] == Q7 and k[1] == "base" and any(r["_env"] == "C" for r in by[k]):
             env = "C"
@@ -439,7 +430,7 @@ def build_S5(C, out):
             continue
         C.note(s, "labelswap 870 columns", "canonical")
         m = s.get("matrix_870") or {}
-        # 09-25: the TimeLens-8B row is the public checkpoint; its own base Qwen3-VL-8B is printed just above it
+        # the TimeLens-8B row is the public checkpoint; its own base Qwen3-VL-8B is printed just above it
         lab = "TimeLens-8B (public checkpoint)" if (k[0] == TL and k[1] == "base") else row_label(k)
         if k[0] == TL and k[1] == "base":
             L.append(_q3vl_labelswap_row())
@@ -452,7 +443,7 @@ def build_S5(C, out):
         C.ctx("S5", "gamma / " + row_label(k) + f" / env {C.env(k)}")
         if r is not None:
             C.note(r, "gamma (TL labels)", "canonical")
-        # 09-25: the one gamma record keyed (TimeLens-8B, base) is TimeLens-8B itself against its base Qwen3-VL-8B
+        # the one gamma record keyed (TimeLens-8B, base) is TimeLens-8B itself against its base Qwen3-VL-8B
         lab = "TimeLens-8B against Qwen3-VL-8B" if (k[0] == TL and k[1] == "base") else row_label(k)
         L.append(" & ".join([lab, fg(gv(r, "gamma_mask"), gv(r, "gamma_mask_ci")),
                              fg(gv(r, "gamma_swap"), gv(r, "gamma_swap_ci")),
@@ -474,7 +465,7 @@ def _cond(d, op):
 
 
 # moved-event readings of the three placebo-controlled models of Table 4's lower block other than Qwen (whose value is in
-# Table 1): (family, objective, alpha, trained order, evaluated order) -> read_r3 product.  The rows are the ones
+# Table 1): (family, objective, alpha, trained order, evaluated order) -> moved-event reading.  The rows are the ones
 # whose behavioural pair Table 4 uses (behav_split.json: the node5 p5n6 runs).
 R3_DIR = _SUPP + "/results/judgment_20260924_r3"
 S6_FOLLOW = {(TZ, "grouped", 0.5, "v", "t"): "read_r3_node3_pc_tz_a05.json",
@@ -510,7 +501,7 @@ def build_S6(C, out):
          "the Qwen2.5-VL-7B models. Table~\\ref{tab:s3} gives answering and refusal on black videos over the full test split. "
          "Brackets give 95\\% intervals.}",
          "\\label{tab:s6}",
-         "\\begin{tabular}{@{}l" + "c" * 6 + "ccc@{}}",   # round 2: each block's name is a heading row, no role column
+         "\\begin{tabular}{@{}l" + "c" * 6 + "ccc@{}}",   # each block's name is a heading row, no role column
          "\\toprule",
          " & " + " & ".join(OPS6_H) + " & $\\Delta$share swap & $\\Delta$share mask & $\\Delta$follows \\\\",
          "\\midrule"]
@@ -583,7 +574,7 @@ def build_S7(C, out):
             if r is not None and None not in c and gv(r, f"gamma_{op}") is not None:
                 if abs((c[0] - c[1]) - (c[2] - c[3]) - gv(r, f"gamma_{op}")) > 1e-6:
                     raise SystemExit(f"S7: {key_str(k)} {op} components do not reproduce Gamma")
-        # 09-25: the one gamma record keyed (TimeLens-8B, base) is TimeLens-8B itself against its base Qwen3-VL-8B
+        # the one gamma record keyed (TimeLens-8B, base) is TimeLens-8B itself against its base Qwen3-VL-8B
         lab = "public checkpoint against Qwen3-VL-8B" if (k[0] == TL and k[1] == "base") else row_label(k, with_family=False)
         L.append(" & ".join([lab, f2(gv(r, "dE_mask_arm")), f2(gv(r, "dO_mask_arm")),
                              f2(gv(r, "dE_mask_base")), f2(gv(r, "dO_mask_base")),
@@ -627,7 +618,7 @@ def build_S8(C, out):
         C.ctx("S8", f"{FAM[k[0]]} / {lab} / env {C.env(k)}")
         acc = C.pick("acc", k, QV, column="acc")
         if k[1] == "base":
-            # a base has no paired Gamma against itself: \NA (v1 printed \pending here)
+            # a base has no paired Gamma against itself: \NA
             if acc is not None:
                 TRK.base_shown(k[0], QV, acc["_env"])
             delta, gcells = "\\NA", ["\\NA", "\\NA", "\\NA"]
@@ -679,7 +670,7 @@ def build_S9(C, out):
         acc = C.pick("acc", r["_key"], "charades-sta", column="as pred. R@0.5 (registered selective reading)") if r.get("_key") else None
         if acc is not None and abs(acc["R50"] - orig) > 1e-12:
             S9_DIFF.append((r["label"], r["mode"], orig, acc["R50"]))
-            orig = acc["R50"]      # one value per (configuration, acc): the registered reader's
+            orig = acc["R50"]      # one value per (configuration, acc), from the registry
         L.append(" & ".join([ORACLE_LAB.get(r["label"], r["label"]), ORACLE_MODE[r["mode"]],
                              fr(v(orig)), fr(v(r["oracle_R50"])),
                              fr(v(r["original_mIoU"])), fr(v(r["oracle_mIoU"]))]) + " \\\\")
@@ -687,7 +678,7 @@ def build_S9(C, out):
     write(L, out)
 
 
-# ---------------------------------------------------------------- S17 (round 4): edit operators never used in training
+# ---------------------------------------------------------------- S17: edit operators never used in training
 UNSEEN_DIR = _SUPP + "/results/judgment_20260921/gamma"
 UNSEEN = [(g(Q7, 0.5), "gamma_14Ln7_natbase_a05_g1_s0_tf5_timer1_default_node2__vs__14Ln7_base_timer1_default_node2.json"),
           (g(Q7, 0.5, 0.03), "gamma_14Ln7_natbase_a05_b003_g1_s0_timer1_default_node2__vs__14Ln7_base_timer1_default_node2.json"),

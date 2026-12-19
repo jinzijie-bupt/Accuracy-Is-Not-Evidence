@@ -1,32 +1,17 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""build_numbers_v2.py -- paper number registry v2 (2026-09-23; copy of build_numbers_v1.py).
+"""build_numbers.py -- the registry of the numbers the tables use.
 
-v2 changes against v1 (minimal, additive):
-  * mDPO-style corrupted-video preference baseline (natmdpo_*) is parsed: family Qwen2.5-VL-7B,
-    objective "mdpo" (v1: family/objective None, and its gamma file postdates the v1 run);
-  * new collector collect_scale: results/judgment_20260921/scale/p4nat_natmdpo_*_clean_*.json
-    (reader read_p4nat_v1, full-split clean accuracy; v1 never globbed scale/);
-  * two-stage adapters trained on TimeZero / VideoChat-R1 (natsft2g_tz_*, natsft2g_vc_*) were
-    parsed as Qwen2.5-VL-7B in v1 (token "natsft" matched first); now TimeZero-7B / VideoChat-R1-7B;
-  * additive field text_first_eval = the message order the reader recorded for the run
-    (black: text_first list, gamma: text_first, tneg: foreign_prov.text_first), None if absent.
-    v1 field text_first is kept unchanged (it conflates trained-order and evaluated-order);
-  * default --out is the rebuild copy, never the original paper directory.
+Reads the reader outputs under results/judgment_20260921/ (gamma, selective, black, tneg, labelswap, oracle, p5n_v2,
+scale) and turns every run into one record with (family, objective, alpha, beta, environment, template, dataset) plus
+its numbers. Family, objective, alpha, beta, seed and message order are parsed from the run name (parse_arm). The
+field text_first is parsed from the name and mixes the trained and the evaluated message order; text_first_eval is
+the evaluated order the reader recorded for the run (black: text_first list, gamma: text_first, tneg:
+foreign_prov.text_first), None if absent. Each record keeps the name and a hash of its source file.
 
-v1 docstring follows.
+Usage:  python build_numbers.py [--root <repository root>] [--out <file>]   (default: reproduce/out/paper_numbers.json)
 
-build_numbers_v1.py -- paper number registry.
-
-Reads ONLY registered reader outputs under results/judgment_20260921/ and
-normalises every arm into one record with (family, objective, alpha, beta,
-env, protocol, dataset) plus the numbers the paper uses.  Each number keeps
-its source file + sha16 so tables/figures can print provenance footnotes.
-
-Usage:  python build_numbers_v1.py [--root <project_root>] [--out paper_numbers_v1.json]
-
-No numbers are typed here.  If a field is absent the record carries None
-(absent, not zero).  Files with status != OK are skipped and listed.
+No number is typed here. An absent field is None (absent, not zero). Files whose status is not OK are skipped and listed.
 """
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..")).replace("\\", "/")
@@ -36,7 +21,7 @@ import argparse, glob, hashlib, json, os, re, sys
 # arm-name parsing
 # ----------------------------------------------------------------------------
 FAMILY_BY_TOKEN = [
-    ("natsft2g_tz", "TimeZero-7B"), ("natsft2g_vc", "VideoChat-R1-7B"), ("natmdpo", "Qwen2.5-VL-7B"),  # v2
+    ("natsft2g_tz", "TimeZero-7B"), ("natsft2g_vc", "VideoChat-R1-7B"), ("natmdpo", "Qwen2.5-VL-7B"),
     ("nattimelens8b", "TimeLens-8B"), ("timelens8b", "TimeLens-8B"),
     ("nattr1", "Time-R1-7B"), ("tr1base", "Time-R1-7B"), ("Time-R1", "Time-R1-7B"),
     ("nattz", "TimeZero-7B"), ("tzbase", "TimeZero-7B"), ("TimeZero", "TimeZero-7B"),
@@ -75,7 +60,7 @@ def parse_arm(name):
     obj = None
     if is_base:
         obj = "base"
-    elif "natmdpo" in n:          # v2
+    elif "natmdpo" in n:          # mDPO-style baseline
         obj = "mdpo"
     elif "sft2g" in n:
         obj = "two-stage"
@@ -93,7 +78,7 @@ def parse_arm(name):
         obj = "grouped-nodro"
     elif "e1full" in n:
         obj = "grouped-full-budget"
-    elif "l4800" in n:            # 2026-09-24: native-protocol run on 4,800 pairs (same trainer/settings, --limit 4800)
+    elif "l4800" in n:            # the same training on 4,800 pairs (--limit 4800)
         obj = "grouped-4800"
     elif "k16sel" in n:
         obj = "grouped-k16"
@@ -183,7 +168,7 @@ LABEL_OVERRIDE = {  # gamma files whose inputs lack an arm role: label -> (famil
     "qvh_a10_node2": ("Qwen2.5-VL-7B", "grouped", 1.0, 0.1, False),
     "qvh_sfttf5_node2": ("Qwen2.5-VL-7B", "sft", None, 0.0, False),
     "qvh_tz_a05tf_textfirst_node2": ("TimeZero-7B", "grouped", 0.5, 0.1, True),
-    "qvh_a05_b003_node2": ("Qwen2.5-VL-7B", "grouped", 0.5, 0.03, False),   # 2026-09-24
+    "qvh_a05_b003_node2": ("Qwen2.5-VL-7B", "grouped", 0.5, 0.03, False),
     "qvh_tz_a025_node2": ("TimeZero-7B", "grouped", 0.25, 0.1, False),
     "qvh_tz_a05_node2": ("TimeZero-7B", "grouped", 0.5, 0.1, False),
 }
@@ -242,7 +227,7 @@ def collect_gamma(root, out, skipped):
             "dO_swap_base": (po.get("swap", {}).get("base_on_cohort") or {}).get("dO"),
             "reader": d.get("reader"), "reader_sha16": d.get("reader_sha16"),
             "src": rec_src(p), "inputs": d.get("inputs"),
-            "text_first_eval": norm_bool(d.get("text_first"), default=None),   # v2
+            "text_first_eval": norm_bool(d.get("text_first"), default=None),   # evaluated message order
         })
         rec["env"] = ENV_BY_MACHINE.get(rec["machine"]) if rec["machine"] else None
         rec["transformers"] = d.get("transformers_version") or rec["transformers"]
@@ -323,7 +308,7 @@ def collect_black(root, out, skipped):
         tfv = d.get("text_first")
         if isinstance(tfv, list) and tfv and tfv[0] in ("1", 1, True):
             rec["text_first"] = True
-        rec["text_first_eval"] = norm_bool(tfv, default=None)   # v2 ('None' -> None)
+        rec["text_first_eval"] = norm_bool(tfv, default=None)   # evaluated message order ('None' -> None)
         out.append(rec)
 
 
@@ -352,7 +337,7 @@ def collect_tneg(root, out, skipped):
             "delta_abstain_wide_ci": (de.get("abstain_wide") or {}).get("ci95"),
             "delta_R50": (de.get("R@0.5") or {}).get("point"), "delta_R50_ci": (de.get("R@0.5") or {}).get("ci95"),
             "text_first": bool((d.get("foreign_prov") or {}).get("text_first")) if (d.get("foreign_prov") or {}).get("text_first") is not None else rec["text_first"],
-            "text_first_eval": norm_bool((d.get("foreign_prov") or {}).get("text_first"), default=None),   # v2
+            "text_first_eval": norm_bool((d.get("foreign_prov") or {}).get("text_first"), default=None),   # evaluated message order
             "reader": d.get("reader"), "reader_sha16": d.get("reader_sha16"), "src": rec_src(p), "inputs": d.get("inputs"),
         })
         out.append(rec)
@@ -432,7 +417,7 @@ def collect_p5n(root, out, skipped):
 
 
 def collect_scale(root, out, skipped):
-    """v2: full-split clean accuracy of the mDPO-style baseline (reader read_p4nat_v1; no abstention fields)."""
+    """full-split clean accuracy of the mDPO-style baseline (output of accuracy.py; no abstention fields)."""
     for p in sorted(glob.glob(os.path.join(root, "scale", "p4nat_natmdpo_*_clean_*.json"))):
         d = load(p)
         ins = d.get("inputs") or []

@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""canonical_v3.py -- canonical environments, revision 3 (author ruling 2026-09-23).
+"""canonical.py -- the evaluation environment of every number in the tables (refines canonical_base.py).
 
-Differences from canonical_v2 (which is kept unchanged):
+Rules that differ from canonical_base.py:
   R2' stack choice by pairing completeness: for every configuration count, in the tf5 stack (A u B) and in the
       tf4.51 stack (C), the table cells that close against the configuration's own base INSIDE ONE specific
-      environment (the v2 'base pairing' count; union over A and B for tf5).  More wins; a tie goes to tf5.
-      A configuration with products only in one stack takes that stack.
+      environment (the 'base pairing' count of canonical_base; union over A and B for tf5).  More wins; a tie goes
+      to tf5.  A configuration with outputs in only one stack takes that stack.
   R2'' inside tf5, the environment is chosen per (configuration, kind, dataset): the one of A / B that holds the
       product; if both hold it, the environment of the configuration's 14Ln gamma (Charades-STA); without a gamma
       in exactly one of A/B, the environment with more table cells; then A.
@@ -15,7 +15,7 @@ Differences from canonical_v2 (which is kept unchanged):
   pick goes through env_for(); paired quantities close inside one specific environment (A-A, B-B, C-C).
   Base rows: every (base, kind, dataset) likewise has one global value.  A table that prints a base value from
   one environment next to a Delta paired in another gets the caption sentence CAPTION_NOTE.
-Rulings kept from v2: message order is part of the key; PRIMARY_RUN; TimeZero a=0.5 train=v eval=t stays in A
+Kept from canonical_base.py: message order is part of the key; PRIMARY_RUN; TimeZero a=0.5 train=v eval=t stays in A
 (it is a tf5 configuration; its kinds are resolved by R2'').
 """
 import json, os, sys
@@ -27,12 +27,12 @@ from canonical_base import M, key_str, base_of, rec_name, Q7, Q3, TZ, TR, VC, TL
 
 ROOT = v2.ROOT
 MANIFEST3 = os.path.join(ROOT, "out", "CANONICAL_MANIFEST.json")
-OVERRIDES3 = os.path.join(ROOT, "tables", "CANONICAL_OVERRIDES_v3.json")   # optional {"<key>": "tf5"|"C"}
+OVERRIDES3 = os.path.join(ROOT, "tables", "CANONICAL_OVERRIDES_v3.json")   # optional manual overrides {"<key>": "tf5"|"C"}; none is shipped
 CAPTION_NOTE = "$\\Delta$ is paired against the base run on the same software environment."
 # trained on node4 (tf4.51, env C) and otherwise read through a key-converted adapter under tf5; for them every
 # (kind, dataset) that C holds is taken from C, and only the kinds C lacks stay in tf5.  The converted adapter lost
-# about 3 points of accuracy against its own base (abstentions 160 -> 317) while Gamma moved by 0.1 (review
-# round 3, results/judgment_20260925_native/).
+# about 3 points of accuracy against its own base (abstentions 160 -> 317) while Gamma moved by 0.1
+# (results/judgment_20260925_native/).
 TRAIN_STACK_C = {"Qwen2.5-VL-7B|grouped|a=0.5|b=0.1|s=0|train=v|eval=v", "Qwen2.5-VL-7B|sft|b=0|s=0|train=v|eval=v"}
 
 
@@ -127,7 +127,7 @@ class Canon(v2.Canon):
             return None
         return d["kind_env"].get(f"{kind}@{dataset}") or self.default_env(k)
 
-    # ------------------------------------------------------------------ selection (v2 semantics, per-kind env)
+    # ------------------------------------------------------------------ selection (as in canonical_base, environment per kind)
     def pick(self, kind, k, dataset="charades-sta", column=None, env=None, pending=True, **extra):
         rule = "canonical" if env is None else "paired-stack"
         env = env or self.env_for(k, kind, dataset)

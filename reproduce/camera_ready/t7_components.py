@@ -6,7 +6,7 @@ and the margins on the timestamps alone (app:add-tsonly). Qwen2.5-VL-7B at alpha
   Delta R@0.5, unpaired (dagger)   R@0.5 of the variant minus R@0.5 of the base, both p4nat cells on the full test split (3,720)
   Gamma on timestamp tokens        NA_B3_tsonly_a05_s0_tokc_first200.json, subset "ts" (first 200 test questions)
 
-Panel (a) is the repo's S7_operator_components.tex (drops, Gamma) and S1_audit_matrix.tex (Delta R@0.5, base levels)
+Panel (a) is S7_operator_components.tex (drops, Gamma) and S1_audit_matrix.tex (Delta R@0.5, base levels)
 and is not rebuilt here. Values are read from full-precision JSON fields and rounded half-up to the printed digits.
 """
 import json

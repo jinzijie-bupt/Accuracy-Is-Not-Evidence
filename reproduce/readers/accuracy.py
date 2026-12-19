@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""accuracy.py — reader for native-protocol grounding products
-(12p4n_native_acc_eval_tf5meta.py / _tf451.py rows: qid, video, pred=[s,e]|None, gsA, geA, dur, style, fps).
+"""accuracy.py -- accuracy of a temporal-grounding run.
+
+Input rows, one per question: qid, video, pred=[s, e] or None, gsA, geA, dur, style, fps.
 usage: accuracy.py --label <name> --files f1.json [f2.json ...] [--expect-n 3720] [--B 2000] [--seed 0] --out out.json
-Shards are concatenated by qid (duplicate qid -> hard error; coverage must be contiguous from min qid).
-Metrics: parse_rate, R@0.3/0.5/0.7, mIoU (unparsed rows count as IoU 0, as in the checkpoint papers);
-video-cluster bootstrap percentile CIs (B draws, seed) for R@0.5 and mIoU. Writes metrics + input sha16s.
---selftest runs the negative-control bench and exits 0 on all-pass.
+Shards are concatenated by qid; a duplicate qid is an error and the qids must run without gaps from the smallest one.
+Metrics: parse_rate, R@0.3/0.5/0.7 and mIoU, where an unparsed row counts as IoU 0 (as in the checkpoints' papers),
+with video-cluster bootstrap percentile intervals (B draws, given seed) for R@0.5 and mIoU. The output also records a
+hash of every input file. --selftest runs a set of negative controls and exits 0 when all pass.
 """
 import argparse, json, hashlib, os, sys, random
 import numpy as np

@@ -1,21 +1,18 @@
-# v3 copy of build_cd_table_v2.py: identical logic, environments from canonical_v3 (per configuration, kind, dataset).
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""build_cd_table_v2.py -- (2026-09-23; canonical_v2 copy of v1; output goes to the rebuild copy).
-v2: a cell prints only when its p4cd_ run sits in the configuration's canonical environment
-(canonical_v2.ext_pick); v1 took the first glob hit on any machine.
-v1: build_cd_table_v1.py -- S14: every configuration on the Charades-CD debiased re-split
-(Yuan et al. 2021, test-iid / test-ood). Source: results/cd_20260923/p4cd_<arm>_<split>_<mach>.json
-(r6cd evaluator adfb321c for the 7B families, r7cd af06fc5c for TimeLens-8B, chain manifests in the
-ledger). Scoring identical to read_cd_v1: R@0.5 with unparsed rows counted as misses. A missing
-run prints \\pending. The constant-window floor row is computed from the annotation files alone.
+"""build_cd_table.py -- S14: every configuration on the Charades-CD re-split (Yuan et al. 2021, test-iid / test-ood).
+
+Source: results/cd_20260923/p4cd_<model>_<split>_<machine>.json. A cell prints only when its run sits in the
+configuration's canonical environment (canonical.ext_pick, per configuration, kind and dataset). Scoring: R@0.5 with
+unparsed rows counted as misses. A missing run prints \\pending. The constant-window floor row is computed from the
+annotation files in data_ids/charades_cd/ alone.
 """
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..")).replace("\\", "/")
 import json, glob, os, hashlib
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from canonical import Canon, M, key_str, Q7, Q3, TZ, TR, VC, TL, PEND as _PEND  # canonical_v2
+from canonical import Canon, M, key_str, Q7, Q3, TZ, TR, VC, TL, PEND as _PEND
 
 D = _SUPP + r"/results/cd_20260923"
 ANN = {"iid": _SUPP + "/data_ids/charades_cd/charades_cd_iid_items.jsonl",
@@ -84,7 +81,7 @@ def _qhits(tag, split):
 
 
 def did(tag_a, tag_b, B=2000, seed=0):
-    """round 4: 100*[(ood_a - ood_b) - (iid_a - iid_b)]; questions paired by qid within each split, videos resampled
+    """100*[(ood_a - ood_b) - (iid_a - iid_b)]; questions paired by qid within each split, videos resampled
     independently in each split (B draws, fixed seed). Returns dict(point, ci95, n_iid, n_ood, videos_iid, videos_ood)."""
     import numpy as np
     rng = np.random.default_rng(seed)

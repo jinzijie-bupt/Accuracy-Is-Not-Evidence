@@ -1,16 +1,15 @@
-"""Table 1 (tab:main, paper/tables/T1_main.tex): the cells without an earlier repo builder.
+"""Table 1 (tab:main): the cells that tables/build_*.py do not build.
 
-Reads only root/results/camera_ready/t1_main/ (staged by stage_t1_t2_t6_t9.py, manifest files/t1_main.json).
-  * Delta R@0.5 on Charades-STA (3,720 q) and QVHighlights (1,541 q): paired hit difference arm minus base from the
-    per-question prediction files, hit = IoU(pred, (gsA, geA)) >= 0.5 with iou_1d of analysis/read_p4nat_v1.py
-    (port of rebuttal/newarm/paired_acc/paired_r50.py and camera_ready/analysis/paired_combo_vs_grpo.py).
+Reads only root/results/camera_ready/t1_main/.
+  * Delta R@0.5 on Charades-STA (3,720 q) and QVHighlights (1,541 q): paired hit difference, trained model minus base,
+    from the per-question prediction files, hit = IoU(pred, (gsA, geA)) >= 0.5 with iou_1d of readers/accuracy.py.
   * "minus IoU-GRPO, paired": combined objective minus IoU-GRPO at the same seed, same per-question files
-    (paired_combo_vs_grpo.py step 2; video-cluster bootstrap B=10000 seed 20261111 on Charades, B=4000 seed 0 on QVH,
-    reported as extra, intervals are not printed in Table 1).
+    (video-cluster bootstrap B=10000 seed 20261111 on Charades, B=4000 seed 0 on QVHighlights, reported as extra;
+    the intervals are not printed in Table 1).
   * TimeLens-8B minus Qwen3-VL-8B: all 3,363 questions of the TimeLens re-annotation (p6n_chtl files) and all 3,720
-    Charades-STA questions (p4nat files), scored as in results/judgment_20260921/labelswap/
-    paired_tl8b_minus_q3vl8b_labelswap.py (sort_span, gt_of, iou_1d of analysis/read_tl_labelswap_v1.py).
-  * Gamma: per_op.mask.gamma of the read_14Ln_v1 readouts (600 further questions on Charades-STA, first 200 of
+    Charades-STA questions (p4nat files), scored as the label-swap readings in results/judgment_20260921/labelswap/
+    (sort_span, gt_of, iou_1d below).
+  * Gamma: per_op.mask.gamma of the likelihood-audit readouts (600 further questions on Charades-STA, first 200 of
     QVHighlights). RA-RFT: Delta R@0.5 = A3F results.arm_minus_base.conditions.none.R@0.5.est (forced decoding, first
     1,000), Gamma = A6_14Ln_indep600 per_op.mask.gamma.
 Rounding: decimal ROUND_HALF_UP on the full-precision value; a value that rounds to zero is printed unsigned.
@@ -38,8 +37,8 @@ def tex(v):
     return v.replace("-", "$-$")
 
 
-# ------------------------------------------------------------------ scoring (copied from the analysis scripts)
-def iou_1d(a, b):  # analysis/read_p4nat_v1.py
+# ------------------------------------------------------------------ scoring (as in the readers)
+def iou_1d(a, b):  # as readers/accuracy.py
     if not a or not b or len(a) != 2 or len(b) != 2:
         return 0.0
     s1, e1 = float(a[0]), float(a[1]); s2, e2 = float(b[0]), float(b[1])
@@ -79,7 +78,7 @@ def pair(pa, pb, n):
     return hits(A, q), hits(Bm, q), g, len(vids)
 
 
-# TimeLens label-swap scoring (analysis/read_tl_labelswap_v1.py)
+# TimeLens label-swap scoring
 def sort_span(p):
     if not p or len(p) != 2 or p[0] is None or p[1] is None:
         return None

@@ -1,11 +1,11 @@
-"""Table 9 (tab:behaviour-full, paper/tables/app/behaviour-full.tex): the cells without an earlier repo builder.
+"""Table 9 (tab:behaviour-full): the cells that tables/build_*.py do not build.
 
-Reads only root/results/camera_ready/t9_behaviour/ (staged by stage_t1_t2_t6_t9.py, manifest files/t9_behaviour.json).
-(a) lower block (setup in which the Charades-STA base reaches 0.507; first 1,000 test questions, read_p5n readouts):
+Reads only root/results/camera_ready/t9_behaviour/.
+(a) lower block (setup in which the Charades-STA base reaches 0.507; first 1,000 test questions, behavioural readouts):
     levels = all_questions.{base,arm}.conditions.{none,mask_evid,mask_rand,swap_evid,swap_rand,black}.R@0.5.est;
     Delta evidence share = all_questions.paired.{swap,mask}.normalised_contrast_diff.est x 100.
     Qwen2.5-VL-7B base from NA_B3 (asserted identical in NA_B1a), TimeZero base and IoU-GRPO + ours from NA_B6.
-(c) rebuttal/r2q12/R2Q12_SUMMARY.json rows.<model>.mask.{all,arm_answers}.{n,gamma,ci95} (read_14Ln_tok_v1, first 200).
+(c) R2Q12_SUMMARY.json rows.<model>.mask.{all,arm_answers}.{n,gamma,ci95} (token-level likelihood audit, first 200).
 (d) Delta R@0.5: PAIRED_R50.json delta_pts (2 fps block) and E1_SUMMARY.json rows.{E1_c800,l4800_ours}.dR50 x 100;
     Gamma: per_op.mask.gamma / gamma_ci95 of NA_*_14Ln_indep600 (600 further questions) and
     E1_SUMMARY rows.*.gamma_mask / gamma_mask_ci95 (first 200);
@@ -13,7 +13,7 @@ Reads only root/results/camera_ready/t9_behaviour/ (staged by stage_t1_t2_t6_t9.
     Delta share mask: all_questions.paired.mask.normalised_contrast_diff.{est,ci95} x 100 of the p5n readouts;
     mismatched: TNEG_TABLE arms.{A2_grpo2fps_s0,B5_grpo_placebo_lam001_s0,l4800}.foreign_no_interval and
     TNEG_E1 foreign_no_interval; footnote bases = TNEG_TABLE arms.{qwenbase_tf451,qwenbase_tf5}.foreign_no_interval.
-Upper block of (a) and panel (b) are covered by reproduce/tables/S6_behavioural.tex and T4_split.tex.
+Upper block of (a) and panel (b) are covered by S6_behavioural.tex and T4_split.tex (tables/build_*.py).
 Rounding: decimal ROUND_HALF_UP on the full-precision value; a value that rounds to zero is printed unsigned.
 """
 import json

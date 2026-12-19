@@ -1,11 +1,9 @@
-# v3 copy of build_order_table_v2.py: identical logic, environments from canonical_v3 (per configuration, kind, dataset).
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""build_order_table_v2.py -- (2026-09-23; canonical_v2 copy of v1; output goes to the rebuild copy).
-v2: every row is a base configuration; the table is written only if every base's canonical
-environment is B (the node3 runs), otherwise it stops (rule R4 layout decision for the author).
-v1: build_order_table_v1.py -- S13: the four-base two-order message-order matrix.
-Source: the 16 node3 single-stack full-split runs (12p4n_r6),
+"""build_order_table.py -- S13: the message-order matrix of the four base models (two orders each).
+
+Every row is a base configuration; the table is written only if the canonical environment of every base is B (the
+node3 runs), otherwise the script stops. Source: the 16 node3 full-split runs
 results/native_eval_20260918_node3/p4nat_{base}_{style}[_textfirst]_{tf5meta|black}_node3_full.json.
 Columns per (base, order): clean R@0.5, paired dR@0.5 (text-first minus video-first, 95% video-cluster
 bootstrap over the same 3,720 questions), black answering rate, black R@0.5.
@@ -16,7 +14,7 @@ _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.
 import json, os, random, hashlib
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from canonical import Canon, M, key_str, Q7, Q3, TZ, TR, VC, TL, PEND as _PEND  # canonical_v2
+from canonical import Canon, M, key_str, Q7, Q3, TZ, TR, VC, TL, PEND as _PEND
 
 D = _SUPP + r"/results/native_eval_20260918_node3"
 OUT = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), "out", "S13_message_order.tex")
@@ -25,7 +23,7 @@ assert "_iclr2027" not in OUT.replace(chr(92), "/")
 BASES = [("Qwen2.5-VL-7B", "qwenbase", "timer1_default", "video-first"),
          ("TimeZero", "tzbase", "timer1_default", "text-first"),
          ("Time-R1", "tr1base", "timer1_default", "video-first"),
-         ("VideoChat-R1", "vcbase", "vchat", "text-first")]  # 09-25: VideoChat-R1's released eval code is text-first (VERIFICATION_JOURNAL L1440)
+         ("VideoChat-R1", "vcbase", "vchat", "text-first")]  # VideoChat-R1's released evaluation code puts the text first
 B = 2000
 random.seed(20260923)
 

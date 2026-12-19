@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""build_scale_newly_tables_v3.py -- S15 (tab:scale) and S16 (tab:newly_psi) under canonical_v3 (2026-09-23).
+"""build_scale_newly_tables.py -- S15 (tab:scale) and S16 (tab:newly_psi).
 
-S15: rows of analysis/a3_scale.json whose (configuration, environment) is the canonical environment of that
-     configuration's 14Ln gamma on the same dataset (canonical_v3.env_for(k, "gamma", dataset)).
-S16: configs of analysis/a2_newly_correct.json likewise (mask operator).  The two public-checkpoint rows follow
+S15: rows of out/derived/a3_scale.json whose (configuration, environment) is the canonical environment of that
+     configuration's 14Ln gamma on the same dataset (canonical.env_for(k, "gamma", dataset)).
+S16: configurations of out/derived/a2_newly_correct.json likewise (mask operator).  The two public-checkpoint rows follow
      the environments fixed for Table 1 (TimeZero: A, Time-R1: B).
-Rows whose canonical environment has no row in the analysis product are printed as \\pending and logged.
+Rows whose canonical environment has no row in the summary are printed as \\pending and logged.
 """
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..")).replace("\\", "/")
@@ -110,7 +110,7 @@ def build_S15(C, out):
         if len(hit) != 1:
             raise SystemExit("S15 public: a6 node5 pair missing")
         out.append(("VideoChat-R1 (public)", hit[0], p6))
-        # 09-25: TimeLens-8B against its own base, Qwen3-VL-8B (not a pair of Table 1)
+        # TimeLens-8B against its own base, Qwen3-VL-8B (not a pair of Table 1)
         hit = [x for x in d["pairs"] if x["label"] == "TimeLens-8B(public) vs Qwen3-VL-8B"]
         if len(hit) != 1:
             raise SystemExit("S15 public: TimeLens-8B vs Qwen3-VL-8B pair missing")

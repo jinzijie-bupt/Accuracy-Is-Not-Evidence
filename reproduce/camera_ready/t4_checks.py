@@ -4,7 +4,7 @@
   (b) tab:add-occlusion   occlusion and boundary jitter                A4_*.json, A5_*.json (+ one public-dataset file)
   (c) tab:add-competing   against a fixed competing interval           C_*.json
   (d) tab:add-prior       label prior [0, 0.47]                        PRIOR_STRATA_SUMMARY.json, PRIOR_BEHAV_SUMMARY.json
-  (e) is the repo's reproduce/tables/S15_scale.tex and is not rebuilt here.
+  (e) is S15_scale.tex (tables/build_scale_newly_tables.py) and is not rebuilt here.
 
 All values are read from full-precision JSON fields and rounded half-up to the printed digits.
 The colour of a Gamma cell follows the audit's resolution (Section 3 of the paper): 0.23 nats per token under mask,
@@ -14,7 +14,7 @@ otherwise); one within it is printed with its interval (\\gin).
 build(root) reads root/results/camera_ready/t4_checks/*.json and, for the TimeZero "annotated interval" cell of
 panel (b), the public-dataset readout
   root/results/judgment_20260921/gamma/gamma_14Ln_nattz_a05_g1_s0_timer1_default_node2__vs__14Ln_tzbase_timer1_default_node2.json
-(the same value is printed by the repo's T3_families.tex / S7_operator_components.tex).
+(the same value is printed by T3_families.tex and S7_operator_components.tex).
 """
 import json
 import os
@@ -217,7 +217,7 @@ def panel_d(root):
             row = bname + " / " + lab
             sp, ar = st["pairs"][sk], bh["arms"][bk]
             # The table prints the interval of Gamma for the stratum the window fails only; the "window answers"
-            # column carries none (as in the original tab:add-prior), although the JSON holds one.
+            # column carries none (as printed in the paper), although the JSON holds one.
             parts = [P.gamma(row, "Gm window fails", sp["prior_fails"]["mask"]["gamma"],
                              sp["prior_fails"]["mask"].get("ci95"), "mask", ours),
                      P.gamma(row, "Gm window answers", sp["prior_answers"]["mask"]["gamma"], None, "mask", ours)]

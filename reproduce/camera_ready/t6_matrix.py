@@ -1,17 +1,17 @@
-"""Table 6 (tab:matrix, paper/tables/app/matrix.tex): the cells without an earlier repo builder.
+"""Table 6 (tab:matrix): the cells that tables/build_*.py do not build.
 
-Reads only root/results/camera_ready/t6_matrix/ (staged by stage_t1_t2_t6_t9.py, manifest files/t6_matrix.json).
+Reads only root/results/camera_ready/t6_matrix/.
 Panel (a), top block (600 further test questions; Delta R@0.5 on the full test split):
-  * Delta R@0.5 and its interval: PAIRED_R50.json <label>.delta_pts / ci95_pts (paired_r50.py: video-cluster bootstrap,
-    10,000 draws, seed 20261111; blocks/t1_main.py recomputes the same point values from the per-question files);
+  * Delta R@0.5 and its interval: PAIRED_R50.json <label>.delta_pts / ci95_pts (video-cluster bootstrap, 10,000 draws,
+    seed 20261111; camera_ready/t1_main.py recomputes the same point values from the per-question files);
     base levels = R50_base of ours_s0_vs_base451 (Qwen2.5-VL-7B) and B6_vs_tzbase451 (TimeZero).
-  * Gamma and its interval: per_op.mask.gamma / gamma_ci95 of the read_14Ln_v1 readout of each pair
+  * Gamma and its interval: per_op.mask.gamma / gamma_ci95 of the likelihood-audit readout of each pair
     (interval printed for the models within the resolution only, as in the table).
   * lowest to highest over three subsets of 200: min and max of pairs.<name>.S1/S2/S3.mask.gamma in
     INDEP_SUBSETS_SUMMARY_v2.json.
 Panel (a), bottom block (first 200, base at 0.480): ours alpha 0.5, seed 2 (internal seed s1) = per_op.mask.gamma of
-  gamma_14Ln_natbase_a05_g1_s1_..._node4_... (read_14Ln_v1). The other cells of that block and panel (b) are covered by
-  reproduce/tables/T1_audit.tex, S1_audit_matrix.tex, S12_newly_correct.tex and S16_newly_psi.tex.
+  gamma_14Ln_natbase_a05_g1_s1_..._node4_... (likelihood audit). The other cells of that block and panel (b) are
+  covered by T1_audit.tex, S1_audit_matrix.tex, S12_newly_correct.tex and S16_newly_psi.tex (tables/build_*.py).
 Rounding: decimal ROUND_HALF_UP on the full-precision value; a value that rounds to zero is printed unsigned.
 """
 import json

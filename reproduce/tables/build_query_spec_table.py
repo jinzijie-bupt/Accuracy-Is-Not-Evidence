@@ -1,19 +1,12 @@
-# v3 copy of build_query_spec_table_v2.py: identical logic, environments from canonical_v3 (per configuration, kind, dataset).
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""build_query_spec_table_v2.py (2026-09-23; canonical_v2 copy of build_query_spec_table_v1.py)
+"""build_query_spec_table.py -- S11: query specificity, from the query-swap readings
+results/judgment_20260922/qswap3_*.json (instrument 14Lqn; see the instruments paragraph of Appendix A).
 
-v2: a row prints only when its qswap3 product sits in the configuration's canonical environment
-(canonical_v3); otherwise the row is pending and logged in tables/_v3_logs/build_query_spec_table_v3.json.
+A row prints only when its reading sits in the configuration's canonical environment (canonical.py); otherwise the row
+is \\pending and logged in out/logs/build_query_spec_table.json.
 
-v1 docstring:
-
-Generates tables/S11_query_specificity.tex from the r3 query-swap reader products in
-results/judgment_20260922/qswap3_*.json (reader read_14Lqn_v2, instrument
-14Lqn_native_query_swap_probe_r3 -- the pre-registered successor of the invalidated first
-revision; see the instruments paragraph of Appendix A).
-
-Two readouts per pair, both mask-operator, token-mean nats, same-machine pairing:
+Two readouts per pair, both mask operator, token-mean nats, base and trained model on one machine:
   spec: the 2x2 cross design.  psi_own  = own-query contrast (edit E*_i vs edit E_j),
         psi_cross = the same under the partner query;  Gamma_spec = d(psi_own) - d(psi_cross).
   old:  placebo-pool decomposition on T \\ (E*_i u E_j): Gamma = Gamma_agnostic + Gamma_sem.
@@ -24,7 +17,7 @@ _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.
 import json, os, hashlib
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__)))
-from canonical import Canon, M, key_str, Q7, Q3, TZ, TR, VC, TL, PEND as _PEND  # canonical_v2
+from canonical import Canon, M, key_str, Q7, Q3, TZ, TR, VC, TL, PEND as _PEND
 
 ROOT = _SUPP + r"/results/judgment_20260922"
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "out", "S11_query_specificity.tex")

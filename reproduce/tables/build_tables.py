@@ -1,16 +1,18 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""build_tables_v3.py -- main-text tables under canonical_v3 (2026-09-23):
-  T1_audit.tex    (tab:audit)    Six post-trained versions of Qwen2.5-VL-7B-Instruct (re-laid-out)
-  T2_objectives.tex (tab:objectives) objective ablation (unchanged layout)
-  T3_families.tex (tab:families) the placebo-controlled objective on six base models
+"""build_tables.py -- main-text tables:
+  T1_audit.tex      (tab:audit)       post-trained versions of Qwen2.5-VL-7B-Instruct against their base
+  T2_objectives.tex (tab:objectives)  objective ablation
+  T3_families.tex   (tab:families)    the placebo-controlled objective on each base model
 
-Sources: the v2 registry through canonical_v3, plus, for the public-checkpoint rows of T1 only, the analysis
-products named by the author: analysis/a1_public_rl_vs_qwen.json (TimeZero in A, Time-R1 in B) and
-analysis/a6_vc_vs_qwen.json (VideoChat-R1 Gamma; a pair whose base and arm both ran on node5 is preferred).
-VideoChat-R1 Delta: if results/native_eval_20260924/p4nat_qwenbase_vchat_tf5meta_node5_full.json exists, the
-registered reader read_p4nat_selective_v1 is run in pair mode (ref = that file, arm = the node3 VideoChat-R1
-run), its product is written next to the other registered pair products and read back; otherwise \\pending.
+Sources: the registry through canonical.py, plus, for the public-checkpoint rows of T1 only, the paired audit
+summaries out/derived/a1_public_rl_vs_qwen.json (TimeZero in environment A, Time-R1 in B) and
+out/derived/a6_vc_vs_qwen.json (VideoChat-R1 Gamma; a pair whose base and trained model both ran on node5 is
+preferred). VideoChat-R1 Delta: if results/native_eval_20260924/p4nat_qwenbase_vchat_tf5meta_node5_full.json exists,
+readers/accuracy_selective.py is run in pair mode (reference = that file, trained = the node3 VideoChat-R1 run) unless
+its output is already in results/judgment_20260921/selective/, and the output is read back; otherwise \\pending.
+Rounding: R@0.5 levels to 3 decimals, changes in points to 1 decimal, Gamma and d_O in nats per token to 2 decimals
+(a value below 0.005 in magnitude prints as 0.00).
 """
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..")).replace("\\", "/")
@@ -30,10 +32,10 @@ SEL = os.path.join(RES, "judgment_20260921", "selective")
 QWEN_VCHAT_FULL = os.path.join(RES, "native_eval_20260924", "p4nat_qwenbase_vchat_tf5meta_node5_full.json")
 VC_BASE_FULL = os.path.join(RES, "native_eval_20260918_node3", "p4nat_vcbase_vchat_tf5meta_node3_full.json")
 CS = "charades-sta"
-# round 7 : three Charades-STA R@0.5 changes had no pair_acc record in the registry, so delta3 fell back to
-# the difference of marginals (dagger).  Base and model were run on the same 3,720 questions, videos and frames, so the
-# pair products of the registered reader (read_pair: B=4000, seed 0, video clusters) replace them; the point estimates
-# are unchanged (checked below), only the interval is added.  Products: round7/work/P1/p1_pair_products.py.
+# Three Charades-STA R@0.5 changes have no pair_acc record in the registry, so delta3 falls back to the difference of
+# marginals (dagger).  Base and model ran on the same 3,720 questions, videos and frames, so the paired outputs of
+# accuracy_selective.read_pair (B=4000, seed 0, video clusters) in results/judgment_20260926_r7/pairs/ replace them;
+# the point estimates are unchanged (checked below), only the interval is added.
 R7_PAIRS = os.path.join(RES, "judgment_20260926_r7", "pairs")
 PAIR_ADD = {
     "Qwen2.5-VL-7B|iou-grpo|train=v|eval=v":
@@ -49,7 +51,7 @@ def sha16(p):
     return hashlib.sha256(open(p, "rb").read()).hexdigest()[:16]
 
 
-# ---------------------------------------------------------------- formatting (as v1/v2)
+# ---------------------------------------------------------------- formatting (R@0.5: 3 decimals, points: 1, nats: 2)
 def fr(x):
     if x is None:
         return PEND
@@ -130,7 +132,7 @@ def add_note(caption, trk):
     return caption
 
 
-# ---------------------------------------------------------------- analysis products for public rows
+# ---------------------------------------------------------------- paired audit summaries for the public-checkpoint rows
 def load_json(p):
     return json.load(open(p, encoding="utf-8"))
 
@@ -153,7 +155,8 @@ def a6_pair():
 
 
 def vc_delta_product():
-    """pair product of the registered reader for VideoChat-R1 (vchat) vs Qwen base (vchat), both tf5.12."""
+    """paired accuracy of VideoChat-R1 against the Qwen base (accuracy_selective.py), both under the vchat template
+    and transformers 5.12."""
     if not os.path.exists(QWEN_VCHAT_FULL):
         return None
     out = os.path.join(SEL, "pair_p4nat_qwenbase_vchat_tf5meta_node5_full__p4nat_vcbase_vchat_tf5meta_node3_full.json")
@@ -165,10 +168,10 @@ def vc_delta_product():
     return out
 
 
-# ---------------------------------------------------------------- behavioural share (review round)
+# ---------------------------------------------------------------- behavioural evidence share
 P5N = os.path.join(RES, "judgment_20260921", "p5n_v2")        # trained arms against their own base (also feed S6)
 P5Q = os.path.join(RES, "judgment_20260921", "p5n_vsqwen")    # public checkpoints against the Qwen base (T1 only)
-BEHAV = {   # row -> registered read_p5n_v2 product (base and arm run on one machine with identical frames and donors)
+BEHAV = {   # row -> behavioural reader output (base and trained model run on one machine with identical frames and donors)
     #: the six-operator behavioural battery (S6, Fig. 5c) exists only for the key-converted runs of SFT and
     # a=0.5, so their share stays there (the node4 runs hold the mask operator only: judgment_20260925_native/)
     "sft": (P5N, "read_p5n_v2_node5_sft.json"), "grpo": (P5N, "read_p5n_v2_node1_grpo.json"), "mdpo": (P5N, "read_p5n_v2_node5_mdpo.json"),
@@ -191,7 +194,7 @@ def behav_cell(C, key, srcs, op="mask"):
     return fpp(x["est"], x["ci95"]), base_share
 
 
-# ---------------------------------------------------------------- stacked intervals (main-text tables, round 2)
+# ---------------------------------------------------------------- stacked intervals (main-text tables)
 # The main-text tables print a 95% interval under its point estimate in a smaller grey face.  The macro is defined in
 # the table file itself (\providecommand), so main.tex does not need it.
 EST_DEF = (r"\providecommand{\est}[3]{\begin{tabular}[t]{@{}c@{}}#1\\[-1.5pt]"
@@ -200,7 +203,7 @@ _CELL_CI = re.compile(r"^(\s*)(\\textcolor\{black!45\}\{)?(.*?)\s\[\s*([^\[\],]+
 
 
 def stack_ci(text):
-    """after emph(): every data cell "est [lo, hi]" (bold or grey as emph left it) becomes \\est{est}{lo}{hi}."""
+    """every data cell "est [lo, hi]" (also inside a grey \\textcolor) becomes \\est{est}{lo}{hi}."""
     out = []
     for ln in text.split("\n"):
         s = ln.strip()
@@ -222,9 +225,9 @@ def stack_ci(text):
     return "\n".join(out)
 
 
-R3 = os.path.join(RES, "judgment_20260924_r3")   # moved-event readings (read_r3), base and model run on one machine
-FOLLOW = {"sft": "read_r3_node3_sft_tf5.json", "grpo": "read_r3_node1_grpo.json",   # grpo: node1, trained and read there (2026-09-25)
-          "mdpo": "read_r3_node5_mdpo.json",   # mdpo: base and model on node5, the machine of its behavioural run (2026-09-25)
+R3 = os.path.join(RES, "judgment_20260924_r3")   # moved-event readings, base and model run on one machine
+FOLLOW = {"sft": "read_r3_node3_sft_tf5.json", "grpo": "read_r3_node1_grpo.json",   # grpo: node1, where it was trained and read
+          "mdpo": "read_r3_node5_mdpo.json",   # mdpo: base and model on node5, the machine of its behavioural run
           "tz": "read_r3_node3_tzpub.json", "tr1": "read_r3_node3_tr1pub.json",
           "vc": "read_r3_node3_vcpub.json", "pc": "read_r3_node3_pc_a05_tf5.json"}
 
@@ -243,7 +246,7 @@ def follows_cell(key, srcs):
 
 # ---------------------------------------------------------------- T1
 def build_T1(C, out):
-    """Summary table: what each way of post-training does to Qwen2.5-VL-7B-Instruct (review round 2, 2026-09-24).
+    """Summary table: what each way of post-training does to Qwen2.5-VL-7B-Instruct.
     The base row gives levels; every other row gives changes paired against the base run of the same evaluation, so
     no absolute R@0.5 of a trained model is printed (its base run can differ from the one shown in the base row)."""
     srcs = []
@@ -266,7 +269,7 @@ def build_T1(C, out):
     C.ctx("T1", "Qwen base")
     r50, _ = base_cell(C, Track(), "acc", qb, CS, "R50", "R50")
     _, base_share = behav_cell(C, "base_level", [])
-    # 09-25: the base dO comes from the same pair as the alpha=0.5 row (canonical env, training stack), as in T3/S7
+    # the base dO comes from the same pair as the alpha=0.5 row (canonical env, training stack), as in T3/S7
     gpc = C.pick("gamma", pck, CS, column="base dO (base of the placebo-controlled pair)", instrument="14Ln")
     rows.append(["Qwen2.5-VL-7B (base)", fr(r50), "\\NA", "\\NA", f2(gv(gpc, "dO_mask_base")),
                  f"{100*base_share:.0f}\\%" if base_share else PEND, "\\NA"])
@@ -321,6 +324,7 @@ def build_T1(C, out):
     open(out, "w", encoding="utf-8", newline="\n").write(txt)
 
 
+# An earlier layout of Table 1, kept for reference; main() does not call it.
 def build_T1_v3_old(C, out):
     trk = Track()
     srcs = []
@@ -401,7 +405,7 @@ def build_T1_v3_old(C, out):
     open(out, "w", encoding="utf-8", newline="\n").write("\n".join(L) + "\n")
 
 
-# ---------------------------------------------------------------- T2 (round 2: four ablation rows, d_O column)
+# ---------------------------------------------------------------- T2 (four ablation rows and the d_O column)
 def build_T2(C, out):
     """Objective ablation next to Figure 3 (inside a minipage).  The full objective is the last row of Table 1 and is
     not repeated; d_O is the trained model's own placebo drop under masking (the gamma record's dO_mask_arm)."""

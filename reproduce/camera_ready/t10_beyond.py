@@ -1,21 +1,22 @@
-"""Table 10 (tab:beyond, paper/tables/app/beyond.tex): the blocks with no builder in the public repo.
+"""Table 10 (tab:beyond): the blocks that tables/build_*.py do not build.
 
   (a) the Time-R1 / VideoChat-R1 / TimeLens-8B rows (ours at alpha=0.5 on QVHighlights, TimeLens re-annotation) and the
-      block heading with their bases. Fields of the released readouts (read_p4nat_selective_v1, pair, read_14Ln_v1):
+      block heading with their bases. Fields of the released readouts (selective accuracy, paired accuracy, likelihood
+      audit):
         R@0.5 = read_selective marginal.R@0.5, abst. = 1 - coverage,
         dR = pair point.delta_marginal, delta_marginal_boot.ci95 (x100),
         Gm, Gs, n_cap = gamma per_op.mask.gamma, per_op.swap.gamma, per_op.mask.n_cohort.
-      The other (a) rows are S8_out_of_distribution.tex of the repo; (b) is S14_charades_cd.tex of the repo.
-  (c) Charades-CD questions that are also Charades-STA test questions. Port of rebuttal/charades_cd.py: per-question
-      R@0.5 of every arm and its base on the cohorts, paired, video-cluster bootstrap B=2000 over one
-      np.random.default_rng(0) stream shared by all ten arms in the original order (three splits each, including the
-      full 3,720-question split and the B3 arm not printed, so that the stream matches the original run).
-  (d) RA-RFT: Gm, Gs from the read_14Ln_v1 readout (600 further questions), forced from the read_forced_v1 readout
-      (results.arm_minus_base.drops.mask.O_minus_E.R@0.5), the no-interval shares ported from rebuttal/tneg/tneg_table.py
-      (rule: no interval = rejection; paired qids of the clean and foreign-query runs).
-  (e) NA-VMR vs UniVTG: port of rebuttal/navmr/navmr_read.py (psi, Gamma, rejection head, DiD of the E-O R@0.5 drop;
-      video-cluster bootstrap, B=2000, a fresh default_rng(0) per quantity).
-usage: python t10_beyond.py [root]   (root = folder that contains results/; default ../stage)
+      The other (a) rows are S8_out_of_distribution.tex; (b) is S14_charades_cd.tex.
+  (c) Charades-CD questions that are also Charades-STA test questions: per-question R@0.5 of every model and its base
+      on the cohorts, paired, video-cluster bootstrap B=2000 over one np.random.default_rng(0) stream shared by all ten
+      models in a fixed order (three splits each, including the full 3,720-question split and the B3 model that is not
+      printed, so that every model draws the same stream as in the paper).
+  (d) RA-RFT: Gm, Gs from the likelihood-audit readout (600 further questions), forced from the forced-decoding readout
+      (results.arm_minus_base.drops.mask.O_minus_E.R@0.5), and the no-interval shares (rule: no interval = rejection;
+      paired qids of the clean and mismatched-query runs).
+  (e) NA-VMR against UniVTG: psi, Gamma, rejection head and the DiD of the E-O R@0.5 drop; video-cluster bootstrap,
+      B=2000, a fresh default_rng(0) per quantity.
+usage: python t10_beyond.py [root]   (root = folder that contains results/; default: the repository root)
 """
 import json
 import os
@@ -118,7 +119,7 @@ CD_ARMS = [("SFT451", "base451", "p4nat_ref_qwensft_tf451fa2_node7_o0n3720.json"
            ("B4_sft4800", "base5", "p4nat_B4_sft_l4800_s0_tf5_node7_o0n3720.json", None),
            ("ours_l4800", "base5", "p4nat_ref_l4800_tf5_node7_o0n3720.json", None)]
 CD_BASE = {"base451": "p4nat_qwenbase_tf451fa2_node7_o0n3720.json", "base5": "p4nat_qwenbase_tf5_node7_o0n3720.json"}
-# printed order, row label (as in beyond.tex), shading
+# printed order, row label (as printed), shading
 CD_PRINT = [("base451", [("SFT451", "SFT", False), ("MDPO451", "mDPO-style", False),
                          ("A2_iougrpo2fps", "IoU-GRPO, 2 fps", False),
                          ("B5_grpo_placebo", "IoU-GRPO + ours, 2 fps", True),

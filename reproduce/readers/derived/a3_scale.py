@@ -4,8 +4,9 @@ clean NLL (-lp_clean_mean, nats/token) of arm and base on H_int; scale-free vari
  (a) sign fraction  P(psi_arm > psi_base) on H_int, Wilson 95% CI (iid) and video-cluster CI;
  (b) normalised contrast c = (dE - dO)/(|dE| + |dO| + 0.05); Gamma_c = mean(c_arm - c_base), video-cluster CI.
 Then across configs: Spearman(Gamma_mask, Delta NLL); sign/rank agreement of Gamma, sign fraction, Gamma_c.
-Pair list = every 14Ln gamma record in paper_numbers_v1.json with a mask value (Charades + chtl + qvh), recomputed
-from the raw audits (and checked bit-exact against the registry), plus the public-RL-vs-Qwen pairs of A1."""
+Pair list = every 14Ln gamma record with a mask value in inputs/paper_numbers_v1.json, an earlier export of the
+registry (Charades-STA, Charades-STA with TimeLens labels, QVHighlights), recomputed from the raw audits and checked
+to equal the registry values, plus the public-checkpoint pairs of A1."""
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..", "..")).replace("\\", "/")
 import os, sys
@@ -21,7 +22,7 @@ for r in reg["records"]:
         continue
     ins = {i["role"]: i for i in (r.get("inputs") or [])}
     if not ins or not ins["arm"]["file"].startswith("14Ln_"):
-        continue                                   # 14Lqn / 14Ln7 records have no local 14Ln raw file pair here
+        continue                                   # 14Lqn / 14Ln7 records have no pair of 14Ln raw files
     pairs.append({"label": r["name"], "family": r["family"], "objective": r["objective"], "alpha": r.get("alpha"),
                   "beta": r.get("beta"), "env": r["env"], "dataset": r["dataset"],
                   "base": ins["base"]["path"], "arm": ins["arm"]["path"], "reg_gamma_mask": r["gamma_mask"],
@@ -33,13 +34,13 @@ EXTRA = [
     ("Time-R1(public RL) vs Qwen", "Time-R1-7B vs Qwen", "public-RL", "C", "14Ln_base_timer1_node4", "14Ln_tr1base_timer1_default_node4"),
     ("natsft_b0_s0_tf5_timer1_default_node2", "Qwen2.5-VL-7B", "sft", "A", "14Ln_base_timer1_default_node2", "14Ln_natsft_b0_s0_tf5_timer1_default_node2"),
     ("natsftshrink069_b0_s0_timer1_default_node1", "Qwen2.5-VL-7B", "sft-shrink0.69", "B", "14Ln_base_timer1_default_node1", "14Ln_natsftshrink069_b0_s0_timer1_default_node1"),
-    # 09-25: TimeLens-8B against its own base Qwen3-VL-8B (TimeLens template); = judgment_20260921/gamma/gamma_tl8b_vs_q3vl8b_node3.json
+    # TimeLens-8B against its own base Qwen3-VL-8B (TimeLens template); = judgment_20260921/gamma/gamma_tl8b_vs_q3vl8b_node3.json
     ("TimeLens-8B(public) vs Qwen3-VL-8B", "TimeLens-8B vs Qwen3-VL-8B", "public-RL", "B", "14Ln_q3vl8b_base_timelens_node3", "14Ln_timelens8b_base_timelens_node3"),
 ]
 for lab, fam, obj, env, bs, as_ in EXTRA:
     pairs.append({"label": lab, "family": fam, "objective": obj, "alpha": None, "beta": None, "env": env,
                   "dataset": "charades-sta", "base": audit_path(bs), "arm": audit_path(as_), "reg_gamma_mask": None})
-# 09-25: TimeLens-label audits of the two node4-trained Qwen2.5-VL-7B models, read on their training machine
+# TimeLens-label audits of the two node4-trained Qwen2.5-VL-7B models, read on their training machine
 for lab, obj, a, b, as_ in [("chtl_natbase_a05_g1_s0_timer1_default_node4", "grouped", 0.5, 0.1, "14Ln_chtl_natbase_a05_g1_s0_timer1_default_node4"),
                             ("chtl_natsft_b0_s0_timer1_default_node4", "sft", None, 0.0, "14Ln_chtl_natsft_b0_s0_timer1_default_node4")]:
     pairs.append({"label": lab, "family": "Qwen2.5-VL-7B", "objective": obj, "alpha": a, "beta": b, "env": "C",

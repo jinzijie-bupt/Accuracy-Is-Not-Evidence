@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """a6_vc_vs_qwen.py -- paired Gamma of VideoChat-R1 against its base Qwen2.5-VL-7B-Instruct,
-both audited under VideoChat-R1's 'vchat' template with the 14Ln v1 instrument on the tf5.12 / node1 stack.
-Base: node5 run of 2026-09-24. Arm: the node5 VideoChat-R1 run when present (same node), else the
-node3 run (same frozen stack, node1 architecture). Same estimator as read_14Ln_v1 via _common.gamma_pair."""
+both audited under VideoChat-R1's 'vchat' template with the 14Ln instrument in environment B (transformers 5.12).
+Base: the node5 run. Trained model: the node5 VideoChat-R1 run when present (same machine), else the node3 run (same
+software stack). Same estimator as the audit reader, through _common.gamma_pair."""
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..", "..")).replace("\\", "/")
 import os, sys

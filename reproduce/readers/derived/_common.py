@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
-"""_common.py -- shared helpers for the zero-GPU rebuttal analyses (2026-09-23).
+"""_common.py -- shared helpers of the paired audit summaries a1-a6 (CPU only).
 
-Estimator conventions are copied from the registered reader readers/read_14Ln_v1.py:
+Estimators follow the likelihood-audit reader:
   hit set H(f) = {qid : hit==1 and every op has *_tokmean_drop_evid and *_tokmean_drop_rand}
   psi = {op}_tokmean_drop_evid - {op}_tokmean_drop_rand          (nats/token)
   Gamma = mean_{H(base) & H(arm)} (psi_arm - psi_base)
-  CI = video-cluster bootstrap, B=2000, percentile; for Gamma the rng stream is default_rng(0) consumed
-       mask first then swap, exactly as the reader does (so numbers replicate the registry bit-for-bit).
-Nothing in <local>/paper or <local>/results is modified; all outputs go to this directory.
+  CI = video-cluster bootstrap, B=2000, percentile; for Gamma the random stream is default_rng(0), consumed for
+       mask first and then swap as in the reader, so the values equal the registry values exactly.
+Outputs are written to reproduce/out/derived/; nothing under results/ is modified.
 """
 import os as _os_supp
 _SUPP = _os_supp.path.abspath(_os_supp.path.join(_os_supp.path.dirname(_os_supp.path.abspath(__file__)), "..", "..", "..")).replace("\\", "/")
@@ -50,7 +50,7 @@ def audit_path(stem):
     hits = [f for f in glob.glob(RES + "/**/" + fn, recursive=True)]
     hits = sorted(set(os.path.abspath(h) for h in hits))
     if len(hits) > 1 and len({hashlib.sha256(open(h, "rb").read()).hexdigest() for h in hits}) == 1:
-        hits = hits[:1]                            # byte-identical copies of one audit (09-25)
+        hits = hits[:1]                            # byte-identical copies of one audit
     if len(hits) != 1:
         raise SystemExit(f"audit_path: {fn} -> {len(hits)} matches {hits}")
     return hits[0].replace("\\", "/")
@@ -90,7 +90,7 @@ def nll(r):
 
 
 def cluster_boot(vals, vids, rng, B=B_DEFAULT):
-    """verbatim copy of read_14Ln_v1.cluster_boot (same rng consumption)"""
+    """video-cluster bootstrap of the audit reader (the same random-number consumption)"""
     vals = np.asarray(vals, float)
     uv = sorted(set(vids))
     gi = {v: [i for i, x in enumerate(vids) if x == v] for v in uv}
@@ -144,11 +144,11 @@ def wilson(k, n, z=1.959963984540054):
 
 
 def gamma_pair(base_path, arm_path, B=B_DEFAULT, extra=True):
-    """Gamma exactly as read_14Ln_v1 + scale-free variants on the same cohort."""
+    """Gamma as the audit reader computes it, plus scale-free variants on the same cohort."""
     Br, Ar = load(base_path), load(arm_path)
     hb, ha = hitset(Br), hitset(Ar)
     inter = sorted(set(hb) & set(ha))
-    # structural check (same as reader) + target string equality
+    # structural check (as in the reader) and equality of the target strings
     mism = [q for q in inter for k in ("n_estar", "nframes", "tgt_len", "video") if hb[q].get(k) != ha[q].get(k)]
     tmis = [q for q in inter if hb[q].get("gt_target_text") != ha[q].get("gt_target_text")]
     q2v = {int(r["qid"]): r.get("video") for r in Ar}
@@ -186,7 +186,7 @@ def gamma_pair(base_path, arm_path, B=B_DEFAULT, extra=True):
 
 
 def write_out(name, script_file, payload, inputs):
-    """inputs: iterable of paths. Adds provenance and writes <name>.json next to this module."""
+    """inputs: iterable of paths. Adds provenance and writes <name>.json to reproduce/out/derived/."""
     ins = sorted(set(os.path.abspath(p).replace("\\", "/") for p in inputs))
     prov = {"script": os.path.basename(script_file), "script_sha16": sha16(script_file),
             "common_sha16": sha16(os.path.join(HERE, "_common.py")),
